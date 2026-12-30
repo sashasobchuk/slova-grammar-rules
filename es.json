@@ -1,6 +1,6 @@
 {
   "lang": "es",
-  "version": 4,
+  "version": 5,
   "groups": [
     {
       "id": "es.group.level",
@@ -1690,6 +1690,461 @@
       ]
     },
     {
+      "id": "es.rule.subject_pronouns",
+      "title": "Pronombres personales de sujeto",
+      "description": "**Para qué te sirve.** Para decir quién hace algo: al presentarte, al contestar al teléfono o al hablar de tu familia. Si eliges mal la palabra, los demás no saben de quién hablas.\n\n**En palabras simples.** `yo, tú, él, ella, usted, nosotros, vosotros, ellos, ustedes` dicen quién hace la acción. Muchas veces no hacen falta, porque el verbo ya lo muestra, por ejemplo `Soy yo`. Pregunta rápida: ¿la palabra hace la acción? Entonces usa `yo` o `tú`; después de una preposición puede cambiar.\n\n**La idea.** El pronombre de sujeto señala a la persona. Se usa sobre todo para aclarar, comparar o contestar; si el sujeto está claro, se omite.\n\n**La forma:**\n- Una persona: `yo`, `tú`, `él`, `ella`, `usted`.\n- Varias personas: `nosotros/nosotras`, `vosotros/vosotras`, `ellos/ellas`, `ustedes`.\n- Grupo de hombres y mujeres: forma masculina (`nosotros`, `ellos`).\n- Con el verbo ser para identificarse: `soy yo`, `eres tú`.\n- Negación: el pronombre va antes de `no`; pregunta: puede ir después del verbo.\n\n**Cuándo se usa:**\n- Para contrastar: yo sí, él no.\n- Para aclarar quién es: él o ella.\n- Para contestar ¿quién?: yo, tú, nosotros.\n- Después de y: mi hermano y yo.\n\n**Cuándo NO se usa.** No uses pronombre para el tiempo ni para las cosas como sujeto: `llueve`, `es caro`. Después de preposición se usan `mí` y `ti`, que son otra regla. Prueba rápida: ¿acompaña al verbo como sujeto? `yo`, `tú`.\n\n**Errores típicos:**\n- Usar `mí` o `ti` como sujeto en lugar de `yo` o `tú`.\n- Poner `él` o `ello` con verbos del tiempo como llover o nevar.\n- Confundir `él` y `ella` al hablar de un hombre o una mujer.\n- Usar la forma femenina para un grupo donde hay hombres.\n- Decir `es yo` o `es tú` en lugar de `soy yo` o `eres tú`.\n\n**Registro y uso.** `Vosotros` se usa en España; en América se dice `ustedes` para todos.\n\n**Excepciones y datos útiles:**\n- `Él` con tilde es el pronombre; `el` sin tilde es el artículo.",
+      "llmDescription": "Pronombres de sujeto yo, tú, él, ella, nosotros, ellos: elección de género y número, soy yo, sin sujeto con llover; no mí/ti como sujeto.",
+      "examples": [
+        {
+          "wrong": "Mi hermano y mí estudiamos en Madrid.",
+          "correct": "Mi hermano y yo estudiamos en Madrid.",
+          "note": "Como sujeto va yo, no mí."
+        },
+        {
+          "wrong": "Ana y ti sois muy amables.",
+          "correct": "Ana y tú sois muy amables.",
+          "note": "Como sujeto va tú, no ti."
+        },
+        {
+          "wrong": "Ello llueve mucho en Galicia.",
+          "correct": "Llueve mucho en Galicia.",
+          "note": "Llover no lleva sujeto; sobra ello."
+        },
+        {
+          "wrong": "Hoy él nieva en la montaña.",
+          "correct": "Hoy nieva en la montaña.",
+          "note": "Nevar no lleva sujeto; sobra él."
+        },
+        {
+          "wrong": "Este es Pablo; ella es mi padre.",
+          "correct": "Este es Pablo; él es mi padre.",
+          "note": "Un padre es hombre: él."
+        },
+        {
+          "wrong": "¿Conoces a Marta? Él es mi novia.",
+          "correct": "¿Conoces a Marta? Ella es mi novia.",
+          "note": "Una novia es mujer: ella."
+        },
+        {
+          "wrong": "Luis y Carmen no vienen; ellas trabajan.",
+          "correct": "Luis y Carmen no vienen; ellos trabajan.",
+          "note": "Un grupo mixto usa ellos."
+        },
+        {
+          "wrong": "Pedro y yo somos primos; nosotras vivimos cerca.",
+          "correct": "Pedro y yo somos primos; nosotros vivimos cerca.",
+          "note": "Si hay un hombre, se usa nosotros."
+        },
+        {
+          "wrong": "—¿Quién llama? —Es yo, abre la puerta.",
+          "correct": "—¿Quién llama? —Soy yo, abre la puerta.",
+          "note": "Con yo, ser toma la forma soy."
+        },
+        {
+          "wrong": "¿Es tú el nuevo profesor?",
+          "correct": "¿Eres tú el nuevo profesor?",
+          "note": "Con tú, ser toma la forma eres."
+        }
+      ],
+      "tagIds": [
+        "es.tag.a1",
+        "es.tag.major",
+        "es.tag.personal_pronouns",
+        "es.tag.sentence_building",
+        "es.tag.everyday"
+      ]
+    },
+    {
+      "id": "es.rule.cardinal_numbers",
+      "title": "Números cardinales",
+      "description": "**Para qué te sirve.** Para decir precios, edades, direcciones y cantidades. Al pagar en una tienda o al dar tu número de casa, un número mal dicho causa confusiones.\n\n**En palabras simples.** Los números se forman juntando partes, y algunos cambian según la palabra que sigue. La fórmula es `decena + y + unidad`, por ejemplo `Tengo treinta y un años`. Pregunta rápida: ¿el número termina en uno y va delante de un nombre masculino? Entonces se dice `un`; si no, `uno` o `una`.\n\n**La idea.** El número indica cuántos hay. Casi todos son fijos, pero uno y las centenas cambian para acompañar al nombre.\n\n**La forma:**\n- `uno` pasa a `un` ante masculino y a `una` ante femenino.\n- `veintiuno` pasa a `veintiún` ante masculino y `veintiuna` ante femenino.\n- Del 31 al 99 se usa `y` entre decena y unidad: `cuarenta y dos`.\n- `cien` va solo o ante nombre y `mil`; `ciento` ante otro número: `ciento cinco`.\n- Las centenas concuerdan: `doscientos`, `doscientas`; irregulares: `quinientos`, `setecientos`, `novecientos`.\n- `mil` no lleva `un`; `millón` lleva `un` y `de` ante el nombre.\n\n**Cuándo se usa:**\n- Precios: euros, pesos, céntimos.\n- Edad y fechas: años, el número del día.\n- Cantidades: personas, kilómetros, habitantes.\n\n**Cuándo NO se usa.** Para el orden se usan `primero`, `segundo`; son otra idea. Prueba rápida: ¿cuántos? Número cardinal. ¿En qué posición? Ordinal.\n\n**Errores típicos:**\n- Decir `uno` delante de un nombre, o no concordar con `una`.\n- Usar `cien` ante otro número o `ciento` ante un nombre.\n- No concordar las centenas o inventar formas como `cincocientos`.\n- Olvidar `y` entre decena y unidad, o ponerla después de ciento.\n- Decir `un mil` o olvidar `de` después de `millones`.\n\n**Registro y uso.** Los números se escriben con cifras en precios y datos; en textos breves pueden ir en letras.\n\n**Excepciones y datos útiles:**\n- Del 16 al 29 se escriben en una sola palabra: `dieciséis`, `veintidós`.",
+      "llmDescription": "Números cardinales: un/una, veintiún, cien/ciento, centenas concordadas (doscientas, quinientos), y entre decena y unidad, mil sin un, millones de.",
+      "examples": [
+        {
+          "wrong": "Solo tengo uno hermano mayor.",
+          "correct": "Solo tengo un hermano mayor.",
+          "note": "Ante un nombre masculino, uno pasa a un."
+        },
+        {
+          "wrong": "Mi hijo tiene veintiuno años.",
+          "correct": "Mi hijo tiene veintiún años.",
+          "note": "Ante años se dice veintiún."
+        },
+        {
+          "wrong": "La entrada cuesta ciento euros.",
+          "correct": "La entrada cuesta cien euros.",
+          "note": "Ante un nombre se usa cien."
+        },
+        {
+          "wrong": "Mi abuela vivió cien cinco años.",
+          "correct": "Mi abuela vivió ciento cinco años.",
+          "note": "Ante otro número se usa ciento."
+        },
+        {
+          "wrong": "En el hotel hay doscientos habitaciones.",
+          "correct": "En el hotel hay doscientas habitaciones.",
+          "note": "Habitaciones es femenino: doscientas."
+        },
+        {
+          "wrong": "Pagamos cincocientos pesos por la cena.",
+          "correct": "Pagamos quinientos pesos por la cena.",
+          "note": "Quinientos es la forma correcta."
+        },
+        {
+          "wrong": "Vivimos en el número treinta cinco.",
+          "correct": "Vivimos en el número treinta y cinco.",
+          "note": "Falta y entre treinta y cinco."
+        },
+        {
+          "wrong": "El libro tiene ciento y veinte páginas.",
+          "correct": "El libro tiene ciento veinte páginas.",
+          "note": "Después de ciento no va y."
+        },
+        {
+          "wrong": "La bicicleta vale un mil euros.",
+          "correct": "La bicicleta vale mil euros.",
+          "note": "Mil no lleva un delante."
+        },
+        {
+          "wrong": "Aquí viven dos millones personas.",
+          "correct": "Aquí viven dos millones de personas.",
+          "note": "Después de millones falta de."
+        }
+      ],
+      "tagIds": [
+        "es.tag.a1",
+        "es.tag.major",
+        "es.tag.determiners",
+        "es.tag.describing_things",
+        "es.tag.everyday"
+      ]
+    },
+    {
+      "id": "es.rule.telling_time",
+      "title": "La hora",
+      "description": "**Para qué te sirve.** Para quedar con alguien, saber cuándo empieza una clase o preguntar por un tren. Si dices mal la hora, puedes llegar tarde.\n\n**En palabras simples.** Para la hora usas `ser` y el artículo femenino; para decir cuándo pasa algo usas `a`. La fórmula es `son las + número + y/menos + minutos`, por ejemplo `Son las tres y media`. Pregunta rápida: ¿es la una? Entonces `es la`; en las demás horas, `son las`.\n\n**La idea.** La palabra «hora» no se dice, pero manda: por eso el artículo es femenino.\n\n**La forma:**\n- Una hora: `es la una`.\n- De dos a doce: `son las dos`, `son las doce`.\n- Minutos: `y diez`, `y cuarto`, `y media`, `menos cuarto`.\n- Pregunta: `¿Qué hora es?`.\n- Momento de un suceso: `a la una`, `a las ocho`; pregunta `¿A qué hora...?`.\n- Parte del día: `de la mañana`, `de la tarde`, `de la noche`.\n\n**Cuándo se usa:**\n- Al preguntar y decir la hora: ahora, ya.\n- Con horarios: la clase, el tren, la cita.\n- Con la rutina: me levanto, como, salgo.\n\n**Cuándo NO se usa.** La duración no es la hora: `dos horas` significa cuánto tiempo, no qué hora es. Prueba rápida: ¿en qué momento? `a las dos`; ¿cuánto dura? `dos horas`.\n\n**Errores típicos:**\n- Decir `son la una` o `es las tres`.\n- Olvidar el artículo: `son tres`.\n- Usar `en` en lugar de `a` para un suceso.\n- Poner `y medio` o `y cuarta` en lugar de `y media` y `y cuarto`.\n- Usar `estar` en lugar de `ser`: `están las tres`, `¿qué hora está?`.\n\n**Registro y uso.** En horarios oficiales se dice también `las quince treinta`; al hablar se prefiere `las tres y media`.\n\n**Excepciones y datos útiles:**\n- `Mediodía` y `medianoche` van sin número: `es mediodía`.",
+      "llmDescription": "La hora: es la una, son las dos, y cuarto, y media, menos cuarto, a las para sucesos, ¿Qué hora es?; ser, no estar; artículo femenino.",
+      "examples": [
+        {
+          "wrong": "Ahora son la una en punto.",
+          "correct": "Ahora es la una en punto.",
+          "note": "Con la una se usa es."
+        },
+        {
+          "wrong": "Ya es las cinco de la tarde.",
+          "correct": "Ya son las cinco de la tarde.",
+          "note": "Con las cinco se usa son."
+        },
+        {
+          "wrong": "Son tres y cuarto, vámonos.",
+          "correct": "Son las tres y cuarto, vámonos.",
+          "note": "Falta el artículo las."
+        },
+        {
+          "wrong": "La cena es a ocho y media.",
+          "correct": "La cena es a las ocho y media.",
+          "note": "Falta las antes de ocho."
+        },
+        {
+          "wrong": "La clase empieza en las nueve.",
+          "correct": "La clase empieza a las nueve.",
+          "note": "Para un suceso se usa a, no en."
+        },
+        {
+          "wrong": "¿Nos vemos en la una?",
+          "correct": "¿Nos vemos a la una?",
+          "note": "La hora de la cita pide a."
+        },
+        {
+          "wrong": "Son las diez y medio.",
+          "correct": "Son las diez y media.",
+          "note": "Se dice media, porque es media hora."
+        },
+        {
+          "wrong": "El tren sale a las siete y cuarta.",
+          "correct": "El tren sale a las siete y cuarto.",
+          "note": "Se dice cuarto, no cuarta."
+        },
+        {
+          "wrong": "Perdone, ¿qué hora está?",
+          "correct": "Perdone, ¿qué hora es?",
+          "note": "Para la hora se usa es, no está."
+        },
+        {
+          "wrong": "En mi reloj están las seis menos diez.",
+          "correct": "En mi reloj son las seis menos diez.",
+          "note": "Con la hora va son, no están."
+        }
+      ],
+      "tagIds": [
+        "es.tag.a1",
+        "es.tag.major",
+        "es.tag.articles",
+        "es.tag.talking_about_present",
+        "es.tag.everyday"
+      ]
+    },
+    {
+      "id": "es.rule.days_dates",
+      "title": "Días de la semana y fechas",
+      "description": "**Para qué te sirve.** Para pedir cita en el médico, decir tu cumpleaños o contar qué haces cada semana. Un detalle mal puesto cambia un día concreto por una costumbre.\n\n**En palabras simples.** Para un día concreto usas `el`; para lo que se repite, `los`. La fecha se forma con `el + número + de + mes`, por ejemplo `Llego el dos de mayo`. Pregunta rápida: ¿pasa una sola vez? Entonces `el lunes`; si pasa cada semana, `los lunes`.\n\n**La idea.** Los días y las fechas dicen cuándo ocurre algo y no necesitan preposición.\n\n**La forma:**\n- Un día concreto: `el lunes`, `el viernes`.\n- Costumbre: `los lunes`, `los sábados`, `los domingos`.\n- Fecha: `el` + número cardinal + `de` + mes + `de` + año.\n- Primer día del mes: `el uno` o `el primero`.\n- Meses y días se escriben con minúscula.\n- Negación y pregunta: el día no cambia: `¿Qué día es hoy?`.\n\n**Cuándo se usa:**\n- Citas y planes: el jueves, el próximo martes.\n- Rutinas: cada semana, siempre los lunes.\n- Cumpleaños y fiestas: el diez de abril.\n\n**Cuándo NO se usa.** Con `hoy es` no hace falta artículo: `hoy es lunes`. Con meses solos se usa `en`: `en mayo`, que es otra idea. Prueba rápida: ¿día o número de día? `el`; ¿solo el mes? `en`.\n\n**Errores típicos:**\n- Poner `en` en lugar de `el`, o quitar `el` ante la fecha de un suceso.\n- Dejar el día en singular después de `los`.\n- Olvidar `de` entre el número y el mes.\n- Escribir días o meses con mayúscula.\n- Usar el ordinal (`quinto`) en vez del número (`cinco`).\n\n**Registro y uso.** En cartas formales se escribe `Madrid, 3 de junio de 2025`, sin artículo.\n\n**Excepciones y datos útiles:**\n- `Lunes`, `martes`, `miércoles`, `jueves` y `viernes` no cambian en plural: `los lunes`.",
+      "llmDescription": "Días y fechas: el lunes, los sábados, el cinco de mayo, sin en, con de, minúsculas, número cardinal salvo primero.",
+      "examples": [
+        {
+          "wrong": "Tengo un examen en lunes.",
+          "correct": "Tengo un examen el lunes.",
+          "note": "Un día concreto lleva el, no en."
+        },
+        {
+          "wrong": "La boda es veinte de julio.",
+          "correct": "La boda es el veinte de julio.",
+          "note": "Falta el ante la fecha."
+        },
+        {
+          "wrong": "Los sábado limpio mi habitación.",
+          "correct": "Los sábados limpio mi habitación.",
+          "note": "Después de los, sábado va en plural."
+        },
+        {
+          "wrong": "¿Trabajas los domingo por la tarde?",
+          "correct": "¿Trabajas los domingos por la tarde?",
+          "note": "Domingo necesita la -s del plural."
+        },
+        {
+          "wrong": "Mi cumpleaños es el ocho marzo.",
+          "correct": "Mi cumpleaños es el ocho de marzo.",
+          "note": "Falta de antes de marzo."
+        },
+        {
+          "wrong": "Volvemos el quince de agosto 2026.",
+          "correct": "Volvemos el quince de agosto de 2026.",
+          "note": "Falta de antes del año."
+        },
+        {
+          "wrong": "El curso termina en Junio.",
+          "correct": "El curso termina en junio.",
+          "note": "Los meses se escriben con minúscula."
+        },
+        {
+          "wrong": "Nos reunimos el Viernes por la tarde.",
+          "correct": "Nos reunimos el viernes por la tarde.",
+          "note": "Los días se escriben con minúscula."
+        },
+        {
+          "wrong": "La fiesta es el quinto de mayo.",
+          "correct": "La fiesta es el cinco de mayo.",
+          "note": "En fechas se usa cinco, no quinto."
+        },
+        {
+          "wrong": "Ella nació el décimo de enero.",
+          "correct": "Ella nació el diez de enero.",
+          "note": "Se usa el número diez, no décimo."
+        }
+      ],
+      "tagIds": [
+        "es.tag.a1",
+        "es.tag.minor",
+        "es.tag.articles",
+        "es.tag.talking_about_future",
+        "es.tag.everyday"
+      ]
+    },
+    {
+      "id": "es.rule.place_expressions",
+      "title": "Expresiones de lugar con de",
+      "description": "**Para qué te sirve.** Para decir dónde está algo: las llaves, una tienda, tu silla. Sin estas expresiones no puedes guiar a nadie ni encontrar nada en casa.\n\n**En palabras simples.** Muchas expresiones de lugar necesitan `de` antes del nombre. La fórmula es `estar + expresión + de + nombre`, por ejemplo `El gato está debajo de la cama`. Pregunta rápida: ¿después viene un nombre? Entonces pon `de`; si no viene nada, no.\n\n**La idea.** La expresión sitúa una cosa respecto a otra. La segunda cosa se une con `de`.\n\n**La forma:**\n- `encima de`, `debajo de`, `dentro de`, `fuera de`.\n- `delante de`, `detrás de`, `al lado de`.\n- `cerca de`, `lejos de`, `enfrente de`.\n- `entre` + una cosa + `y` + otra; no lleva `de`.\n- `de` + `el` se une en `del`.\n- Negación y pregunta: `no está cerca de...`, `¿Dónde está?`.\n\n**Cuándo se usa:**\n- Para situar objetos: encima, debajo, dentro.\n- Para orientarse en la calle: cerca, lejos, enfrente, al lado.\n- Para colocar entre dos puntos: entre ... y ...\n\n**Cuándo NO se usa.** Si no nombras la segunda cosa, la expresión va sola: `vivo cerca`. Las preposiciones simples `en` y `a` son otra regla. Prueba rápida: ¿hay un punto de referencia? Usa `de`.\n\n**Errores típicos:**\n- Omitir `de` antes del nombre.\n- No contraer `de el` en `del`.\n- Decir `a lado de` en lugar de `al lado de`.\n- Usar `a` en lugar de `de` después de `detrás`, `delante` o `lejos`.\n- Unir las dos cosas de `entre` con `a` en lugar de `y`.\n\n**Registro y uso.** Son habituales al hablar y al escribir; no cambian con la formalidad.\n\n**Excepciones y datos útiles:**\n- `Enfrente de` se puede decir también `enfrente a`.",
+      "llmDescription": "Lugar: debajo de, encima de, al lado de, detrás de, delante de, lejos de, entre ... y; contracción del; no preposiciones simples a o en.",
+      "examples": [
+        {
+          "wrong": "Las llaves están debajo la mesa.",
+          "correct": "Las llaves están debajo de la mesa.",
+          "note": "Falta de después de debajo."
+        },
+        {
+          "wrong": "Mi casa está cerca la estación.",
+          "correct": "Mi casa está cerca de la estación.",
+          "note": "Falta de después de cerca."
+        },
+        {
+          "wrong": "El banco está al lado de el cine.",
+          "correct": "El banco está al lado del cine.",
+          "note": "De y el se unen en del."
+        },
+        {
+          "wrong": "No aparques delante de el garaje.",
+          "correct": "No aparques delante del garaje.",
+          "note": "Se dice del, no de el."
+        },
+        {
+          "wrong": "La farmacia está a lado del bar.",
+          "correct": "La farmacia está al lado del bar.",
+          "note": "La expresión es al lado, no a lado."
+        },
+        {
+          "wrong": "¿Te sientas a lado de Juan?",
+          "correct": "¿Te sientas al lado de Juan?",
+          "note": "Falta el artículo: al lado de."
+        },
+        {
+          "wrong": "El niño se esconde detrás a la puerta.",
+          "correct": "El niño se esconde detrás de la puerta.",
+          "note": "Detrás pide de, no a."
+        },
+        {
+          "wrong": "Trabajamos lejos a nuestra casa.",
+          "correct": "Trabajamos lejos de nuestra casa.",
+          "note": "Lejos pide de, no a."
+        },
+        {
+          "wrong": "El cine está entre el bar a la plaza.",
+          "correct": "El cine está entre el bar y la plaza.",
+          "note": "Con entre, las dos cosas se unen con y."
+        },
+        {
+          "wrong": "Guardo la foto entre el diccionario a la carpeta.",
+          "correct": "Guardo la foto entre el diccionario y la carpeta.",
+          "note": "Entre no usa a; se une con y."
+        }
+      ],
+      "tagIds": [
+        "es.tag.a1",
+        "es.tag.major",
+        "es.tag.prepositions",
+        "es.tag.describing_things",
+        "es.tag.everyday"
+      ]
+    },
+    {
+      "id": "es.rule.polite_requests",
+      "title": "Pedir cosas con ¿Me pone?",
+      "description": "**Para qué te sirve.** Para pedir un café, la cuenta o la sal en la mesa. Una petición mal formada puede sonar brusca o no entenderse.\n\n**En palabras simples.** Para pedir una cosa con amabilidad haces una pregunta con `me` y añades `por favor`. La fórmula es `¿Me + verbo + cosa?`, por ejemplo `¿Me pone un zumo, por favor?`. Pregunta rápida: ¿tratas de `usted`? `¿Me pone...?`; ¿de `tú`? `¿Me pones...?`.\n\n**La idea.** La pregunta deja al otro la posibilidad de decir que no; por eso suena más amable que una orden.\n\n**La forma:**\n- A una persona de `usted`: `¿Me pone / Me trae / Me da` + cosa.\n- A una persona de `tú`: `¿Me pones / Me traes / Me das` + cosa.\n- Para un grupo que pide: `nos` en lugar de `me`.\n- El verbo va en presente normal, como para informar.\n- `me` o `nos` va delante del verbo.\n- Negación: `¿No me traes agua?` suena a queja, no a petición.\n- `por favor` va al final o al principio.\n\n**Cuándo se usa:**\n- En bares y restaurantes: un café, la cuenta.\n- En tiendas: una bolsa, el cambio.\n- En casa o en la mesa: la sal, el pan.\n\n**Cuándo NO se usa.** Para pedir permiso o una acción con `puedo` o `puede` más otro verbo hay otra regla. Prueba rápida: ¿pides una cosa? `¿Me pone...?`; ¿una acción? `¿Puede...?`.\n\n**Errores típicos:**\n- Usar la forma de las órdenes o de los deseos: `¿Me ponga...?`.\n- Dejar el verbo sin conjugar: `¿Me poner...?`.\n- Poner `me` o `nos` detrás del verbo: `¿Trae me...?`.\n- Mezclar `usted` con la forma de `tú`: `¿usted me pones?`.\n- Decir `para favor` o `por favour` en lugar de `por favor`.\n\n**Registro y uso.** Con `tú` en ambientes de confianza; con `usted` ante desconocidos mayores o en trámites.\n\n**Excepciones y datos útiles:**\n- `Quería un café` es también una petición amable y habitual en tiendas.",
+      "llmDescription": "Pedir cosas: ¿Me pone, me traes, nos da + cosa?, presente, pronombre delante, usted o tú, por favor; no poder + infinitivo ni imperativo.",
+      "examples": [
+        {
+          "wrong": "¿Me ponga un café con leche, por favor?",
+          "correct": "¿Me pone un café con leche, por favor?",
+          "note": "En la pregunta se usa pone, no ponga."
+        },
+        {
+          "wrong": "¿Me traiga la cuenta, por favor?",
+          "correct": "¿Me trae la cuenta, por favor?",
+          "note": "Se pregunta con trae, no con traiga."
+        },
+        {
+          "wrong": "¿Me poner un vaso de agua, por favor?",
+          "correct": "¿Me pone un vaso de agua, por favor?",
+          "note": "El verbo va conjugado: pone."
+        },
+        {
+          "wrong": "¿Nos traer más pan, por favor?",
+          "correct": "¿Nos trae más pan, por favor?",
+          "note": "Traer debe ser trae."
+        },
+        {
+          "wrong": "¿Trae me la cuenta cuando pueda?",
+          "correct": "¿Me trae la cuenta cuando pueda?",
+          "note": "Me va delante de trae."
+        },
+        {
+          "wrong": "¿Das nos una bolsa, por favor?",
+          "correct": "¿Nos das una bolsa, por favor?",
+          "note": "Nos va delante de das."
+        },
+        {
+          "wrong": "¿Usted me pones un bocadillo de jamón?",
+          "correct": "¿Usted me pone un bocadillo de jamón?",
+          "note": "Con usted se dice pone."
+        },
+        {
+          "wrong": "¿Me das usted el cambio, por favor?",
+          "correct": "¿Me da usted el cambio, por favor?",
+          "note": "Con usted se dice da, no das."
+        },
+        {
+          "wrong": "Un bocadillo de queso, para favor.",
+          "correct": "Un bocadillo de queso, por favor.",
+          "note": "La fórmula es por favor, no para favor."
+        },
+        {
+          "wrong": "Por favour, ¿puede hablar más despacio?",
+          "correct": "Por favor, ¿puede hablar más despacio?",
+          "note": "Se escribe favor, sin u."
+        }
+      ],
+      "tagIds": [
+        "es.tag.a1",
+        "es.tag.minor",
+        "es.tag.register_politeness",
+        "es.tag.requests_offers_permission",
+        "es.tag.everyday"
+      ]
+    },
+    {
+      "id": "es.rule.frequency_adverbs",
+      "title": "Adverbios de frecuencia",
+      "description": "**Para qué te sirve.** Para contar tus costumbres: cuántas veces haces deporte, comes fuera o llamas a tu familia. Sin estas palabras no se sabe si algo pasa mucho o casi nunca.\n\n**En palabras simples.** Palabras como `siempre`, `a veces` o `nunca` dicen con qué frecuencia pasa algo. La fórmula es `adverbio + verbo` o `verbo + adverbio`, por ejemplo `Siempre desayuno en casa`. Pregunta rápida: ¿responde a cuántas veces? Entonces es una expresión de frecuencia.\n\n**La idea.** Ordenan la frecuencia de más a menos: siempre, casi siempre, normalmente, a menudo, a veces, casi nunca, nunca.\n\n**La forma:**\n- Antes o después del verbo: `siempre como`, `como siempre`.\n- `a menudo` y `a veces` son expresiones fijas.\n- Veces: `una vez a la semana`, `dos veces al día`, `tres veces al mes`.\n- Con tiempos compuestos: el adverbio no separa `he` y el participio.\n- Todos los periodos: `todos los días`, `todas las noches`.\n- Pregunta: `¿Cuántas veces...?`, `¿Con qué frecuencia...?`.\n\n**Cuándo se usa:**\n- Con rutinas en presente: desayuno, estudio, corro.\n- Con costumbres pasadas y experiencias: siempre he vivido.\n- Para contestar `¿cada cuánto?`.\n\n**Cuándo NO se usa.** Para un momento concreto se usa la hora o la fecha, no la frecuencia. Prueba rápida: ¿se repite? Frecuencia. ¿Pasa una sola vez? Fecha u hora. El uso de `no` con `nunca` pertenece a la negación.\n\n**Errores típicos:**\n- Decir `a la semana` sin el artículo: `a semana`.\n- Escribir o decir mal `a veces`: `a vez`, `a veses`.\n- Decir `a menuda` o `al menudo` en lugar de `a menudo`.\n- Poner el adverbio entre `he` y el participio.\n- Olvidar `los` o `las` en `todos los días`.\n\n**Registro y uso.** `A menudo` es algo más cuidado que `muchas veces`.\n\n**Excepciones y datos útiles:**\n- `Jamás` significa `nunca` y es más fuerte.",
+      "llmDescription": "Frecuencia: siempre, a menudo, a veces, nunca, una vez a la semana, todos los días; forma fija, artículo, sin separar he y participio.",
+      "examples": [
+        {
+          "wrong": "Voy al gimnasio dos veces a semana.",
+          "correct": "Voy al gimnasio dos veces a la semana.",
+          "note": "Falta la antes de semana."
+        },
+        {
+          "wrong": "Mi padre toma la pastilla una vez a día.",
+          "correct": "Mi padre toma la pastilla una vez al día.",
+          "note": "Se dice al día, con artículo."
+        },
+        {
+          "wrong": "A vez comemos pescado en casa.",
+          "correct": "A veces comemos pescado en casa.",
+          "note": "La expresión es a veces, en plural."
+        },
+        {
+          "wrong": "¿Cenáis fuera a veses?",
+          "correct": "¿Cenáis fuera a veces?",
+          "note": "Veces se escribe con c."
+        },
+        {
+          "wrong": "Voy al cine a menuda con mis amigas.",
+          "correct": "Voy al cine a menudo con mis amigas.",
+          "note": "La expresión es a menudo, sin cambios."
+        },
+        {
+          "wrong": "Al menudo mis vecinos hacen ruido.",
+          "correct": "A menudo mis vecinos hacen ruido.",
+          "note": "Se dice a menudo, no al menudo."
+        },
+        {
+          "wrong": "He siempre querido visitar Perú.",
+          "correct": "Siempre he querido visitar Perú.",
+          "note": "Siempre no puede separar he y querido."
+        },
+        {
+          "wrong": "Has nunca probado este queso, ¿verdad?",
+          "correct": "Nunca has probado este queso, ¿verdad?",
+          "note": "Nunca no va entre has y probado."
+        },
+        {
+          "wrong": "Estudio español todos días.",
+          "correct": "Estudio español todos los días.",
+          "note": "Falta los antes de días."
+        },
+        {
+          "wrong": "Todas noches leo antes de dormir.",
+          "correct": "Todas las noches leo antes de dormir.",
+          "note": "Falta las antes de noches."
+        }
+      ],
+      "tagIds": [
+        "es.tag.a1",
+        "es.tag.minor",
+        "es.tag.quantifiers",
+        "es.tag.talking_about_present",
+        "es.tag.everyday"
+      ]
+    },
+    {
       "id": "es.rule.possessive_adjectives",
       "title": "Adjetivos posesivos átonos",
       "description": "**Para qué te sirve.** Para decir que algo es tuyo, de tu familia o de otra persona: mi casa, tu amigo, su coche. Es muy habitual al presentarte y hablar de tu vida.\n\n**En palabras simples.** Se ponen delante del nombre y concuerdan con lo que se posee, no con el dueño: `mi libro`, `mis libros`, `nuestra casa`.\n\n**La idea.** El posesivo dice a quién pertenece algo. En español concuerda con la cosa poseída, no con el poseedor, y se coloca antes del sustantivo sin artículo.\n\n**La forma:**\n- Un solo poseedor: `mi/mis`, `tu/tus`, `su/sus`.\n- Varios poseedores: `nuestro/nuestra/nuestros/nuestras`, `vuestro/vuestra/vuestros/vuestras`, `su/sus`.\n- Posición: posesivo + sustantivo, sin artículo antes.\n- Concordancia: `mi, tu, su` solo cambian en número; `nuestro` y `vuestro` cambian en género y número.\n- Pronombre `tú` lleva tilde; el posesivo `tu` no.\n\n**Cuándo se usa:**\n- Para indicar pertenencia: mi casa, tus llaves.\n- Para parentesco y relaciones: mis padres, su jefe.\n- Con partes del cuerpo se prefiere el artículo: me duele la cabeza.\n\n**Cuándo NO se usa.** Si el posesivo va después del sustantivo o solo, se usan las formas tónicas (mío, tuyo, suyo), que son otra regla. Prueba rápida: ¿va antes del sustantivo? Forma corta (`mi`); ¿va después o solo? Forma larga (`mío`).\n\n**Errores típicos:**\n- Concordar con el poseedor y no con la cosa: decir mis hermano.\n- Poner artículo antes de la forma corta: el tu libro.\n- Confundir `tú` (pronombre) con `tu` (posesivo).\n\n**Registro y uso.** `Su` es ambiguo: puede ser de él, de ella, de usted o de ellos; se aclara con `de él, de ella, de ustedes`.\n\n**Excepciones y datos útiles:**\n- `Vuestro` se usa solo en España; en América se usa `su` también para ustedes.\n- Con partes del cuerpo y ropa se usa el artículo definido, no el posesivo.",
@@ -3053,6 +3508,331 @@
         "es.tag.minor",
         "es.tag.subordination",
         "es.tag.linking_ideas",
+        "es.tag.everyday"
+      ]
+    },
+    {
+      "id": "es.rule.otro_without_article",
+      "title": "Otro sin artículo indefinido",
+      "description": "**Para qué te sirve.** Para pedir más de algo, cambiar de talla en una tienda o proponer otro día. Es muy frecuente en bares, compras y planes.\n\n**En palabras simples.** `Otro` significa uno más o uno distinto y no lleva `un` delante. La fórmula es `otro + nombre`, por ejemplo `Quiero otro café`. Pregunta rápida: ¿vas a poner `un` antes de `otro`? Entonces quítalo.\n\n**La idea.** `Otro` ya incluye la idea de uno; por eso no necesita artículo indefinido.\n\n**La forma:**\n- Concuerda: `otro`, `otra`, `otros`, `otras`.\n- Sin `un`, `una`, `unos`, `unas`.\n- Sí admite `el`, `la`, `los`, `las`: `el otro día`.\n- Con números: el número va detrás: `otros dos`, `otras tres`.\n- Para más cantidad del mismo tipo: `otro café` o `un café más`.\n- Negación y pregunta: `no quiero otro`, `¿Quieres otra?`.\n\n**Cuándo se usa:**\n- Para pedir uno más: otra ronda, otro trozo.\n- Para cambiar: otra talla, otro día.\n- Para hablar del segundo elemento: el otro, la otra.\n\n**Cuándo NO se usa.** Para sumar cantidad sin contar se usa `más`: `más agua`. Prueba rápida: ¿se cuenta de uno en uno? `otro`; ¿es una masa? `más`.\n\n**Errores típicos:**\n- Decir `un otro` o `una otra`.\n- No concordar `otro` con el nombre.\n- Poner el número antes de `otros`: `dos otros`.\n- Juntar `otro` y `más` delante del nombre: `otro más café`.\n- Cambiar el orden y decir `el día otro`.\n\n**Registro y uso.** Es igual al hablar y al escribir.\n\n**Excepciones y datos útiles:**\n- `Ningún otro` y `algún otro` son combinaciones correctas.\n- `Otro tanto` significa la misma cantidad.",
+      "llmDescription": "Otro, otra, otros sin un/una, concordancia con el nombre, orden otros dos y el otro día; no un otro ni otro más antes del nombre.",
+      "examples": [
+        {
+          "wrong": "¿Me trae un otro café, por favor?",
+          "correct": "¿Me trae otro café, por favor?",
+          "note": "Sobra un antes de otro."
+        },
+        {
+          "wrong": "Busco una otra talla de esta camisa.",
+          "correct": "Busco otra talla de esta camisa.",
+          "note": "Sobra una antes de otra."
+        },
+        {
+          "wrong": "Podemos quedar otro semana.",
+          "correct": "Podemos quedar otra semana.",
+          "note": "Semana es femenino: otra."
+        },
+        {
+          "wrong": "Tengo otro dudas sobre el examen.",
+          "correct": "Tengo otras dudas sobre el examen.",
+          "note": "Dudas pide otras."
+        },
+        {
+          "wrong": "Necesitamos dos otros platos.",
+          "correct": "Necesitamos otros dos platos.",
+          "note": "Otros va antes del número dos."
+        },
+        {
+          "wrong": "Quedan tres otras habitaciones libres.",
+          "correct": "Quedan otras tres habitaciones libres.",
+          "note": "El orden es otras tres."
+        },
+        {
+          "wrong": "¿Quieres otro más trozo de tarta?",
+          "correct": "¿Quieres otro trozo de tarta?",
+          "note": "Sobra más entre otro y el nombre."
+        },
+        {
+          "wrong": "Ponme otra más cerveza, por favor.",
+          "correct": "Ponme otra cerveza, por favor.",
+          "note": "Otra ya indica una más; sobra más."
+        },
+        {
+          "wrong": "El día otro vi a tu hermano.",
+          "correct": "El otro día vi a tu hermano.",
+          "note": "Otro va antes de día."
+        },
+        {
+          "wrong": "La puerta otra está cerrada.",
+          "correct": "La otra puerta está cerrada.",
+          "note": "Otra va antes del nombre."
+        }
+      ],
+      "tagIds": [
+        "es.tag.a2",
+        "es.tag.minor",
+        "es.tag.determiners",
+        "es.tag.describing_things",
+        "es.tag.everyday"
+      ]
+    },
+    {
+      "id": "es.rule.todo_cada",
+      "title": "Todo y cada",
+      "description": "**Para qué te sirve.** Para hablar de la totalidad: todos los días, cada persona, toda la tarde. Son palabras muy comunes en horarios, normas y rutinas.\n\n**En palabras simples.** `Todo` abarca el conjunto y lleva artículo; `cada` mira uno por uno y va con singular. La fórmula es `todo + artículo + nombre`, por ejemplo `Leo todos los días`. Pregunta rápida: ¿piensas en uno por uno? `cada`; ¿en el grupo entero? `todo`.\n\n**La idea.** `Todo` suma las partes; `cada` las separa, aunque hablen de muchas.\n\n**La forma:**\n- `todo el`, `toda la`, `todos los`, `todas las` + nombre.\n- `cada` + nombre singular; no cambia nunca.\n- `cada uno de` + plural; `cada una de` si es femenino.\n- `todo el mundo` significa todas las personas y usa verbo singular.\n- `cada` + número + plural: `cada dos horas`.\n- Negación: `no todos`; pregunta: `¿todos los días?`.\n\n**Cuándo se usa:**\n- Grupos enteros: todos los alumnos.\n- Periodos completos: toda la mañana.\n- Elementos uno a uno: cada habitación, cada vez.\n\n**Cuándo NO se usa.** Para una cantidad no completa se usan `muchos` o `algunos`, que son otra regla. Prueba rápida: ¿son absolutamente todos? `todos`; ¿la mayoría? `muchos`.\n\n**Errores típicos:**\n- Omitir el artículo después de `todo`: `todos días`.\n- Poner plural después de `cada`: `cada días`.\n- No concordar `todo` con el nombre: `todo la noche`.\n- Decir `cada de` en lugar de `cada uno de`.\n- Usar verbo en plural con `todo el mundo`.\n\n**Registro y uso.** Son neutros y habituales en cualquier contexto.\n\n**Excepciones y datos útiles:**\n- `Todo` sin nombre significa todas las cosas: `todo está bien`.",
+      "llmDescription": "Todo el/toda la/todos los + nombre, cada + singular, cada uno de, todo el mundo con verbo singular; concordancia de todo.",
+      "examples": [
+        {
+          "wrong": "Hago deporte todas semanas.",
+          "correct": "Hago deporte todas las semanas.",
+          "note": "Falta las después de todas."
+        },
+        {
+          "wrong": "Todos estudiantes tienen un libro.",
+          "correct": "Todos los estudiantes tienen un libro.",
+          "note": "Falta los después de todos."
+        },
+        {
+          "wrong": "Cada niños recibe un regalo.",
+          "correct": "Cada niño recibe un regalo.",
+          "note": "Cada va con singular: niño."
+        },
+        {
+          "wrong": "Cambiamos las toallas cada días.",
+          "correct": "Cambiamos las toallas cada día.",
+          "note": "Después de cada va día."
+        },
+        {
+          "wrong": "Trabajé todo la noche.",
+          "correct": "Trabajé toda la noche.",
+          "note": "Noche es femenino: toda."
+        },
+        {
+          "wrong": "Se comió toda el pastel.",
+          "correct": "Se comió todo el pastel.",
+          "note": "Pastel es masculino: todo."
+        },
+        {
+          "wrong": "Cada de ustedes recibirá un correo.",
+          "correct": "Cada uno de ustedes recibirá un correo.",
+          "note": "Falta uno entre cada y de."
+        },
+        {
+          "wrong": "Cada de las casas tiene jardín.",
+          "correct": "Cada una de las casas tiene jardín.",
+          "note": "Falta una antes de de."
+        },
+        {
+          "wrong": "Todo el mundo saben la respuesta.",
+          "correct": "Todo el mundo sabe la respuesta.",
+          "note": "Todo el mundo lleva verbo singular."
+        },
+        {
+          "wrong": "¿Todo el mundo están listos?",
+          "correct": "¿Todo el mundo está listo?",
+          "note": "Con todo el mundo, verbo y adjetivo en singular."
+        }
+      ],
+      "tagIds": [
+        "es.tag.a2",
+        "es.tag.minor",
+        "es.tag.quantifiers",
+        "es.tag.describing_things",
+        "es.tag.everyday"
+      ]
+    },
+    {
+      "id": "es.rule.preterite_stem_change",
+      "title": "Indefinido con cambio de vocal",
+      "description": "**Para qué te sirve.** Para contar lo que alguien pidió, sintió o durmió ayer. Aparece a menudo en historias y anécdotas.\n\n**En palabras simples.** Algunos verbos terminados en `-ir` cambian la vocal solo cuando habla de `él`, `ella`, `usted` o de `ellos`, `ustedes`. La fórmula es `raíz cambiada + -ió / -ieron`, por ejemplo `Ella pidió una sopa`. Pregunta rápida: ¿el sujeto es él o ellos? Entonces cambia; si es yo o tú, no.\n\n**La idea.** El cambio solo afecta a la tercera persona; las demás siguen la forma normal.\n\n**La forma:**\n- `e` pasa a `i`: `pedir` → `pidió`, `pidieron`; `sentir` → `sintió`, `sintieron`.\n- Igual: `servir`, `repetir`, `seguir`, `preferir`, `vestir`.\n- `o` pasa a `u`: `dormir` → `durmió`, `durmieron`; `morir` → `murió`, `murieron`.\n- `yo`, `tú`, `nosotros`, `vosotros`: sin cambio: `pedí`, `dormiste`.\n- Negación y pregunta: la forma no cambia.\n- Los verbos en `-ar` y `-er` con cambio en presente no cambian aquí: `pensó`, `volvió`.\n\n**Cuándo se usa:**\n- Hechos terminados: ayer, anoche, la semana pasada.\n- Con él, ella, usted, ellos, ustedes.\n\n**Cuándo NO se usa.** Los irregulares como `tuvo` o `dijo` son otra regla. Prueba rápida: ¿es un verbo en `-ir` que cambia en presente? Entonces revisa la tercera persona.\n\n**Errores típicos:**\n- No cambiar la `e` por `i` en la tercera persona: `pedió`.\n- No cambiar la `o` por `u`: `dormieron`.\n- Aplicar el cambio a `yo`, `tú` o `nosotros`: `pidí`.\n- Usar el diptongo del presente: `duermió`.\n- Cambiar la vocal de verbos en `-ar` como `pensar`: `pinsó`.\n\n**Registro y uso.** Es igual en todos los registros.\n\n**Excepciones y datos útiles:**\n- `Reír` hace `rio`, `rieron`, sin tilde en `rio`.",
+      "llmDescription": "Indefinido de -ir con cambio e>i y o>u solo en él/ellos (pidió, sintieron, durmió, murieron); no en yo, tú, nosotros ni verbos en -ar.",
+      "examples": [
+        {
+          "wrong": "Mi hermana pedió una pizza.",
+          "correct": "Mi hermana pidió una pizza.",
+          "note": "En tercera persona la e pasa a i."
+        },
+        {
+          "wrong": "El camarero servió la sopa fría.",
+          "correct": "El camarero sirvió la sopa fría.",
+          "note": "Servir cambia a sirvió."
+        },
+        {
+          "wrong": "Los niños dormieron toda la tarde.",
+          "correct": "Los niños durmieron toda la tarde.",
+          "note": "La o de dormir pasa a u."
+        },
+        {
+          "wrong": "Su abuelo morió hace un año.",
+          "correct": "Su abuelo murió hace un año.",
+          "note": "Morir cambia a murió."
+        },
+        {
+          "wrong": "Ayer pidí la cuenta muy tarde.",
+          "correct": "Ayer pedí la cuenta muy tarde.",
+          "note": "Con yo no hay cambio: pedí."
+        },
+        {
+          "wrong": "Anoche yo durmí muy poco.",
+          "correct": "Anoche yo dormí muy poco.",
+          "note": "Con yo se mantiene la o: dormí."
+        },
+        {
+          "wrong": "Ella duermió en casa de Ana.",
+          "correct": "Ella durmió en casa de Ana.",
+          "note": "No hay diptongo ue: durmió."
+        },
+        {
+          "wrong": "Ustedes prefierieron quedarse en casa.",
+          "correct": "Ustedes prefirieron quedarse en casa.",
+          "note": "Sobra el diptongo ie; la forma es prefirieron."
+        },
+        {
+          "wrong": "Mi padre pinsó mucho antes de decidir.",
+          "correct": "Mi padre pensó mucho antes de decidir.",
+          "note": "Pensar es en -ar y no cambia."
+        },
+        {
+          "wrong": "La reunión de hoy empizó muy tarde.",
+          "correct": "La reunión de hoy empezó muy tarde.",
+          "note": "Empezar es en -ar: empezó."
+        }
+      ],
+      "tagIds": [
+        "es.tag.a2",
+        "es.tag.major",
+        "es.tag.past_tenses",
+        "es.tag.talking_about_past",
+        "es.tag.common"
+      ]
+    },
+    {
+      "id": "es.rule.mente_adverbs",
+      "title": "Adverbios terminados en -mente",
+      "description": "**Para qué te sirve.** Para decir cómo se hace algo: hablar despacio, contestar rápidamente, explicar claramente. Con ellos das detalles de una acción.\n\n**En palabras simples.** Muchos adverbios se forman con el adjetivo femenino más `-mente`. La fórmula es `adjetivo femenino + mente`, por ejemplo `Habla lentamente`. Pregunta rápida: ¿responde a cómo se hace? Usa el adverbio.\n\n**La idea.** El adjetivo describe una cosa; el adverbio describe una acción.\n\n**La forma:**\n- Adjetivo en `-o`: se usa la forma en `-a`: `rápido` → `rápidamente`.\n- Adjetivo sin cambio de género: se añade directo: `feliz` → `felizmente`.\n- La tilde del adjetivo se conserva: `fácil` → `fácilmente`.\n- Si el adjetivo no tiene tilde, el adverbio tampoco: `lentamente`.\n- Se escribe en una sola palabra.\n- `bueno` y `malo` tienen formas propias: `bien`, `mal`.\n\n**Cuándo se usa:**\n- Para decir la manera: explica claramente.\n- Para la frecuencia o el grado: normalmente, totalmente.\n- Para valorar un hecho: afortunadamente.\n\n**Cuándo NO se usa.** Para describir una persona o cosa se usa el adjetivo. Prueba rápida: ¿se refiere al nombre? Adjetivo. ¿Se refiere al verbo? Adverbio.\n\n**Errores típicos:**\n- Partir del masculino: `rápidomente`.\n- Quitar la tilde que tenía el adjetivo: `facilmente`.\n- Añadir tilde a un adverbio que no la tiene: `lentaménte`.\n- Escribirlo separado: `clara mente`.\n- Usar `bueno` o `malo` para decir cómo se hace algo.\n\n**Registro y uso.** Muchos seguidos hacen pesado el texto; se puede decir `con cuidado`, por ejemplo.\n\n**Excepciones y datos útiles:**\n- En una serie, solo el último lleva `-mente`: `clara y brevemente`.",
+      "llmDescription": "Adverbios en -mente: femenino + mente (rápidamente), tilde del adjetivo (fácilmente), una palabra; bien y mal frente a bueno y malo.",
+      "examples": [
+        {
+          "wrong": "Camina rápidomente hacia la parada.",
+          "correct": "Camina rápidamente hacia la parada.",
+          "note": "Se parte del femenino rápida."
+        },
+        {
+          "wrong": "Contestó tranquilomente a todas las preguntas.",
+          "correct": "Contestó tranquilamente a todas las preguntas.",
+          "note": "Se usa tranquila, no tranquilo."
+        },
+        {
+          "wrong": "Puedes resolverlo facilmente.",
+          "correct": "Puedes resolverlo fácilmente.",
+          "note": "Falta la tilde de fácil."
+        },
+        {
+          "wrong": "Ella habla unicamente francés en casa.",
+          "correct": "Ella habla únicamente francés en casa.",
+          "note": "Únicamente conserva la tilde de única."
+        },
+        {
+          "wrong": "Conduce lentaménte cuando llueve.",
+          "correct": "Conduce lentamente cuando llueve.",
+          "note": "Lenta no tiene tilde; el adverbio tampoco."
+        },
+        {
+          "wrong": "Normálmente ceno a las nueve.",
+          "correct": "Normalmente ceno a las nueve.",
+          "note": "Normal no lleva tilde."
+        },
+        {
+          "wrong": "El profesor explica clara mente la lección.",
+          "correct": "El profesor explica claramente la lección.",
+          "note": "Claramente se escribe en una palabra."
+        },
+        {
+          "wrong": "Gracias, has trabajado perfecta mente.",
+          "correct": "Gracias, has trabajado perfectamente.",
+          "note": "Se escribe junto: perfectamente."
+        },
+        {
+          "wrong": "Mi madre cocina muy bueno.",
+          "correct": "Mi madre cocina muy bien.",
+          "note": "Para cómo cocina se usa bien."
+        },
+        {
+          "wrong": "Ayer dormimos malo por el ruido.",
+          "correct": "Ayer dormimos mal por el ruido.",
+          "note": "El adverbio es mal, no malo."
+        }
+      ],
+      "tagIds": [
+        "es.tag.a2",
+        "es.tag.minor",
+        "es.tag.gender_number",
+        "es.tag.describing_things",
+        "es.tag.common"
+      ]
+    },
+    {
+      "id": "es.rule.poco_bastante_demasiado",
+      "title": "Poco, bastante y demasiado",
+      "description": "**Para qué te sirve.** Para decir si hay mucha o poca cantidad: poco dinero, demasiado ruido, bastante tiempo. Ayudan a quejarse, comprar y opinar.\n\n**En palabras simples.** Delante de un nombre cambian para coincidir con él; delante de un adjetivo no cambian. La fórmula es `demasiado/a + nombre`, por ejemplo `Hay demasiada gente`. Pregunta rápida: ¿va con un nombre? Concuerda; ¿va con un adjetivo? Queda igual.\n\n**La idea.** Miden la cantidad: `poco` es insuficiente, `bastante` es suficiente y `demasiado` es más de lo necesario.\n\n**La forma:**\n- Con nombre: `poco/poca/pocos/pocas`, `demasiado/a/os/as`.\n- `bastante` solo cambia en número: `bastantes`.\n- Con adjetivo o adverbio: `poco`, `bastante`, `demasiado`, invariables.\n- `un poco de` + nombre que no se cuenta: `un poco de sal`.\n- Con nombres que se cuentan: `unos pocos`, `unas pocas`.\n- Negación y pregunta: `¿No es demasiado caro?`.\n\n**Cuándo se usa:**\n- Cantidades de cosas: tiempo, dinero, personas.\n- Grado de una cualidad: demasiado caro.\n\n**Cuándo NO se usa.** `Muy` y `mucho` son otra regla. Prueba rápida: ¿quieres decir que sobra? `demasiado`, no `mucho`.\n\n**Errores típicos:**\n- No concordar `poco` o `demasiado` con el nombre: `demasiado gente`.\n- Cambiar la forma ante un adjetivo: `demasiada cara`.\n- Dejar `bastante` en singular ante un nombre plural.\n- Olvidar `de` en `un poco de`.\n- Usar `un poco de` con cosas que se cuentan: `un poco de amigos`.\n\n**Registro y uso.** `Un poco` suaviza una queja: `un poco caro`.\n\n**Excepciones y datos útiles:**\n- `Poco` sin `un` tiene sentido negativo; `un poco` es positivo.",
+      "llmDescription": "Poco, bastante, demasiado: concordancia ante nombre, invariables ante adjetivo, un poco de + nombre no contable, unos pocos.",
+      "examples": [
+        {
+          "wrong": "Hay demasiado gente en el metro.",
+          "correct": "Hay demasiada gente en el metro.",
+          "note": "Gente es femenino: demasiada."
+        },
+        {
+          "wrong": "Tengo poco ganas de salir.",
+          "correct": "Tengo pocas ganas de salir.",
+          "note": "Ganas es femenino plural: pocas."
+        },
+        {
+          "wrong": "Esta chaqueta es demasiada cara.",
+          "correct": "Esta chaqueta es demasiado cara.",
+          "note": "Ante adjetivo, demasiado no cambia."
+        },
+        {
+          "wrong": "La niña está poca contenta hoy.",
+          "correct": "La niña está poco contenta hoy.",
+          "note": "Poco no cambia ante un adjetivo."
+        },
+        {
+          "wrong": "Ya tenemos bastante sillas.",
+          "correct": "Ya tenemos bastantes sillas.",
+          "note": "Bastante va en plural: bastantes."
+        },
+        {
+          "wrong": "Ana conoce bastante lugares de la ciudad.",
+          "correct": "Ana conoce bastantes lugares de la ciudad.",
+          "note": "Lugares es plural: bastantes."
+        },
+        {
+          "wrong": "¿Quieres un poco leche en el café?",
+          "correct": "¿Quieres un poco de leche en el café?",
+          "note": "Falta de después de un poco."
+        },
+        {
+          "wrong": "Añade un poco sal a la sopa.",
+          "correct": "Añade un poco de sal a la sopa.",
+          "note": "Antes de sal falta de."
+        },
+        {
+          "wrong": "Tengo un poco de amigos en Lima.",
+          "correct": "Tengo unos pocos amigos en Lima.",
+          "note": "Amigos se cuenta: unos pocos."
+        },
+        {
+          "wrong": "En verano leí un poco de libros.",
+          "correct": "En verano leí unos pocos libros.",
+          "note": "Libros se cuenta: unos pocos."
+        }
+      ],
+      "tagIds": [
+        "es.tag.a2",
+        "es.tag.minor",
+        "es.tag.quantifiers",
+        "es.tag.describing_things",
         "es.tag.everyday"
       ]
     },
@@ -4616,6 +5396,136 @@
         "es.tag.b1",
         "es.tag.minor",
         "es.tag.connectors",
+        "es.tag.linking_ideas",
+        "es.tag.common"
+      ]
+    },
+    {
+      "id": "es.rule.consequence_connectors",
+      "title": "Consecuencia con así que",
+      "description": "**Para qué te sirve.** Para contar qué pasó por culpa de algo: llovía y por eso te quedaste en casa. Sin estas palabras el oyente no sabe qué es causa y qué es resultado.\n\n**En palabras simples.** Primero dices la causa y después el resultado, unidos con una palabra de consecuencia. La fórmula es `causa, así que + resultado`, por ejemplo `Estaba cansado, así que me acosté`. Pregunta rápida: ¿lo que sigue es el resultado? Usa `así que`; si es la causa, usa `porque`.\n\n**La idea.** Estas palabras miran hacia delante: anuncian lo que ocurrió después como efecto de lo anterior.\n\n**La forma:**\n- `así que` + resultado, con coma antes.\n- `por eso` + resultado, después de coma o punto y coma.\n- `por lo tanto` + resultado, en textos cuidados.\n- `entonces` + resultado, muy usado al hablar.\n- `tan` + adjetivo o adverbio + `que` + resultado.\n- `tanto` + `que` después del verbo: `comió tanto que...`.\n- Negación y pregunta: `así que no fui`, `¿así que te vas?`.\n\n**Cuándo se usa:**\n- Para explicar una decisión: por eso, así que.\n- Para sacar una conclusión: por lo tanto.\n- Para marcar intensidad: tan... que, tanto... que.\n\n**Cuándo NO se usa.** Para dar la causa se usa `porque`. Prueba rápida: la frase que sigue responde a ¿por qué? `porque`; responde a ¿y qué pasó? `así que`.\n\n**Errores típicos:**\n- Decir `por la tanto` o `por tanto lo` en lugar de `por lo tanto`.\n- Escribir `así qué` con tilde en lugar de `así que`.\n- Decir `por ese` o `por esa` en lugar de `por eso`.\n- Usar `como` en lugar de `que` después de `tan`.\n- Usar `tanto` delante de un adjetivo en lugar de `tan`.\n\n**Registro y uso.** `Así que` y `entonces` son propios del habla; `por lo tanto` es más formal.\n\n**Excepciones y datos útiles:**\n- `De modo que` significa lo mismo que `así que`.",
+      "llmDescription": "Consecuencia: así que, por eso, por lo tanto, tan... que, tanto que; resultado tras causa; forma fija, sin tilde en que, tan ante adjetivo.",
+      "examples": [
+        {
+          "wrong": "No he reservado; por la tanto, no hay mesa.",
+          "correct": "No he reservado; por lo tanto, no hay mesa.",
+          "note": "La expresión es por lo tanto, no por la tanto."
+        },
+        {
+          "wrong": "Los datos son falsos; por tanto lo, no sirven.",
+          "correct": "Los datos son falsos; por lo tanto, no sirven.",
+          "note": "El orden correcto es por lo tanto."
+        },
+        {
+          "wrong": "Mañana hay examen, así qué esta noche estudio.",
+          "correct": "Mañana hay examen, así que esta noche estudio.",
+          "note": "En así que, que va sin tilde."
+        },
+        {
+          "wrong": "No tengo coche, así qué voy en autobús.",
+          "correct": "No tengo coche, así que voy en autobús.",
+          "note": "Sobra la tilde de qué."
+        },
+        {
+          "wrong": "El banco estaba cerrado; por ese no pagué.",
+          "correct": "El banco estaba cerrado; por eso no pagué.",
+          "note": "La expresión es por eso, no por ese."
+        },
+        {
+          "wrong": "Ana está enferma, por esa no vendrá hoy.",
+          "correct": "Ana está enferma, por eso no vendrá hoy.",
+          "note": "Se dice por eso, no por esa."
+        },
+        {
+          "wrong": "Hacía tan frío como nadie salió.",
+          "correct": "Hacía tan frío que nadie salió.",
+          "note": "Después de tan frío se usa que."
+        },
+        {
+          "wrong": "Hablas tan rápido como no te entiendo.",
+          "correct": "Hablas tan rápido que no te entiendo.",
+          "note": "El resultado se une con que, no como."
+        },
+        {
+          "wrong": "Estaba tanto cansado que me dormí en el sofá.",
+          "correct": "Estaba tan cansado que me dormí en el sofá.",
+          "note": "Ante adjetivo se usa tan."
+        },
+        {
+          "wrong": "La película fue tanto aburrida que nos fuimos.",
+          "correct": "La película fue tan aburrida que nos fuimos.",
+          "note": "Aburrida es adjetivo: tan, no tanto."
+        }
+      ],
+      "tagIds": [
+        "es.tag.b1",
+        "es.tag.major",
+        "es.tag.connectors",
+        "es.tag.linking_ideas",
+        "es.tag.everyday"
+      ]
+    },
+    {
+      "id": "es.rule.relative_donde",
+      "title": "Relativo de lugar donde",
+      "description": "**Para qué te sirve.** Para hablar de sitios sin repetirlos: el barrio donde creciste, el bar donde quedas. Une dos ideas en una sola frase y evita malentendidos al explicar direcciones.\n\n**En palabras simples.** Para añadir información sobre un lugar usas `donde`, sin tilde. La fórmula es `lugar + donde + frase`, por ejemplo `Esa es la casa donde nací`. Pregunta rápida: ¿hablas de un sitio y de algo que pasa en él? Usa `donde`; si no es un sitio, usa `que`.\n\n**La idea.** `Donde` sustituye a un lugar ya nombrado y abre una frase que lo describe.\n\n**La forma:**\n- `el lugar + donde + verbo`.\n- Con movimiento hacia allí: `a donde` o `adonde`.\n- Origen: `de donde`.\n- Paso: `por donde`.\n- No se repite el lugar con `allí` dentro de la frase.\n- Sin tilde, excepto en preguntas: `¿dónde?`.\n- Negación: `el sitio donde no hay luz`; pregunta: `¿Es la tienda donde trabajas?`.\n\n**Cuándo se usa:**\n- Lugares: ciudad, casa, parque, tienda.\n- Sitios abstractos: una web, una reunión.\n\n**Cuándo NO se usa.** Para personas y cosas que no son un lugar se usa `que`. Para el tiempo se usa `en que`. Prueba rápida: ¿es dónde pasa algo? `donde`; ¿es cuándo? `en que`.\n\n**Errores típicos:**\n- Escribir `dónde` con tilde cuando no es pregunta.\n- Usar solo `que` cuando se necesita decir en qué sitio.\n- Añadir `allí` después de `donde`.\n- Omitir `de` cuando se trata del origen.\n- Juntar `que` y `donde` en la misma unión.\n\n**Registro y uso.** `En el que` es equivalente y algo más cuidado: `la casa en la que vivo`.\n\n**Excepciones y datos útiles:**\n- `Donde` puede ir sin lugar nombrado: `siéntate donde quieras`.",
+      "llmDescription": "Relativo de lugar donde sin tilde, a donde, de donde; sin repetir allí ni que donde; no pregunta dónde ni relativo que para personas.",
+      "examples": [
+        {
+          "wrong": "Este es el parque dónde juego al fútbol.",
+          "correct": "Este es el parque donde juego al fútbol.",
+          "note": "Sin pregunta, donde no lleva tilde."
+        },
+        {
+          "wrong": "Busco un bar dónde se pueda charlar.",
+          "correct": "Busco un bar donde se pueda charlar.",
+          "note": "Aquí donde es relativo y va sin tilde."
+        },
+        {
+          "wrong": "La casa que vivo tiene un jardín.",
+          "correct": "La casa donde vivo tiene un jardín.",
+          "note": "Falta indicar el lugar: donde."
+        },
+        {
+          "wrong": "¿Es esta la oficina que trabajas?",
+          "correct": "¿Es esta la oficina donde trabajas?",
+          "note": "Para el sitio de trabajo se usa donde."
+        },
+        {
+          "wrong": "El hotel donde dormimos allí era barato.",
+          "correct": "El hotel donde dormimos era barato.",
+          "note": "Sobra allí; donde ya indica el lugar."
+        },
+        {
+          "wrong": "Visité el pueblo donde mi madre nació allí.",
+          "correct": "Visité el pueblo donde mi madre nació.",
+          "note": "No se repite el lugar con allí."
+        },
+        {
+          "wrong": "La ciudad donde vengo es muy tranquila.",
+          "correct": "La ciudad de donde vengo es muy tranquila.",
+          "note": "Falta de para indicar el origen."
+        },
+        {
+          "wrong": "El país donde son mis abuelos es pequeño.",
+          "correct": "El país de donde son mis abuelos es pequeño.",
+          "note": "Ser de un sitio pide de donde."
+        },
+        {
+          "wrong": "Conozco una tienda que donde venden pan.",
+          "correct": "Conozco una tienda donde venden pan.",
+          "note": "Sobra que delante de donde."
+        },
+        {
+          "wrong": "No entres en la sala que donde hay examen.",
+          "correct": "No entres en la sala donde hay examen.",
+          "note": "Que y donde no van juntos aquí."
+        }
+      ],
+      "tagIds": [
+        "es.tag.b1",
+        "es.tag.minor",
+        "es.tag.subordination",
         "es.tag.linking_ideas",
         "es.tag.common"
       ]

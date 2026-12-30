@@ -1,6 +1,6 @@
 {
   "lang": "pt",
-  "version": 4,
+  "version": 5,
   "groups": [
     {
       "id": "pt.group.level",
@@ -1727,6 +1727,462 @@
       ]
     },
     {
+      "id": "pt.rule.telling_time",
+      "title": "Dizer as horas",
+      "description": "**Porquê aprender** — Precisamos das horas para marcar encontros, apanhar o autocarro e chegar a tempo ao trabalho. Quem não as diz bem pode chegar à hora errada.\n\n**Em palavras simples** — Para a hora usa-se `é` com uma só hora e `são` com várias. Para dizer quando algo acontece usa-se `à` ou `às`.\n`é` + `uma hora` / `meio-dia`; `são` + `duas, três ... horas`\n`São três e um quarto.`\nFalas de uma hora só (uma, meio-dia, meia-noite)? Então `é`. Caso contrário, `são`.\n\n**A ideia** — A frase com as horas diz que momento do dia é agora ou em que momento algo acontece. A palavra `hora` é feminina, por isso os números um e dois ficam no feminino.\n\n**A forma**\n- pergunta: `Que horas são?` / `A que horas é a aula?`\n- agora: `é` + `uma hora`, `meio-dia`, `meia-noite`\n- agora: `são` + `duas horas`, `nove horas`\n- minutos: hora + `e` + minutos (`e dez`, `e um quarto`, `e meia`)\n- quando: `à uma`, `às duas`, `ao meio-dia`, `à meia-noite`\n- negativa: `não` antes de `é` ou `são`\n\n**Quando se usa**\n- perguntar a hora: `que horas`\n- horários de aulas, lojas, transportes: `começa`, `abre`, `fecha`, `chega`\n\n**Quando NÃO se usa**\n- Para datas usa-se o dia e o mês, não `são`\n- Teste: é um relógio? Horas com `é` ou `são`. É um calendário? Data\n\n**Erros típicos**\n- Usar `é` com várias horas: `é três horas`, por copiar a forma de `é uma hora`.\n- Usar `são` com `uma hora` ou `meio-dia`: `são uma hora`, por copiar as outras horas.\n- Pôr o número no masculino: `um hora`, `dois horas`, `duas e meio`.\n- Esquecer o acento em `às` ou `à` quando se diz a que hora: `começa as nove`.\n- Usar `em` para a hora: `em nove horas`, em vez de `às nove`.\n\n**Registo e uso** — Na conversa usa-se a contagem até doze com `da manhã`, `da tarde`, `da noite`. Em horários escritos aparece a contagem até vinte e quatro.\n\n**Exceções e curiosidades** — `Meio-dia e meia` usa `meia` porque se refere a meia hora.",
+      "llmDescription": "Dizer a hora: é uma hora, meio-dia; são duas horas; a que horas com à, às, ao; género de uma, duas, meia; é e são trocados.",
+      "examples": [
+        {
+          "wrong": "Agora é três horas.",
+          "correct": "Agora são três horas.",
+          "note": "Com três horas usa-se são, não é."
+        },
+        {
+          "wrong": "Já é dez e vinte.",
+          "correct": "Já são dez e vinte.",
+          "note": "Dez horas é plural e pede são."
+        },
+        {
+          "wrong": "São uma hora em ponto.",
+          "correct": "É uma hora em ponto.",
+          "note": "Com uma hora usa-se é."
+        },
+        {
+          "wrong": "Desculpe, já são meio-dia?",
+          "correct": "Desculpe, já é meio-dia?",
+          "note": "Meio-dia pede é, não são."
+        },
+        {
+          "wrong": "São dois horas da tarde.",
+          "correct": "São duas horas da tarde.",
+          "note": "Hora é feminino: duas, não dois."
+        },
+        {
+          "wrong": "A loja fecha às sete e meio.",
+          "correct": "A loja fecha às sete e meia.",
+          "note": "Meia hora: diz-se meia, não meio."
+        },
+        {
+          "wrong": "O filme começa as nove.",
+          "correct": "O filme começa às nove.",
+          "note": "Para dizer quando, as precisa de acento: às."
+        },
+        {
+          "wrong": "Vemo-nos a uma e um quarto.",
+          "correct": "Vemo-nos à uma e um quarto.",
+          "note": "Antes de uma hora escreve-se à."
+        },
+        {
+          "wrong": "O autocarro chega em oito horas da manhã.",
+          "correct": "O autocarro chega às oito horas da manhã.",
+          "note": "A hora marca-se com às, não com em."
+        },
+        {
+          "wrong": "Não posso ir em cinco da tarde.",
+          "correct": "Não posso ir às cinco da tarde.",
+          "note": "Trocar em por às antes das cinco."
+        }
+      ],
+      "tagIds": [
+        "pt.tag.a1",
+        "pt.tag.major",
+        "pt.tag.gender_number",
+        "pt.tag.prepositions",
+        "pt.tag.sentence_building",
+        "pt.tag.everyday"
+      ]
+    },
+    {
+      "id": "pt.rule.days_and_dates",
+      "title": "Dias, meses e datas",
+      "description": "**Porquê aprender** — Falamos de dias e datas para marcar uma consulta, combinar um jantar ou dizer quando fazemos anos. Uma palavra errada antes do dia confunde quem ouve.\n\n**Em palavras simples** — Cada tipo de tempo tem a sua palavra pequena: `na` segunda-feira, `em` maio, `de` manhã.\n`na/no` + dia; `em` + mês ou ano; `aos/às` + dias que se repetem\n`Faço anos em maio.`\nÉ um dia da semana? Então `na` ou `no`. É um mês? Então `em`.\n\n**A ideia** — O falante situa um acontecimento no calendário. A palavra antes do tempo depende de ser um dia, um mês, um hábito ou uma parte do dia.\n\n**A forma**\n- um dia: `na segunda-feira`, `na sexta-feira`, `no sábado`, `no domingo`\n- hábito: `às segundas-feiras`, `aos sábados`, `aos domingos`\n- mês e ano: `em março`, `em 2025`, sem artigo\n- data: dia + `de` + mês (`três de maio`)\n- partes do dia: `de manhã`, `de tarde`, `à noite`\n- negativa: `não` antes do verbo; pergunta: `Quando?`, `Que dia é hoje?`\n\n**Quando se usa**\n- marcar um encontro: `vou`, `temos`, `há`\n- hábitos: dias no plural (`aos sábados`)\n- aniversários e feriados: data com `de`\n\n**Quando NÃO se usa**\n- Para as horas usa-se `à` ou `às` com o número da hora\n- Teste: é uma hora do relógio? `às três`. É um dia? `na`, `no`\n\n**Erros típicos**\n- Usar `em` antes do dia da semana sem artigo: `em segunda-feira`.\n- Trocar o género do dia: `no sexta-feira`, `na sábado`. Os dias com `-feira` são femininos; sábado e domingo masculinos.\n- Pôr artigo antes do mês: `no maio`.\n- Esquecer `de` entre o dia e o mês: `três maio`.\n- Dizer `na manhã` para a parte do dia em geral, em vez de `de manhã`.\n- Usar `em` para um hábito: `em sábados`, em vez de `aos sábados`.\n\n**Registo e uso** — Na fala diz-se muitas vezes só `na segunda` ou `na sexta`.\n\n**Exceções e curiosidades** — O primeiro dia do mês pode dizer-se `um de maio` ou `o primeiro de maio`.",
+      "llmDescription": "Calendário: na segunda-feira, no sábado, aos domingos, em maio, três de maio, de manhã; preposição, artigo ou de errado.",
+      "examples": [
+        {
+          "wrong": "Tenho consulta em segunda-feira.",
+          "correct": "Tenho consulta na segunda-feira.",
+          "note": "Com o dia da semana usa-se na."
+        },
+        {
+          "wrong": "Partimos no sexta-feira.",
+          "correct": "Partimos na sexta-feira.",
+          "note": "Sexta-feira é feminino: na."
+        },
+        {
+          "wrong": "Vens cá na sábado?",
+          "correct": "Vens cá no sábado?",
+          "note": "Sábado é masculino: no."
+        },
+        {
+          "wrong": "Faço anos no maio.",
+          "correct": "Faço anos em maio.",
+          "note": "O mês não leva artigo: em."
+        },
+        {
+          "wrong": "As aulas começam no setembro.",
+          "correct": "As aulas começam em setembro.",
+          "note": "Antes de setembro usa-se em, sem artigo."
+        },
+        {
+          "wrong": "Hoje é doze junho.",
+          "correct": "Hoje é doze de junho.",
+          "note": "Falta de entre o dia e o mês."
+        },
+        {
+          "wrong": "Ela nasceu a sete abril.",
+          "correct": "Ela nasceu a sete de abril.",
+          "note": "Falta de antes do mês abril."
+        },
+        {
+          "wrong": "Na manhã bebo sempre café.",
+          "correct": "De manhã bebo sempre café.",
+          "note": "A parte do dia em geral pede de manhã."
+        },
+        {
+          "wrong": "Em sábados vamos ao mercado.",
+          "correct": "Aos sábados vamos ao mercado.",
+          "note": "Para o hábito usa-se aos sábados."
+        },
+        {
+          "wrong": "Não trabalho em domingos.",
+          "correct": "Não trabalho aos domingos.",
+          "note": "Domingos repetidos pedem aos."
+        }
+      ],
+      "tagIds": [
+        "pt.tag.a1",
+        "pt.tag.minor",
+        "pt.tag.prepositions",
+        "pt.tag.sentence_building",
+        "pt.tag.everyday"
+      ]
+    },
+    {
+      "id": "pt.rule.compound_numbers",
+      "title": "Números com a conjunção e",
+      "description": "**Porquê aprender** — Dizemos números grandes para preços, idades, moradas e anos. Se faltar ou sobrar uma palavra, o ouvinte pode escrever o número errado.\n\n**Em palavras simples** — Entre centenas, dezenas e unidades põe-se `e`. Depois de `mil` só se põe `e` quando vem um número pequeno ou uma centena certa.\n`centenas e dezenas e unidades`\n`São duzentos e trinta e cinco euros.`\nDepois de `mil` vem menos de cem ou uma centena certa? Então `e`. Caso contrário, sem `e`.\n\n**A ideia** — Os números compostos leem-se como uma soma, e a palavra `e` liga as partes dentro do mesmo grupo.\n\n**A forma**\n- 11 a 19 têm nome próprio: `onze`, `doze`, `catorze`, `dezasseis`, `dezassete`, `dezanove`\n- dezena + `e` + unidade: `vinte e um`\n- centena + `e` + dezena + `e` + unidade: `cento e vinte e cinco`\n- `mil` + `e` + número abaixo de cem: `mil e cinco`\n- `mil` + `e` + centena certa: `mil e quinhentos`\n- `mil` + centena com mais partes: sem `e` depois de `mil` (`mil quinhentos e vinte`)\n- na pergunta e na negativa o número não muda\n\n**Quando se usa**\n- preços: `custa`, `euros`\n- idades, anos e moradas: `anos`, `número`\n\n**Quando NÃO se usa**\n- Entre milhares e uma centena seguida de outras partes não há `e`\n- Teste: o que vem depois de `mil` é uma centena com resto? Sem `e`. É só a centena ou só dezenas? Com `e`\n\n**Erros típicos**\n- Esquecer `e` entre dezena e unidade: `vinte um`.\n- Esquecer `e` depois da centena: `cento vinte`.\n- Construir 16 a 19 como soma: `dez e seis`, em vez de `dezasseis`.\n- Esquecer `e` depois de `mil` antes de um número pequeno ou de uma centena certa: `mil cinco`.\n- Pôr `e` depois de `mil` antes de uma centena com resto: `mil e quinhentos e vinte`.\n\n**Registo e uso** — A regra vale na fala e na escrita por extenso, por exemplo em cheques e contratos.\n\n**Exceções e curiosidades** — Em português europeu diz-se `dezasseis`, `dezassete` e `dezanove`; no Brasil a grafia é diferente.",
+      "llmDescription": "Números compostos por extenso: vinte e um, cento e vinte e cinco, mil e quinhentos, dezasseis; conjunção e em falta ou a mais.",
+      "examples": [
+        {
+          "wrong": "A minha mãe tem cinquenta dois anos.",
+          "correct": "A minha mãe tem cinquenta e dois anos.",
+          "note": "Falta e entre cinquenta e dois."
+        },
+        {
+          "wrong": "O bilhete custa vinte três euros.",
+          "correct": "O bilhete custa vinte e três euros.",
+          "note": "Falta e antes de três."
+        },
+        {
+          "wrong": "Este livro tem cento vinte páginas.",
+          "correct": "Este livro tem cento e vinte páginas.",
+          "note": "Falta e depois de cento."
+        },
+        {
+          "wrong": "Moro no número trezentos quarenta.",
+          "correct": "Moro no número trezentos e quarenta.",
+          "note": "Falta e entre trezentos e quarenta."
+        },
+        {
+          "wrong": "Somos dez e seis na turma.",
+          "correct": "Somos dezasseis na turma.",
+          "note": "Dez e seis deve ser dezasseis."
+        },
+        {
+          "wrong": "Ele tem dez e sete anos.",
+          "correct": "Ele tem dezassete anos.",
+          "note": "Para 17 usa-se dezassete."
+        },
+        {
+          "wrong": "A escola foi fundada em mil novecentos.",
+          "correct": "A escola foi fundada em mil e novecentos.",
+          "note": "Centena certa depois de mil pede e."
+        },
+        {
+          "wrong": "A estrada tem mil cinco metros.",
+          "correct": "A estrada tem mil e cinco metros.",
+          "note": "Número pequeno depois de mil pede e."
+        },
+        {
+          "wrong": "Pagámos mil e duzentos e trinta euros.",
+          "correct": "Pagámos mil duzentos e trinta euros.",
+          "note": "Não há e entre mil e duzentos e trinta."
+        },
+        {
+          "wrong": "Não são dois mil e trezentos e um alunos.",
+          "correct": "Não são dois mil trezentos e um alunos.",
+          "note": "O e depois de mil está a mais."
+        }
+      ],
+      "tagIds": [
+        "pt.tag.a1",
+        "pt.tag.minor",
+        "pt.tag.determiners",
+        "pt.tag.describing_things",
+        "pt.tag.common"
+      ]
+    },
+    {
+      "id": "pt.rule.frequency_adverbs",
+      "title": "Expressões de frequência",
+      "description": "**Porquê aprender** — Quando falamos da rotina, dizemos quantas vezes fazemos algo: ir ao ginásio, ligar à família, comer peixe. Sem estas palavras a rotina fica incompleta.\n\n**Em palavras simples** — Há palavras fixas para dizer a frequência. Cada uma tem a sua forma certa.\n`sempre`, `muitas vezes`, `às vezes`, `de vez em quando`, `nunca`, número + `vez(es) por` + período\n`Vou à piscina duas vezes por semana.`\nQueres dizer quantas vezes em cada período? Então número + `vezes por`. Caso contrário, escolhe uma palavra como `sempre` ou `às vezes`.\n\n**A ideia** — O falante mostra com que regularidade a ação se repete, desde sempre até nunca.\n\n**A forma**\n- `sempre`, `raramente`, `nunca`\n- `muitas vezes`, `poucas vezes` (`vez` é feminino)\n- `às vezes`, `de vez em quando`\n- `todos os dias`, `todas as semanas`, `todos os meses`\n- `uma vez por dia`, `três vezes por mês`\n- a expressão costuma vir depois do verbo ou no início da frase; `nunca` pode vir antes do verbo\n- pergunta: `Quantas vezes por semana?`\n\n**Quando se usa**\n- hábitos no presente: `costumo`, `vou`, `faço`\n- hábitos no passado: `ia`, `fazia`\n\n**Quando NÃO se usa**\n- Para dizer há quanto tempo algo dura, usa-se `há` ou `desde`, não a frequência\n- Teste: repete-se? Frequência. Continua sem parar desde um momento? `há` ou `desde`\n\n**Erros típicos**\n- Dizer `em vezes` ou `as vezes` sem acento, em vez de `às vezes`.\n- Pôr `muito` ou `muitos` antes de `vezes`: `muitos vezes`.\n- Errar a concordância em `todos os dias` e `todas as semanas`, ou esquecer o artigo: `todos dias`.\n- Usar `para` ou `de` no lugar de `por`: `uma vez para semana`.\n- Dizer `de vez em quanto`, por confusão com `quanto`, em vez de `de vez em quando`.\n\n**Registo e uso** — `Por vezes` é um pouco mais formal do que `às vezes`.\n\n**Exceções e curiosidades** — `Semana` é feminino: `todas as semanas`; `mês` e `ano` são masculinos.",
+      "llmDescription": "Frequência: sempre, às vezes, muitas vezes, de vez em quando, todos os dias, duas vezes por semana; forma ou concordância errada.",
+      "examples": [
+        {
+          "wrong": "Em vezes vou a pé para o trabalho.",
+          "correct": "Às vezes vou a pé para o trabalho.",
+          "note": "A expressão certa é às vezes."
+        },
+        {
+          "wrong": "Ela telefona-me as vezes à noite.",
+          "correct": "Ela telefona-me às vezes à noite.",
+          "note": "Falta o acento grave em às."
+        },
+        {
+          "wrong": "Comemos fora muitos vezes.",
+          "correct": "Comemos fora muitas vezes.",
+          "note": "Vez é feminino: muitas vezes."
+        },
+        {
+          "wrong": "Eles viajam de comboio muito vezes.",
+          "correct": "Eles viajam de comboio muitas vezes.",
+          "note": "Muito deve concordar com vezes."
+        },
+        {
+          "wrong": "Tomo o pequeno-almoço cedo todos dias.",
+          "correct": "Tomo o pequeno-almoço cedo todos os dias.",
+          "note": "Falta o artigo os antes de dias."
+        },
+        {
+          "wrong": "Vais ao ginásio todos as semanas?",
+          "correct": "Vais ao ginásio todas as semanas?",
+          "note": "Semana é feminino: todas."
+        },
+        {
+          "wrong": "Rego as plantas uma vez para semana.",
+          "correct": "Rego as plantas uma vez por semana.",
+          "note": "Com a frequência usa-se por, não para."
+        },
+        {
+          "wrong": "Vejo os meus avós duas vezes de mês.",
+          "correct": "Vejo os meus avós duas vezes por mês.",
+          "note": "De deve ser por antes de mês."
+        },
+        {
+          "wrong": "De vez em quanto cozinho peixe.",
+          "correct": "De vez em quando cozinho peixe.",
+          "note": "A expressão termina em quando."
+        },
+        {
+          "wrong": "Não faz mal comer bolo de vez em quanto.",
+          "correct": "Não faz mal comer bolo de vez em quando.",
+          "note": "Quanto deve ser quando nesta expressão."
+        }
+      ],
+      "tagIds": [
+        "pt.tag.a1",
+        "pt.tag.minor",
+        "pt.tag.gender_number",
+        "pt.tag.talking_about_present",
+        "pt.tag.everyday"
+      ]
+    },
+    {
+      "id": "pt.rule.polite_requests",
+      "title": "Pedidos com queria e podia",
+      "description": "**Porquê aprender** — No café, na loja ou na rua pedimos coisas a desconhecidos. Um pedido bem construído soa simpático e é logo entendido.\n\n**Em palavras simples** — Para pedir uma coisa diz-se `queria` e o nome. Para pedir uma ação diz-se `pode` ou `podia` e o verbo na forma que termina em -r.\n`queria` + coisa; `pode / podia` + verbo em -r\n`Podia repetir, por favor?`\nQueres um objeto? Então `queria` + nome. Queres que alguém faça algo? Então `podia` + verbo em -r.\n\n**A ideia** — `Queria` e `podia` falam de agora, mas soam mais suaves do que `quero` e `posso`. O falante mostra respeito sem perder clareza.\n\n**A forma**\n- `queria` + nome: `queria um café`\n- `queria` + verbo em -r: `queria pagar`\n- `pode` ou `podia` (o senhor, a senhora, você) + verbo em -r\n- `podes` ou `podias` (tu) + verbo em -r\n- `posso` + verbo em -r, para pedir autorização\n- negativa em pergunta: `Não se importa de esperar?`\n- no fim junta-se `por favor` ou `se faz favor`\n\n**Quando se usa**\n- em cafés, lojas, hotéis: `queria`, `por favor`\n- para pedir ajuda: `pode`, `podia`\n- para pedir autorização: `posso`\n\n**Quando NÃO se usa**\n- Para ordens diretas a quem se trata por tu, usa-se o imperativo\n- Teste: estás a pedir com cortesia? `queria`, `podia`. Estás a mandar? Imperativo\n\n**Erros típicos**\n- Conjugar o verbo depois de `pode` ou `podia`: `pode ajuda`.\n- Pôr `de` ou `a` entre `queria` e o que vem depois: `queria de um café`.\n- Trocar a pessoa de `poder`: `o senhor podes`.\n- Usar a forma em -ndo depois de `queria` ou `posso`: `queria pagando`.\n- Pôr `que` antes do nome: `queria que um bolo`.\n\n**Registo e uso** — `Podia` é um pouco mais delicado do que `pode`. `Gostaria de` é mais formal do que `queria`.\n\n**Exceções e curiosidades** — Ao balcão ouve-se muitas vezes a brincadeira «Queria? Já não quer?», mas `queria` é a forma normal.",
+      "llmDescription": "Pedido cortês: queria, pode, podia, posso mais nome ou infinitivo; verbo conjugado, gerúndio, preposição ou que a mais, pessoa errada.",
+      "examples": [
+        {
+          "wrong": "Pode ajuda-me, por favor?",
+          "correct": "Pode ajudar-me, por favor?",
+          "note": "Depois de pode vem ajudar, não ajuda."
+        },
+        {
+          "wrong": "Podias fechas a janela?",
+          "correct": "Podias fechar a janela?",
+          "note": "Depois de podias usa-se fechar."
+        },
+        {
+          "wrong": "Queria de uma garrafa de água.",
+          "correct": "Queria uma garrafa de água.",
+          "note": "O de depois de queria está a mais."
+        },
+        {
+          "wrong": "Queríamos a reservar uma mesa.",
+          "correct": "Queríamos reservar uma mesa.",
+          "note": "Não se põe a antes de reservar."
+        },
+        {
+          "wrong": "A senhora podes repetir, por favor?",
+          "correct": "A senhora pode repetir, por favor?",
+          "note": "Com a senhora usa-se pode."
+        },
+        {
+          "wrong": "Tu podia passar-me o sal?",
+          "correct": "Tu podias passar-me o sal?",
+          "note": "Com tu a forma é podias."
+        },
+        {
+          "wrong": "Queria pagando com cartão.",
+          "correct": "Queria pagar com cartão.",
+          "note": "Depois de queria usa-se pagar, não pagando."
+        },
+        {
+          "wrong": "Posso entrando um momento?",
+          "correct": "Posso entrar um momento?",
+          "note": "Entrando deve ser entrar depois de posso."
+        },
+        {
+          "wrong": "Queria que um pastel de nata.",
+          "correct": "Queria um pastel de nata.",
+          "note": "O que antes do nome está a mais."
+        },
+        {
+          "wrong": "Queríamos que a conta, se faz favor.",
+          "correct": "Queríamos a conta, se faz favor.",
+          "note": "Antes de a conta não se põe que."
+        }
+      ],
+      "tagIds": [
+        "pt.tag.a1",
+        "pt.tag.minor",
+        "pt.tag.infinitive",
+        "pt.tag.requests_offers_permission",
+        "pt.tag.everyday"
+      ]
+    },
+    {
+      "id": "pt.rule.muito_pouco",
+      "title": "Muito e pouco",
+      "description": "**Porquê aprender** — Falamos de quantidade a toda a hora: muito trabalho, poucas horas de sono, muito frio. Sem concordância certa a frase soa logo estranha.\n\n**Em palavras simples** — Antes de um nome, `muito` e `pouco` mudam como o nome. Junto de um verbo ou de um adjetivo nunca mudam.\n`muito/a/os/as` + nome; `muito` + adjetivo; verbo + `muito`\n`Tenho muitas perguntas.`\nA seguir vem um nome? Então concorda. Caso contrário, fica `muito` ou `pouco`.\n\n**A ideia** — A mesma palavra pode contar coisas ou medir a força de uma qualidade ou de uma ação. Só no primeiro caso acompanha o nome.\n\n**A forma**\n- nome masculino: `muito dinheiro`, `poucos dias`\n- nome feminino: `muita água`, `poucas pessoas`\n- antes de adjetivo: `muito cansada`, `pouco simpáticos`\n- depois de verbo: `trabalhamos muito`, `dormem pouco`\n- `um pouco de` + nome: `um pouco de pão`\n- negativa: `não` antes do verbo; pergunta: `Há muita gente?`\n\n**Quando se usa**\n- quantidade de coisas ou pessoas: antes do nome\n- intensidade: antes de adjetivo ou depois de verbo\n- pequena quantidade com sentido positivo: `um pouco de`\n\n**Quando NÃO se usa**\n- Com um número exato usa-se o número, não `muito`\n- Teste: queres só uma pequena porção? `um pouco de`. Queres dizer que não chega? `pouco`\n\n**Erros típicos**\n- Não concordar antes do nome: `muito pessoas`, `pouca dinheiro`.\n- Concordar antes do adjetivo: `muita cansada`.\n- Mudar a palavra depois do verbo: `trabalham muitos`.\n- Esquecer `de` em `um pouco de`: `um pouco água`.\n- Pôr `de` entre `muito` e o nome: `muitos de amigos`.\n\n**Registo e uso** — `Pouco` tem um sentido de falta; `um pouco de` diz que há alguma coisa.\n\n**Exceções e curiosidades** — `Gente` é feminino e singular: `muita gente`.",
+      "llmDescription": "Quantidade com muito, pouco, um pouco de: concordam antes de nome, invariáveis com adjetivo ou verbo; concordância errada ou de mal usado.",
+      "examples": [
+        {
+          "wrong": "Há muito pessoas na praia.",
+          "correct": "Há muitas pessoas na praia.",
+          "note": "Antes de pessoas usa-se muitas."
+        },
+        {
+          "wrong": "Tenho pouca dinheiro este mês.",
+          "correct": "Tenho pouco dinheiro este mês.",
+          "note": "Dinheiro é masculino: pouco."
+        },
+        {
+          "wrong": "Ela está muita cansada hoje.",
+          "correct": "Ela está muito cansada hoje.",
+          "note": "Antes de adjetivo muito não muda."
+        },
+        {
+          "wrong": "As casas são poucas caras aqui.",
+          "correct": "As casas são pouco caras aqui.",
+          "note": "Antes de caras fica pouco."
+        },
+        {
+          "wrong": "Os meus filhos comem muitos.",
+          "correct": "Os meus filhos comem muito.",
+          "note": "Depois do verbo usa-se muito."
+        },
+        {
+          "wrong": "Nós dormimos poucos durante a semana.",
+          "correct": "Nós dormimos pouco durante a semana.",
+          "note": "Depois de dormir usa-se pouco."
+        },
+        {
+          "wrong": "Quero um pouco leite no café.",
+          "correct": "Quero um pouco de leite no café.",
+          "note": "Falta de depois de um pouco."
+        },
+        {
+          "wrong": "Podes dar-me um pouco pão?",
+          "correct": "Podes dar-me um pouco de pão?",
+          "note": "Falta de antes de pão."
+        },
+        {
+          "wrong": "Ele tem muitos de amigos.",
+          "correct": "Ele tem muitos amigos.",
+          "note": "O de entre muitos e amigos está a mais."
+        },
+        {
+          "wrong": "Não tenho muito de tempo.",
+          "correct": "Não tenho muito tempo.",
+          "note": "Antes de tempo não se põe de."
+        }
+      ],
+      "tagIds": [
+        "pt.tag.a1",
+        "pt.tag.minor",
+        "pt.tag.determiners",
+        "pt.tag.describing_things",
+        "pt.tag.everyday"
+      ]
+    },
+    {
+      "id": "pt.rule.precisar_querer",
+      "title": "Precisar de e querer",
+      "description": "**Porquê aprender** — Para dizer o que nos faz falta ou o que desejamos usamos estes dois verbos todos os dias: na farmácia, no trabalho, em casa. Um deles pede uma pequena palavra que o outro não pede.\n\n**Em palavras simples** — `Precisar` pede `de` antes da coisa de que sentimos falta. `Querer` liga-se diretamente.\n`precisar de` + coisa; `querer` + coisa ou verbo em -r\n`Preciso de um médico.`\nO verbo é `precisar` e segue-se uma coisa? Então `de`. É `querer`? Então sem `de`.\n\n**A ideia** — `Precisar` fala de uma necessidade e `querer` de uma vontade. Cada verbo tem a sua maneira de se ligar ao que vem depois.\n\n**A forma**\n- `preciso`, `precisas`, `precisa`, `precisamos`, `precisam` + `de` + nome\n- `precisar de` + verbo em -r: `precisas de descansar`\n- com artigo há contração: `do`, `da`, `dos`, `das`\n- com pronomes: `de mim`, `de ti`, `dele`, `dela`\n- `quero`, `queres`, `quer`, `queremos`, `querem` + nome ou verbo em -r\n- negativa: `não preciso de nada`; pergunta: `De que precisas?`\n\n**Quando se usa**\n- necessidade: `ajuda`, `tempo`, `dinheiro`, `dormir`\n- vontade: `comer`, `ir`, `um gelado`\n\n**Quando NÃO se usa**\n- Para gostos usa-se `gostar de`, não `querer`\n- Teste: faz falta? `precisar de`. É só vontade? `querer`\n\n**Erros típicos**\n- Esquecer `de` entre `precisar` e o nome: `preciso um táxi`.\n- Pôr `de` depois de `querer`: `quero de dormir`.\n- Não contrair `de` com o artigo ou perder o `de` antes dele: `preciso a chave`, `de o`.\n- Usar `tu` ou `eu` depois de `de`: `preciso de tu`.\n- Conjugar o segundo verbo: `precisa de dorme`.\n\n**Registo e uso** — Antes de um verbo ouve-se também `preciso` sem `de`, sobretudo na fala; com um nome, em Portugal usa-se `de`.\n\n**Exceções e curiosidades** — `Se for preciso` é uma expressão fixa que significa «se houver necessidade».",
+      "llmDescription": "Necessidade e vontade: precisar de mais nome ou pronome, querer sem preposição; de em falta ou a mais, contração, pronome ou infinitivo errado.",
+      "examples": [
+        {
+          "wrong": "Preciso um táxi agora.",
+          "correct": "Preciso de um táxi agora.",
+          "note": "Falta de depois de preciso."
+        },
+        {
+          "wrong": "Nós precisamos mais tempo.",
+          "correct": "Nós precisamos de mais tempo.",
+          "note": "Precisar de mais tempo pede de."
+        },
+        {
+          "wrong": "Quero de dormir cedo hoje.",
+          "correct": "Quero dormir cedo hoje.",
+          "note": "Querer não leva de."
+        },
+        {
+          "wrong": "Queres de um gelado?",
+          "correct": "Queres um gelado?",
+          "note": "O de depois de queres está a mais."
+        },
+        {
+          "wrong": "Ele precisa a chave do carro.",
+          "correct": "Ele precisa da chave do carro.",
+          "note": "Falta de, que com a forma da."
+        },
+        {
+          "wrong": "Precisam de o passaporte para viajar.",
+          "correct": "Precisam do passaporte para viajar.",
+          "note": "De o deve contrair em do."
+        },
+        {
+          "wrong": "Eu preciso de tu aqui.",
+          "correct": "Eu preciso de ti aqui.",
+          "note": "Depois de de usa-se ti."
+        },
+        {
+          "wrong": "Ela já não precisa de eu.",
+          "correct": "Ela já não precisa de mim.",
+          "note": "Depois de de usa-se mim, não eu."
+        },
+        {
+          "wrong": "A criança precisa de dorme.",
+          "correct": "A criança precisa de dormir.",
+          "note": "Dorme deve ser dormir."
+        },
+        {
+          "wrong": "Queremos visitamos o museu.",
+          "correct": "Queremos visitar o museu.",
+          "note": "Depois de queremos vem visitar."
+        }
+      ],
+      "tagIds": [
+        "pt.tag.a1",
+        "pt.tag.minor",
+        "pt.tag.prepositions",
+        "pt.tag.sentence_building",
+        "pt.tag.everyday"
+      ]
+    },
+    {
       "id": "pt.rule.ser_vs_estar",
       "title": "Ser ou estar",
       "description": "**Porquê aprender** — É um dos erros mais frequentes e mais notados em português. Escolher bem muda o sentido da frase, por isso vale a pena dominá-lo cedo.\n\n**Em palavras simples** — `Ser` = como é (característica, identidade). `Estar` = como está agora (estado, momento). `Ele é calmo` (é assim) / `Ele está calmo` (hoje, neste momento).\n\n**A ideia** — Português tem dois verbos para \"ser\": `ser` e `estar`. O falante escolhe um deles conforme veja a qualidade como parte da natureza da coisa ou como estado de agora. A escolha muda o significado.\n\n**A forma**\n- `ser`: `sou`, `és`, `é`, `somos`, `são`\n- `estar`: `estou`, `estás`, `está`, `estamos`, `estão`\n- sujeito + verbo + adjetivo; o adjetivo concorda com o sujeito\n- negativa: `não` antes do verbo\n- pergunta: entoação ou `é que`; `onde está?`, `como é?`\n- com `de` + nome: `estar de férias`, `ser de madeira`\n\n**Quando se usa**\n- `ser`: identidade, origem, profissão, características permanentes, hora, material, eventos (`a festa`, `o concerto`)\n- `estar`: lugar, estado de saúde, humor, resultado de uma ação, clima (`estar frio`)\n- sinais de `estar`: `agora`, `hoje`, `neste momento`, `ainda`\n\n**Quando NÃO se usa**\n- O mesmo adjetivo pode pedir os dois verbos, com sentidos diferentes\n- Teste: é a natureza da coisa ou o que dura? `ser`. É o estado de agora, que pode mudar? `estar`\n\n**Erros típicos**\n- Usar `ser` para o estado passageiro: `sou cansado`.\n- Usar `estar` para profissão ou origem: `está engenheiro`.\n- Usar `estar` com eventos: o evento pede `ser`, e o lugar do evento também.\n- Dizer `está frio` e `é frio` como se fossem iguais: o primeiro é o tempo, o segundo é a natureza.\n\n**Registo e uso** — A diferença vale em todos os registos. Em alguns adjetivos muda de sentido: `ser calmo` e `estar calmo`.\n\n**Exceções e curiosidades** — O clima pede `estar`: `está calor`. O material pede `ser`: `é de madeira`. Com `casado` e `solteiro` usa-se `ser` e `estar` com pequenas diferenças.",
@@ -2316,6 +2772,981 @@
       ]
     },
     {
+      "id": "pt.rule.indirect_object_pronouns",
+      "title": "Pronomes de complemento indireto",
+      "description": "**Porquê aprender** — Quando oferecemos, contamos ou pedimos algo, há quase sempre uma pessoa que recebe. Sem a palavra certa para essa pessoa, a frase fica longa ou confusa.\n\n**Em palavras simples** — Para não repetir «a alguém», usa-se `me`, `te`, `lhe`, `nos`, `vos`, `lhes`. Em frases afirmativas simples, vêm depois do verbo com hífen.\nverbo + `-` + `me / te / lhe / nos / vos / lhes`\n`Dei-lhe um presente.`\nPodes perguntar «a quem»? Então usa `lhe` ou `lhes`. Caso contrário, é outro pronome.\n\n**A ideia** — O pronome substitui a pessoa que recebe uma coisa, uma informação ou uma ação. Com `dar`, `dizer` ou `escrever` essa pessoa aparece muitas vezes.\n\n**A forma**\n- `me`, `te`, `lhe` (a ele, a ela, a si), `nos`, `vos`, `lhes` (a eles, a elas)\n- afirmativa: depois do verbo com hífen (`Telefonou-me`)\n- negativa: antes do verbo (`Não me telefonou`)\n- pergunta com palavra interrogativa: antes do verbo (`Quem te disse isso?`)\n- `lhe` e `lhes` têm só a diferença de número, não de género\n\n**Quando se usa**\n- com `dar`, `dizer`, `perguntar`, `escrever`, `oferecer`, `emprestar`, `mostrar`\n- quando a pessoa já é conhecida: `a mim`, `a ti`, `ao João`\n\n**Quando NÃO se usa**\n- Para a coisa que se vê ou se faz, usa-se o pronome direto `o`, `a`\n- Teste: a resposta a «o quê?» é o pronome direto; a resposta a «a quem?» é o indireto\n\n**Erros típicos**\n- Usar `o` ou `a` para a pessoa que recebe: `Dei-o um presente`.\n- Usar `lhe` para várias pessoas: `lhe` com `aos meus pais`.\n- Usar a forma longa depois do verbo: `Deu a eu`.\n- Pôr o pronome depois do verbo numa negativa: `Não disse-me`.\n- Escrever o pronome sem hífen depois do verbo: `Disse me`.\n\n**Registo e uso** — Na escrita cuidada evita-se começar a frase com o pronome.\n\n**Exceções e curiosidades** — Pode reforçar-se o sentido com `a ele` ou `a ela` junto de `lhe`.",
+      "llmDescription": "Pronome indireto me, te, lhe, nos, vos, lhes com dar, dizer, perguntar: o ou a no lugar, número errado, hífen, posição com negação.",
+      "examples": [
+        {
+          "wrong": "Dei-o um presente no Natal.",
+          "correct": "Dei-lhe um presente no Natal.",
+          "note": "Quem recebe pede lhe, não o."
+        },
+        {
+          "wrong": "Vou pedir ajuda à Ana e pergunto-a o caminho.",
+          "correct": "Vou pedir ajuda à Ana e pergunto-lhe o caminho.",
+          "note": "Perguntar a alguém pede lhe, não a."
+        },
+        {
+          "wrong": "Aos meus pais, escrevo-lhe todas as semanas.",
+          "correct": "Aos meus pais, escrevo-lhes todas as semanas.",
+          "note": "Pais é plural: lhes."
+        },
+        {
+          "wrong": "Mostrei-lhe a casa aos vizinhos.",
+          "correct": "Mostrei-lhes a casa aos vizinhos.",
+          "note": "Com os vizinhos usa-se lhes."
+        },
+        {
+          "wrong": "O professor explicou a eu a lição.",
+          "correct": "O professor explicou-me a lição.",
+          "note": "A eu deve ser o pronome me."
+        },
+        {
+          "wrong": "A minha irmã emprestou a tu o carro?",
+          "correct": "A minha irmã emprestou-te o carro?",
+          "note": "A tu deve ser te."
+        },
+        {
+          "wrong": "Ele não disse-me a verdade.",
+          "correct": "Ele não me disse a verdade.",
+          "note": "Com não, o pronome vem antes."
+        },
+        {
+          "wrong": "Quem deu-te essa notícia?",
+          "correct": "Quem te deu essa notícia?",
+          "note": "Depois de quem, o pronome vem antes."
+        },
+        {
+          "wrong": "Telefonou me ontem à noite.",
+          "correct": "Telefonou-me ontem à noite.",
+          "note": "Falta o hífen antes de me."
+        },
+        {
+          "wrong": "Mandas nos as fotografias logo?",
+          "correct": "Mandas-nos as fotografias logo?",
+          "note": "Depois do verbo, nos leva hífen."
+        }
+      ],
+      "tagIds": [
+        "pt.tag.a2",
+        "pt.tag.major",
+        "pt.tag.clitics",
+        "pt.tag.sentence_building",
+        "pt.tag.everyday"
+      ]
+    },
+    {
+      "id": "pt.rule.preterite_irregular",
+      "title": "Pretérito perfeito irregular",
+      "description": "**Porquê aprender** — Quando contamos o que fizemos, usamos muito verbos como `estar`, `ter` ou `fazer`. Eles não seguem o modelo habitual.\n\n**Em palavras simples** — Alguns verbos mudam por dentro no passado. Têm de se aprender um a um, mas vários partilham as mesmas terminações.\nradical mudado + `-`, `-ste`, `-`, `-mos`, `-ram`\n`Ontem tive uma reunião.`\nO verbo é um destes muito comuns (`estar`, `ter`, `fazer`, `poder`)? Então usa o radical mudado. Caso contrário, usa o modelo regular.\n\n**A ideia** — A ação já acabou. A forma do passado nestes verbos é própria e não se constrói a partir do infinitivo.\n\n**A forma**\n- `estar`: `estive`, `estiveste`, `esteve`, `estivemos`, `estiveram`\n- `ter`: `tive`, `tiveste`, `teve`, `tivemos`, `tiveram`\n- `fazer`: `fiz`, `fizeste`, `fez`, `fizemos`, `fizeram`\n- `poder`: `pude`, `pudeste`, `pôde`, `pudemos`, `puderam`\n- `vir`: `vim`, `vieste`, `veio`, `viemos`, `vieram`\n- `dizer`: `disse`, `disseste`, `disse`, `dissemos`, `disseram`\n- `pôr`: `pus`, `puseste`, `pôs`, `pusemos`, `puseram`\n- `trazer`: `trouxe`, `trouxeste`, `trouxe`, `trouxemos`, `trouxeram`\n- `querer`: `quis`, `quiseste`, `quis`, `quisemos`, `quiseram`\n- negativa e pergunta: a forma não muda\n\n**Quando se usa**\n- ações acabadas: `ontem`, `na semana passada`, `há um ano`\n\n**Quando NÃO se usa**\n- Para hábitos e descrições no passado usa-se o imperfeito\n- Teste: aconteceu uma vez e acabou? Perfeito. Era costume? Imperfeito\n\n**Erros típicos**\n- Formar a forma como se fosse regular: `fazi`, `dizeu`, `querei`.\n- Usar a forma do presente com marca de passado: `ontem tenho`.\n- Trocar a pessoa: `eu teve`, `eu fez`.\n- Confundir `pôde` (passado) com `pode` (presente).\n- Confundir `vir` com `ver`: `viu` no lugar de `veio`.\n\n**Registo e uso** — Estas formas usam-se em todos os registos.\n\n**Exceções e curiosidades** — `Ser` e `ir` têm a mesma forma (`fui`).",
+      "llmDescription": "Pretérito perfeito irregular: estive, tive, fiz, pude, vim, disse, pus, trouxe, quis; forma regularizada, presente, pessoa trocada.",
+      "examples": [
+        {
+          "wrong": "Ontem fazi o jantar sozinho.",
+          "correct": "Ontem fiz o jantar sozinho.",
+          "note": "Fazer no passado é fiz, não fazi."
+        },
+        {
+          "wrong": "Ela dizeu que estava cansada.",
+          "correct": "Ela disse que estava cansada.",
+          "note": "Dizer tem a forma disse, não dizeu."
+        },
+        {
+          "wrong": "Ontem tenho muito trabalho.",
+          "correct": "Ontem tive muito trabalho.",
+          "note": "Com ontem usa-se o passado tive."
+        },
+        {
+          "wrong": "Na semana passada estamos em Braga.",
+          "correct": "Na semana passada estivemos em Braga.",
+          "note": "Falta a forma passada: estivemos."
+        },
+        {
+          "wrong": "Eu teve febre no domingo.",
+          "correct": "Eu tive febre no domingo.",
+          "note": "Com eu a forma é tive."
+        },
+        {
+          "wrong": "Desta vez eu fez o bolo.",
+          "correct": "Desta vez eu fiz o bolo.",
+          "note": "Com eu usa-se fiz."
+        },
+        {
+          "wrong": "Ontem ele não pode vir à festa.",
+          "correct": "Ontem ele não pôde vir à festa.",
+          "note": "No passado escreve-se pôde."
+        },
+        {
+          "wrong": "Ela não pode dormir na noite passada.",
+          "correct": "Ela não pôde dormir na noite passada.",
+          "note": "Pode é presente; aqui é pôde."
+        },
+        {
+          "wrong": "O meu tio viu cá no Natal passado.",
+          "correct": "O meu tio veio cá no Natal passado.",
+          "note": "Vir no passado é veio, não viu."
+        },
+        {
+          "wrong": "Vocês viram de táxi ontem?",
+          "correct": "Vocês vieram de táxi ontem?",
+          "note": "Vir pede vieram, não viram."
+        }
+      ],
+      "tagIds": [
+        "pt.tag.a2",
+        "pt.tag.major",
+        "pt.tag.past_tenses",
+        "pt.tag.talking_about_past",
+        "pt.tag.everyday"
+      ]
+    },
+    {
+      "id": "pt.rule.time_ago_ha",
+      "title": "Há para tempo passado",
+      "description": "**Porquê aprender** — Precisamos de dizer quando algo aconteceu sem dar uma data exata: cheguei, casámos, mudámos de casa há algum tempo.\n\n**Em palavras simples** — Para medir o tempo até agora, para trás, usa-se `há` antes da quantidade de tempo.\nverbo no passado + `há` + tempo\n`Cheguei há duas horas.`\nQueres dizer quanto tempo passou desde um facto acabado? Então `há`. Caso contrário, usa uma data.\n\n**A ideia** — O falante conta a distância entre o momento em que fala e o momento do facto. Quem faz essa medida é a palavra `há`.\n\n**A forma**\n- verbo no pretérito perfeito + `há` + número + unidade (`há três dias`)\n- também no início: `Há um ano mudei de casa`\n- a palavra `há` nunca muda no plural\n- negativa: `não` antes do verbo\n- pergunta: `Há quanto tempo chegaste?`\n- não se junta `atrás` depois de `há`\n\n**Quando se usa**\n- factos acabados: `chegou`, `saiu`, `casámos`\n- quantidade de tempo: `minutos`, `dias`, `anos`, `pouco tempo`, `muito tempo`\n\n**Quando NÃO se usa**\n- Para um momento no futuro usa-se `daqui a`\n- Teste: já aconteceu? `há`. Vai acontecer? `daqui a`\n\n**Erros típicos**\n- Escrever `a` em vez de `há`: `cheguei a dois dias`.\n- Juntar `atrás` depois de `há`: `há dois dias atrás`.\n- Pôr `há` no plural: `hão dois anos`.\n- Usar `há` para o futuro: `Vou há uma semana`.\n- Usar o presente para um facto acabado: `Há um ano chego`.\n\n**Registo e uso** — `Atrás` junto de `há` é repetição e evita-se na escrita cuidada.\n\n**Exceções e curiosidades** — `Há pouco` significa «pouco tempo antes».",
+      "llmDescription": "Tempo decorrido: há mais quantidade de tempo com facto passado; a sem h, atrás redundante, hão, há para futuro, presente no lugar do passado.",
+      "examples": [
+        {
+          "wrong": "Cheguei a dois dias.",
+          "correct": "Cheguei há dois dias.",
+          "note": "Tempo passado pede há, com h."
+        },
+        {
+          "wrong": "Ela saiu a uma hora.",
+          "correct": "Ela saiu há uma hora.",
+          "note": "A deve ser há antes de uma hora."
+        },
+        {
+          "wrong": "Mudámos de casa há um ano atrás.",
+          "correct": "Mudámos de casa há um ano.",
+          "note": "Atrás é repetição depois de há."
+        },
+        {
+          "wrong": "Falei com ele há três semanas atrás.",
+          "correct": "Falei com ele há três semanas.",
+          "note": "Há e atrás repetem a ideia."
+        },
+        {
+          "wrong": "Os meus avós casaram hão muitos anos.",
+          "correct": "Os meus avós casaram há muitos anos.",
+          "note": "Há não vai para o plural."
+        },
+        {
+          "wrong": "Hão dois meses vendi o carro.",
+          "correct": "Há dois meses vendi o carro.",
+          "note": "Hão deve ser há, sempre singular."
+        },
+        {
+          "wrong": "Vou viajar há uma semana.",
+          "correct": "Vou viajar daqui a uma semana.",
+          "note": "Futuro pede daqui a, não há."
+        },
+        {
+          "wrong": "A reunião começa há dez minutos, por isso corre!",
+          "correct": "A reunião começa daqui a dez minutos, por isso corre!",
+          "note": "Para o futuro usa-se daqui a."
+        },
+        {
+          "wrong": "Há um ano chego a Portugal.",
+          "correct": "Há um ano cheguei a Portugal.",
+          "note": "Facto acabado pede cheguei."
+        },
+        {
+          "wrong": "Há pouco a Joana telefona-te.",
+          "correct": "Há pouco a Joana telefonou-te.",
+          "note": "Há pouco pede o passado telefonou."
+        }
+      ],
+      "tagIds": [
+        "pt.tag.a2",
+        "pt.tag.major",
+        "pt.tag.prepositions",
+        "pt.tag.talking_about_past",
+        "pt.tag.everyday"
+      ]
+    },
+    {
+      "id": "pt.rule.relative_superlative",
+      "title": "Superlativo relativo",
+      "description": "**Porquê aprender** — Queremos muitas vezes dizer quem ou o que se destaca num grupo: a cidade mais bonita, o preço mais baixo.\n\n**Em palavras simples** — Põe-se o artigo antes de `mais` ou `menos` e o grupo depois de `de`.\n`o / a / os / as` + nome + `mais / menos` + adjetivo + `de` + grupo\n`É o aluno mais alto da turma.`\nHá um grupo e um só se destaca? Então artigo + `mais` + `de`. Caso contrário, compara-se dois com `do que`.\n\n**A ideia** — O falante escolhe um elemento de um conjunto e diz que está no topo ou no fundo de uma qualidade.\n\n**A forma**\n- `o mais` + adjetivo + `de`: `o mais rápido do grupo`\n- com nome: `a casa mais antiga da rua`\n- menos: `o menos caro de todos`\n- irregulares: `o melhor`, `o pior`, `o maior`, `o menor`\n- o artigo e o adjetivo concordam com o nome\n- negativa: `não` antes do verbo; pergunta: `Qual é o mais ...?`\n\n**Quando se usa**\n- destaque num grupo: `da turma`, `do mundo`, `de todos`\n- opiniões e recomendações: `o melhor restaurante`\n\n**Quando NÃO se usa**\n- Entre duas coisas diretamente usa-se `mais ... do que`\n- Teste: há `do que` e um segundo termo? Comparativo. Há um grupo com `de`? Superlativo\n\n**Erros típicos**\n- Esquecer o artigo antes de `mais`: `é mais alto da turma`.\n- Usar `do que` em vez de `de` para o grupo: `o mais alto do que a turma`.\n- Repetir o artigo antes de `mais`: `a casa a mais antiga`.\n- Dizer `o mais bom` ou `o mais grande` em vez de `o melhor` e `o maior`.\n- Não concordar o artigo com o nome: `o mais bonita`.\n\n**Registo e uso** — Usa-se na fala e na escrita.\n\n**Exceções e curiosidades** — `Mais grande` é possível quando se comparam duas qualidades da mesma coisa, mas não neste caso.",
+      "llmDescription": "Destaque num grupo: o mais ou o menos mais adjetivo de; artigo em falta ou repetido, do que no grupo, mais bom, mais grande, concordância.",
+      "examples": [
+        {
+          "wrong": "Este é filme mais longo da noite.",
+          "correct": "Este é o filme mais longo da noite.",
+          "note": "Falta o artigo antes de filme."
+        },
+        {
+          "wrong": "Ela é mais alta da turma.",
+          "correct": "Ela é a mais alta da turma.",
+          "note": "Falta o artigo a antes de mais."
+        },
+        {
+          "wrong": "É o rapaz mais novo do que a família.",
+          "correct": "É o rapaz mais novo da família.",
+          "note": "O grupo leva de, não do que."
+        },
+        {
+          "wrong": "Comprámos a opção mais barata do que todas.",
+          "correct": "Comprámos a opção mais barata de todas.",
+          "note": "Do que deve ser de antes de todas."
+        },
+        {
+          "wrong": "Este é o restaurante o mais caro da cidade.",
+          "correct": "Este é o restaurante mais caro da cidade.",
+          "note": "O segundo artigo antes de mais está a mais."
+        },
+        {
+          "wrong": "Qual é a serra a mais alta do país?",
+          "correct": "Qual é a serra mais alta do país?",
+          "note": "Não se repete a antes de mais alta."
+        },
+        {
+          "wrong": "Foi o mais bom dia das férias.",
+          "correct": "Foi o melhor dia das férias.",
+          "note": "Mais bom deve ser melhor."
+        },
+        {
+          "wrong": "Aquela é a mais grande sala do museu.",
+          "correct": "Aquela é a maior sala do museu.",
+          "note": "Mais grande deve ser maior."
+        },
+        {
+          "wrong": "A praia do Norte é o mais bonita da região.",
+          "correct": "A praia do Norte é a mais bonita da região.",
+          "note": "Praia é feminino: a mais bonita."
+        },
+        {
+          "wrong": "Não são as alunos mais rápidos da escola.",
+          "correct": "Não são os alunos mais rápidos da escola.",
+          "note": "Alunos é masculino: os."
+        }
+      ],
+      "tagIds": [
+        "pt.tag.a2",
+        "pt.tag.major",
+        "pt.tag.comparison",
+        "pt.tag.comparing",
+        "pt.tag.common"
+      ]
+    },
+    {
+      "id": "pt.rule.ter_de_obligation",
+      "title": "Ter de mais infinitivo",
+      "description": "**Porquê aprender** — No dia a dia há coisas que somos obrigados a fazer: pagar contas, ir ao médico, acabar um trabalho. Esta construção diz isso claramente.\n\n**Em palavras simples** — `Ter` + `de` + verbo em -r diz que é preciso fazer algo.\n`ter` (conjugado) + `de` + verbo em -r\n`Tenho de estudar hoje.`\nÉ uma obrigação? Então `ter de`. Caso contrário, se é só vontade, `querer`.\n\n**A ideia** — O falante mostra que a ação não é opcional: alguém ou a situação obriga.\n\n**A forma**\n- `tenho`, `tens`, `tem`, `temos`, `têm` + `de` + verbo em -r\n- passado: `tive de`, `tinha de`\n- negativa: `não tenho de` (não é necessário)\n- pergunta: `Tens de sair já?`\n- o segundo verbo fica sempre em -r\n- também se ouve `ter que`, sobretudo na fala\n\n**Quando se usa**\n- obrigações: `hoje`, `amanhã`, `antes de`, `já`\n- avisos e regras: `bilhete`, `hora`\n\n**Quando NÃO se usa**\n- Para um conselho suave usa-se `dever`\n- Teste: é mesmo obrigatório? `ter de`. É só uma boa ideia? `dever`\n\n**Erros típicos**\n- Esquecer `de`: `tenho estudar`.\n- Usar `a` em vez de `de`: `tenho a ir`.\n- Conjugar o segundo verbo: `tens de sais`.\n- Não conjugar `ter` com a pessoa: `nós tem de`.\n- Usar a forma em -ndo: `temos de esperando`.\n\n**Registo e uso** — Na escrita formal prefere-se `ter de` a `ter que`.\n\n**Exceções e curiosidades** — `Têm` leva acento circunflexo no plural.",
+      "llmDescription": "Obrigação com ter de mais infinitivo: de em falta ou trocado por a, segundo verbo conjugado, ter mal conjugado, gerúndio.",
+      "examples": [
+        {
+          "wrong": "Tenho estudar para o exame.",
+          "correct": "Tenho de estudar para o exame.",
+          "note": "Falta de antes de estudar."
+        },
+        {
+          "wrong": "Ela tem levantar-se muito cedo.",
+          "correct": "Ela tem de levantar-se muito cedo.",
+          "note": "Falta de depois de tem."
+        },
+        {
+          "wrong": "Tenho a ir ao banco hoje.",
+          "correct": "Tenho de ir ao banco hoje.",
+          "note": "A deve ser de."
+        },
+        {
+          "wrong": "Vocês têm a mostrar os bilhetes?",
+          "correct": "Vocês têm de mostrar os bilhetes?",
+          "note": "Depois de têm usa-se de, não a."
+        },
+        {
+          "wrong": "Tens de sais agora mesmo.",
+          "correct": "Tens de sair agora mesmo.",
+          "note": "Sais deve ser sair."
+        },
+        {
+          "wrong": "O Rui teve de vai ao médico.",
+          "correct": "O Rui teve de ir ao médico.",
+          "note": "Vai deve ser ir depois de de."
+        },
+        {
+          "wrong": "Nós tem de pagar a renda amanhã.",
+          "correct": "Nós temos de pagar a renda amanhã.",
+          "note": "Com nós a forma é temos."
+        },
+        {
+          "wrong": "Eles tem de limpar o quarto.",
+          "correct": "Eles têm de limpar o quarto.",
+          "note": "Plural pede têm, com acento."
+        },
+        {
+          "wrong": "Temos de esperando o autocarro.",
+          "correct": "Temos de esperar o autocarro.",
+          "note": "Esperando deve ser esperar."
+        },
+        {
+          "wrong": "Não tens de trazendo nada para a festa.",
+          "correct": "Não tens de trazer nada para a festa.",
+          "note": "Trazendo deve ser trazer."
+        }
+      ],
+      "tagIds": [
+        "pt.tag.a2",
+        "pt.tag.major",
+        "pt.tag.periphrasis",
+        "pt.tag.advice_obligation",
+        "pt.tag.everyday"
+      ]
+    },
+    {
+      "id": "pt.rule.saber_poder_conseguir",
+      "title": "Saber, poder e conseguir",
+      "description": "**Porquê aprender** — Falamos muito do que somos capazes de fazer, do que é permitido e do que conseguimos na prática. Cada ideia tem o seu verbo.\n\n**Em palavras simples** — `Saber` é uma habilidade aprendida, `poder` é autorização ou possibilidade, `conseguir` é ter êxito apesar da dificuldade.\n`saber / poder / conseguir` + verbo em -r\n`Sei nadar, mas hoje não posso.`\nAprendeste a fazer? `saber`. É permitido ou possível? `poder`. Exige esforço e resulta? `conseguir`.\n\n**A ideia** — Os três verbos falam de capacidade, mas de pontos de vista diferentes.\n\n**A forma**\n- `saber`: `sei`, `sabes`, `sabe`, `sabemos`, `sabem`\n- `poder`: `posso`, `podes`, `pode`, `podemos`, `podem`\n- `conseguir`: `consigo`, `consegues`, `consegue`, `conseguimos`, `conseguem`\n- segue-se o verbo em -r, sem `de` nem `a`\n- negativa: `não` antes do primeiro verbo; pergunta: `Sabes cozinhar?`\n\n**Quando se usa**\n- `saber`: línguas, desportos, instrumentos (`nadar`, `tocar`)\n- `poder`: autorização, oportunidade (`aqui`, `hoje`)\n- `conseguir`: esforço, obstáculo (`por fim`, `com este barulho`)\n\n**Quando NÃO se usa**\n- Para conhecer uma pessoa ou um lugar usa-se `conhecer`\n- Teste: é uma habilidade? `saber`. Alguém deixa? `poder`. Há um obstáculo? `conseguir`\n\n**Erros típicos**\n- Usar `poder` para uma habilidade aprendida: `posso nadar` quando se quer dizer `sei`.\n- Usar `saber` para a autorização: `Sei entrar?`.\n- Usar `saber` quando há um obstáculo: `não sei abrir`, com a porta presa.\n- Pôr `de` ou `a` antes do verbo: `sei de cozinhar`.\n- Usar `saber` em vez de `conhecer` para pessoas: `sei o João`.\n\n**Registo e uso** — `Posso` é a forma habitual para pedir autorização.\n\n**Exceções e curiosidades** — `Saber a` significa «ter sabor de».",
+      "llmDescription": "Capacidade: saber (habilidade), poder (permissão), conseguir (êxito) mais infinitivo; verbo trocado, de ou a a mais, conhecer.",
+      "examples": [
+        {
+          "wrong": "A minha filha já pode ler sozinha, aprendeu na escola.",
+          "correct": "A minha filha já sabe ler sozinha, aprendeu na escola.",
+          "note": "Habilidade aprendida pede saber."
+        },
+        {
+          "wrong": "Posso tocar guitarra, aprendi aos oito anos.",
+          "correct": "Sei tocar guitarra, aprendi aos oito anos.",
+          "note": "Tocar é habilidade aprendida: sei, não posso."
+        },
+        {
+          "wrong": "Professor, sei sair da sala agora?",
+          "correct": "Professor, posso sair da sala agora?",
+          "note": "Pedir autorização pede posso."
+        },
+        {
+          "wrong": "Aqui os clientes não sabem fumar.",
+          "correct": "Aqui os clientes não podem fumar.",
+          "note": "Proibição pede poder, não saber."
+        },
+        {
+          "wrong": "A porta está presa e não sei abrir.",
+          "correct": "A porta está presa e não consigo abrir.",
+          "note": "Obstáculo físico pede conseguir."
+        },
+        {
+          "wrong": "Com este barulho, não sabemos dormir.",
+          "correct": "Com este barulho, não conseguimos dormir.",
+          "note": "Há um obstáculo: conseguimos."
+        },
+        {
+          "wrong": "Ela sabe de cozinhar muito bem.",
+          "correct": "Ela sabe cozinhar muito bem.",
+          "note": "O de depois de sabe está a mais."
+        },
+        {
+          "wrong": "Consegues a levantar esta caixa?",
+          "correct": "Consegues levantar esta caixa?",
+          "note": "A antes do verbo está a mais."
+        },
+        {
+          "wrong": "Sabes o Pedro, o meu vizinho?",
+          "correct": "Conheces o Pedro, o meu vizinho?",
+          "note": "Pessoas pedem conhecer, não saber."
+        },
+        {
+          "wrong": "Não sabemos bem a cidade do Porto.",
+          "correct": "Não conhecemos bem a cidade do Porto.",
+          "note": "Para lugares usa-se conhecer."
+        }
+      ],
+      "tagIds": [
+        "pt.tag.a2",
+        "pt.tag.major",
+        "pt.tag.periphrasis",
+        "pt.tag.ability_possibility",
+        "pt.tag.everyday"
+      ]
+    },
+    {
+      "id": "pt.rule.tudo_todo",
+      "title": "Tudo e todo",
+      "description": "**Porquê aprender** — Dizer «a totalidade» é muito comum: a família inteira, as compras, o dia. Duas palavras parecidas têm usos diferentes.\n\n**Em palavras simples** — `Tudo` fica sozinho e não muda. `Todo` acompanha um nome e concorda com ele.\n`tudo` + verbo; `todo/a/os/as` + artigo + nome\n`Comi tudo e li todos os livros.`\nVem um nome a seguir? Então `todo` e as suas formas. Caso contrário, `tudo`.\n\n**A ideia** — `Tudo` significa «todas as coisas». `Todo` diz que o nome está inteiro ou que se incluem todos os elementos.\n\n**A forma**\n- `tudo`: invariável, sem nome a seguir\n- `todo o dia`, `toda a noite` (inteiro)\n- `todos os alunos`, `todas as casas` (todos os elementos)\n- `tudo isto`, `tudo o que`\n- o artigo vem depois de `todo`, não antes\n- negativa: `não` antes do verbo\n\n**Quando se usa**\n- coisas em geral: `está`, `correu`, `sei`\n- um nome inteiro: `o dia`, `a tarde`\n- um grupo completo: nome no plural\n\n**Quando NÃO se usa**\n- Para pessoas sem nome usa-se `todos` ou `toda a gente`, não `tudo`\n- Teste: são coisas sem nome dito? `tudo`. São pessoas? `todos`\n\n**Erros típicos**\n- Usar `todo` no lugar de `tudo`: `percebi todo`.\n- Usar `tudo` antes de um nome: `tudo os alunos`.\n- Esquecer o artigo depois de `todo`: `todas casas`.\n- Não concordar `todo` com o nome: `todo a noite`.\n- Usar `tudo` para pessoas: `tudo estão aqui`.\n\n**Registo e uso** — `Toda a gente` é muito usado na fala.\n\n**Exceções e curiosidades** — `Todo o mundo` significa o mundo inteiro; em Portugal «toda a gente» refere-se às pessoas.",
+      "llmDescription": "Totalidade: tudo invariável sem nome; todo, toda, todos, todas com artigo e nome; trocas, artigo em falta, concordância.",
+      "examples": [
+        {
+          "wrong": "Percebi todo o que disseste.",
+          "correct": "Percebi tudo o que disseste.",
+          "note": "Sem nome, usa-se tudo."
+        },
+        {
+          "wrong": "Já está todo pronto para o jantar.",
+          "correct": "Já está tudo pronto para o jantar.",
+          "note": "Todo deve ser tudo."
+        },
+        {
+          "wrong": "Tudo os alunos chegaram cedo.",
+          "correct": "Todos os alunos chegaram cedo.",
+          "note": "Antes de um nome usa-se todos."
+        },
+        {
+          "wrong": "Limpei tudo a casa sozinha.",
+          "correct": "Limpei toda a casa sozinha.",
+          "note": "Antes de casa usa-se toda."
+        },
+        {
+          "wrong": "Fecharam todas lojas da rua.",
+          "correct": "Fecharam todas as lojas da rua.",
+          "note": "Falta o artigo as."
+        },
+        {
+          "wrong": "Ele trabalhou todo dia no jardim.",
+          "correct": "Ele trabalhou todo o dia no jardim.",
+          "note": "Falta o artigo o antes de dia."
+        },
+        {
+          "wrong": "Choveu todo a noite.",
+          "correct": "Choveu toda a noite.",
+          "note": "Noite é feminino: toda."
+        },
+        {
+          "wrong": "Ela visitou todos as cidades do sul.",
+          "correct": "Ela visitou todas as cidades do sul.",
+          "note": "Cidades é feminino: todas."
+        },
+        {
+          "wrong": "Tudo estão sentados à mesa.",
+          "correct": "Todos estão sentados à mesa.",
+          "note": "Para pessoas usa-se todos."
+        },
+        {
+          "wrong": "Gostaram do filme? Tudo gostaram?",
+          "correct": "Gostaram do filme? Todos gostaram?",
+          "note": "Tudo não se usa para pessoas."
+        }
+      ],
+      "tagIds": [
+        "pt.tag.a2",
+        "pt.tag.major",
+        "pt.tag.determiners",
+        "pt.tag.describing_things",
+        "pt.tag.everyday"
+      ]
+    },
+    {
+      "id": "pt.rule.acabar_de",
+      "title": "Acabar de mais infinitivo",
+      "description": "**Porquê aprender** — Muitas vezes queremos dizer que algo aconteceu há um momento: o comboio partiu, o bolo saiu do forno.\n\n**Em palavras simples** — `Acabar` + `de` + verbo em -r diz que a ação terminou mesmo agora.\n`acabar` + `de` + verbo em -r\n`Acabei de chegar.`\nAconteceu há um instante? Então `acabar de`. Caso contrário, usa o passado simples.\n\n**A ideia** — O falante liga o facto passado ao momento presente, como algo muito recente.\n\n**A forma**\n- `acabo`, `acabas`, `acaba`, `acabamos`, `acabam` + `de` + verbo em -r\n- `acabei`, `acabaste`, `acabou`, `acabámos`, `acabaram` + `de` + verbo em -r\n- imperfeito: `acabava de`, quando outra coisa interrompe\n- negativa: `não` antes de `acabar`\n- pergunta: `Acabaste de sair?`\n\n**Quando se usa**\n- notícias recentes: `agora mesmo`, `neste instante`\n- explicar por que algo ainda é novo\n\n**Quando NÃO se usa**\n- Para um facto antigo ou com data usa-se só o passado\n- Teste: foi há um momento? `acabar de`. Foi há muito? Passado simples\n\n**Erros típicos**\n- Esquecer `de`: `acabei chegar`.\n- Usar `a` em vez de `de`: `acabei a comer`, que já significa outra coisa.\n- Conjugar o segundo verbo: `acabou de saiu`.\n- Usar a forma em -ndo: `acaba de chegando`.\n- Juntar uma data antiga: `acabei de casar em 1990`.\n\n**Registo e uso** — Muito comum na fala e nas notícias.\n\n**Exceções e curiosidades** — `Acabar por` significa outra coisa: chegar por fim a um resultado.",
+      "llmDescription": "Passado recente com acabar de mais infinitivo: de em falta, a no lugar de de, verbo conjugado, gerúndio, data antiga.",
+      "examples": [
+        {
+          "wrong": "Acabei chegar ao escritório.",
+          "correct": "Acabei de chegar ao escritório.",
+          "note": "Falta de antes de chegar."
+        },
+        {
+          "wrong": "O comboio acaba partir neste momento.",
+          "correct": "O comboio acaba de partir neste momento.",
+          "note": "Falta de depois de acaba."
+        },
+        {
+          "wrong": "Agora mesmo acabei a receber a mensagem.",
+          "correct": "Agora mesmo acabei de receber a mensagem.",
+          "note": "A deve ser de."
+        },
+        {
+          "wrong": "Ela acaba a sair, não a vês?",
+          "correct": "Ela acaba de sair, não a vês?",
+          "note": "Ação recente pede acaba de."
+        },
+        {
+          "wrong": "O bebé acabou de adormeceu.",
+          "correct": "O bebé acabou de adormecer.",
+          "note": "Adormeceu deve ser adormecer."
+        },
+        {
+          "wrong": "Vocês acabam de comeram?",
+          "correct": "Vocês acabam de comer?",
+          "note": "Comeram deve ser comer."
+        },
+        {
+          "wrong": "A notícia acaba de saindo.",
+          "correct": "A notícia acaba de sair.",
+          "note": "Saindo deve ser sair."
+        },
+        {
+          "wrong": "Acabámos de terminando o projeto.",
+          "correct": "Acabámos de terminar o projeto.",
+          "note": "Terminando deve ser terminar."
+        },
+        {
+          "wrong": "Os meus pais acabaram de casar em 1985.",
+          "correct": "Os meus pais casaram em 1985.",
+          "note": "Data antiga não aceita acabar de."
+        },
+        {
+          "wrong": "Acabei de visitar Roma há dez anos.",
+          "correct": "Visitei Roma há dez anos.",
+          "note": "Há dez anos não é recente."
+        }
+      ],
+      "tagIds": [
+        "pt.tag.a2",
+        "pt.tag.minor",
+        "pt.tag.periphrasis",
+        "pt.tag.talking_about_past",
+        "pt.tag.common"
+      ]
+    },
+    {
+      "id": "pt.rule.ja_ainda",
+      "title": "Já, ainda e ainda não",
+      "description": "**Porquê aprender** — Perguntamos muitas vezes se algo já aconteceu ou se continua: já comeste, ainda moras ali, o pacote ainda não chegou.\n\n**Em palavras simples** — `Já` diz que algo aconteceu antes do esperado ou que mudou. `Ainda` diz que continua. `Ainda não` diz que se espera, mas não aconteceu.\n`já` + verbo; `ainda` + verbo; `ainda não` + verbo; `já não` + verbo\n`O correio ainda não chegou.`\nContinua como antes? `ainda`. Mudou? `já` ou `já não`.\n\n**A ideia** — Estas palavras comparam o que se passa com o que se esperava ou com o que era antes.\n\n**A forma**\n- `já`: `já chegou`, `já sei`\n- `ainda`: `ainda dorme`\n- `ainda não`: `ainda não comi`\n- `já não`: `já não fumo` (antes fumava)\n- pergunta: `Já almoçaste?` / `Ainda não almoçaste?`\n- ficam normalmente antes do verbo\n\n**Quando se usa**\n- notícias e esperas: `chegou`, `acabou`, `saiu`\n- mudanças de hábito: `deixar`, `antes`\n\n**Quando NÃO se usa**\n- Para dizer há quanto tempo algo dura usa-se `há`\n- Teste: queres dizer se aconteceu ou continua? `já` / `ainda`. Queres a duração? `há`\n\n**Erros típicos**\n- Usar `já` com algo que continua: `já continua a chover`.\n- Usar `ainda não` para algo que acabou: `deixei de fumar, ainda não fumo`.\n- Pôr `não` antes de `ainda`: `não ainda chegou`.\n- Dizer `já não` quando se espera que ainda aconteça: `já não comi`.\n- Pôr `já não` depois do verbo: `moro já não lá`.\n\n**Registo e uso** — `Já` também se usa em `já vou`, com o sentido de «daqui a pouco».\n\n**Exceções e curiosidades** — `Ainda bem` é uma expressão fixa que significa «felizmente».",
+      "llmDescription": "Já, ainda, ainda não, já não: continuidade ou mudança; advérbio trocado, ordem de não, já não por ainda não, já não depois do verbo.",
+      "examples": [
+        {
+          "wrong": "O meu avô tem oitenta anos e já continua a trabalhar.",
+          "correct": "O meu avô tem oitenta anos e ainda continua a trabalhar.",
+          "note": "Com continua usa-se ainda, não já."
+        },
+        {
+          "wrong": "Depois de tantos anos, já continuo a morar na mesma rua.",
+          "correct": "Depois de tantos anos, ainda continuo a morar na mesma rua.",
+          "note": "Já não combina com continuo: ainda."
+        },
+        {
+          "wrong": "Antes morava em Faro, mas mudei-me: ainda não moro lá.",
+          "correct": "Antes morava em Faro, mas mudei-me: já não moro lá.",
+          "note": "Morar lá acabou: já não."
+        },
+        {
+          "wrong": "Antes bebia café todos os dias, mas deixei: ainda não bebo.",
+          "correct": "Antes bebia café todos os dias, mas deixei: já não bebo.",
+          "note": "O hábito acabou: já não."
+        },
+        {
+          "wrong": "O autocarro não ainda passou.",
+          "correct": "O autocarro ainda não passou.",
+          "note": "A ordem certa é ainda não."
+        },
+        {
+          "wrong": "Não ainda falámos com o médico.",
+          "correct": "Ainda não falámos com o médico.",
+          "note": "Ainda vem antes de não."
+        },
+        {
+          "wrong": "Tenho fome porque já não jantei, mas vou jantar.",
+          "correct": "Tenho fome porque ainda não jantei, mas vou jantar.",
+          "note": "Ainda se espera: ainda não."
+        },
+        {
+          "wrong": "Espera, já não acabei o trabalho.",
+          "correct": "Espera, ainda não acabei o trabalho.",
+          "note": "Falta acabar: ainda não."
+        },
+        {
+          "wrong": "Agora eu trabalho já não nessa loja.",
+          "correct": "Agora eu já não trabalho nessa loja.",
+          "note": "Já não vem antes do verbo trabalho."
+        },
+        {
+          "wrong": "Ele fuma já não desde o ano passado.",
+          "correct": "Ele já não fuma desde o ano passado.",
+          "note": "A ordem certa é já não fuma."
+        }
+      ],
+      "tagIds": [
+        "pt.tag.a2",
+        "pt.tag.major",
+        "pt.tag.negation_questions",
+        "pt.tag.talking_about_present",
+        "pt.tag.everyday"
+      ]
+    },
+    {
+      "id": "pt.rule.prepositional_pronouns",
+      "title": "Pronomes depois de preposição",
+      "description": "**Porquê aprender** — Dizemos a toda a hora para quem é algo, com quem vamos ou de quem falamos. Depois de uma preposição o pronome tem formas próprias.\n\n**Em palavras simples** — Depois de `para`, `de`, `em` ou `sem` diz-se `mim` e `ti`. Com `com` há formas especiais.\npreposição + `mim / ti / ele / ela / nós / eles`; `comigo`, `contigo`, `connosco`\n`Este presente é para ti.`\nHá uma preposição antes da pessoa? Então `mim` ou `ti`. A preposição é `com`? Então `comigo` ou `contigo`.\n\n**A ideia** — Depois de uma preposição, o pronome não é o mesmo que se usa para quem faz a ação.\n\n**A forma**\n- `para mim`, `de ti`, `sem ele`, `em nós`\n- com `com`: `comigo`, `contigo`, `consigo`, `connosco`, `convosco`\n- `com ele`, `com ela`, `com eles`, `com elas`\n- entre duas pessoas: `entre mim e ti`\n- na negativa e na pergunta não há mudança\n\n**Quando se usa**\n- depois de `para`, `de`, `em`, `por`, `sem`, `sobre`, `entre`\n- depois de `com` (formas especiais)\n\n**Quando NÃO se usa**\n- Quando o pronome faz a ação do verbo seguinte, diz-se `para eu` + verbo em -r\n- Teste: há um verbo em -r que a pessoa faz? `para eu ler`. Só a pessoa? `para mim`\n\n**Erros típicos**\n- Usar `eu` ou `tu` depois de preposição: `para eu`, `de tu`.\n- Dizer `com eu` ou `com mim` em vez de `comigo`.\n- Dizer `com tu` em vez de `contigo`.\n- Dizer `com nós` no lugar de `connosco`.\n- Usar `mim` antes de um verbo que a pessoa faz: `para mim ler`.\n\n**Registo e uso** — A distinção é importante na escrita.\n\n**Exceções e curiosidades** — `Com nós` aceita-se quando vem uma palavra que reforça, como `com nós todos`.",
+      "llmDescription": "Pronomes com preposição: mim, ti, comigo, contigo, connosco; eu ou tu depois de preposição, com mim, para mim mais verbo.",
+      "examples": [
+        {
+          "wrong": "Este café é para eu.",
+          "correct": "Este café é para mim.",
+          "note": "Depois de para usa-se mim."
+        },
+        {
+          "wrong": "Ontem falaram de tu na reunião.",
+          "correct": "Ontem falaram de ti na reunião.",
+          "note": "Depois de de usa-se ti."
+        },
+        {
+          "wrong": "Queres vir ao cinema com eu?",
+          "correct": "Queres vir ao cinema comigo?",
+          "note": "Com eu deve ser comigo."
+        },
+        {
+          "wrong": "Ela nunca almoça com mim.",
+          "correct": "Ela nunca almoça comigo.",
+          "note": "Com mim deve ser comigo."
+        },
+        {
+          "wrong": "Posso ir com tu ao mercado?",
+          "correct": "Posso ir contigo ao mercado?",
+          "note": "Com tu deve ser contigo."
+        },
+        {
+          "wrong": "Sem ti, não há festa; com tu, há.",
+          "correct": "Sem ti, não há festa; contigo, há.",
+          "note": "Para acompanhar, a segunda pessoa é contigo."
+        },
+        {
+          "wrong": "Os vizinhos jantam com nós hoje.",
+          "correct": "Os vizinhos jantam connosco hoje.",
+          "note": "Com nós deve ser connosco."
+        },
+        {
+          "wrong": "Fiquem com nós mais um pouco.",
+          "correct": "Fiquem connosco mais um pouco.",
+          "note": "A forma própria é connosco."
+        },
+        {
+          "wrong": "Trouxe o livro para mim ler.",
+          "correct": "Trouxe o livro para eu ler.",
+          "note": "Quem lê é eu, não mim."
+        },
+        {
+          "wrong": "Deixa o dinheiro para mim pagar.",
+          "correct": "Deixa o dinheiro para eu pagar.",
+          "note": "Antes de pagar usa-se eu."
+        }
+      ],
+      "tagIds": [
+        "pt.tag.a2",
+        "pt.tag.minor",
+        "pt.tag.pronouns",
+        "pt.tag.sentence_building",
+        "pt.tag.everyday"
+      ]
+    },
+    {
+      "id": "pt.rule.place_prepositions",
+      "title": "Locuções de lugar",
+      "description": "**Porquê aprender** — Precisamos de dizer onde estão as coisas: as chaves, a farmácia, o gato. Uma palavra trocada faz procurar no sítio errado.\n\n**Em palavras simples** — Para indicar a posição usam-se expressões com `de`: `em cima de`, `em baixo de`, `ao lado de`, `à frente de`, `atrás de`, `dentro de`.\n`estar` + locução + `de` + lugar\n`O gato está debaixo da mesa.`\nQueres dizer a posição em relação a algo? Então locução + `de`. Caso contrário, `em` basta.\n\n**A ideia** — A locução diz a posição de uma coisa em relação a outra. A palavra `de` liga-a ao ponto de referência.\n\n**A forma**\n- `em cima de`, `debaixo de`, `dentro de`, `fora de`\n- `ao lado de`, `à frente de`, `atrás de`, `perto de`, `longe de`\n- `entre` + duas coisas, sem `de`\n- com artigo há contração: `do`, `da`, `dos`, `das`\n- negativa: `não` antes do verbo; pergunta: `Onde está?`\n\n**Quando se usa**\n- localizar: `estar`, `ficar`, `há`\n- dar indicações na rua\n\n**Quando NÃO se usa**\n- Para movimento até um lugar usa-se `a` ou `para`\n- Teste: algo se move para lá? `para`. Está parado? locução de lugar\n\n**Erros típicos**\n- Esquecer `de`: `ao lado a farmácia`.\n- Não contrair `de` com o artigo: `perto de a escola`.\n- Pôr `de` depois de `entre`: `entre de`.\n- Usar `a` em vez de `de`: `perto ao mar`.\n- Pôr `em` antes de `dentro` ou `atrás`: `em dentro da gaveta`.\n\n**Registo e uso** — Usa-se na fala e na escrita.\n\n**Exceções e curiosidades** — `Sobre` pode significar «em cima de» ou «a respeito de».",
+      "llmDescription": "Posição: em cima de, debaixo de, ao lado de, perto de, entre; de em falta ou a mais, contração, a por de, em a mais antes de dentro ou atrás.",
+      "examples": [
+        {
+          "wrong": "A farmácia fica ao lado o banco.",
+          "correct": "A farmácia fica ao lado do banco.",
+          "note": "Falta de antes do banco."
+        },
+        {
+          "wrong": "O gato está debaixo a cama.",
+          "correct": "O gato está debaixo da cama.",
+          "note": "Falta de, que com a forma da."
+        },
+        {
+          "wrong": "Moro perto de a estação.",
+          "correct": "Moro perto da estação.",
+          "note": "De a deve contrair em da."
+        },
+        {
+          "wrong": "Há um jardim atrás de os prédios.",
+          "correct": "Há um jardim atrás dos prédios.",
+          "note": "De os deve contrair em dos."
+        },
+        {
+          "wrong": "A padaria fica entre de o café e a escola.",
+          "correct": "A padaria fica entre o café e a escola.",
+          "note": "Depois de entre não se põe de."
+        },
+        {
+          "wrong": "Senta-te entre de nós.",
+          "correct": "Senta-te entre nós.",
+          "note": "O de depois de entre está a mais."
+        },
+        {
+          "wrong": "Queremos uma casa perto ao mar.",
+          "correct": "Queremos uma casa perto do mar.",
+          "note": "Perto pede de, não a."
+        },
+        {
+          "wrong": "O carro está à frente à igreja.",
+          "correct": "O carro está à frente da igreja.",
+          "note": "Depois de frente usa-se de."
+        },
+        {
+          "wrong": "As chaves estão em dentro da gaveta.",
+          "correct": "As chaves estão dentro da gaveta.",
+          "note": "O em antes de dentro está a mais."
+        },
+        {
+          "wrong": "O leite está em atrás do sumo.",
+          "correct": "O leite está atrás do sumo.",
+          "note": "Antes de atrás não se põe em."
+        }
+      ],
+      "tagIds": [
+        "pt.tag.a2",
+        "pt.tag.major",
+        "pt.tag.prepositions",
+        "pt.tag.describing_things",
+        "pt.tag.everyday"
+      ]
+    },
+    {
+      "id": "pt.rule.cause_connectors",
+      "title": "Porque, como e por isso",
+      "description": "**Porquê aprender** — Para explicar um atraso, um pedido ou uma decisão precisamos de ligar a causa ao resultado. Uma ligação errada inverte o sentido.\n\n**Em palavras simples** — `Porque` introduz a causa. `Como` também, mas no início. `Por isso` introduz o resultado.\nresultado + `porque` + causa; `Como` + causa, resultado; causa, `por isso` + resultado\n`Fiquei em casa porque estava doente.`\nO que vem a seguir explica? `porque`. É a consequência? `por isso`.\n\n**A ideia** — Uma frase diz o que aconteceu e outra diz porquê. A palavra de ligação mostra qual é qual.\n\n**A forma**\n- causa depois: `... porque ...`\n- causa antes: `Como ..., ...`, com vírgula no fim da causa\n- consequência: `..., por isso ...`, com vírgula antes\n- `por causa de` + nome\n- pergunta: `Porque é que ...?`\n- negativa: `não` antes do verbo\n\n**Quando se usa**\n- justificar: `porque`, `como`\n- tirar uma conclusão: `por isso`\n- causa dita só com um nome: `por causa de`\n\n**Quando NÃO se usa**\n- Para finalidade usa-se `para`, não `porque`\n- Teste: é o motivo? `porque`. É o objetivo? `para`\n\n**Erros típicos**\n- Usar `por isso` para introduzir a causa: `Tirei boa nota, por isso estudei muito`.\n- Usar `como` para a causa depois do resultado: `Fiquei em casa como estava doente`.\n- Usar `porque` antes de um nome: `porque a chuva`.\n- Usar `por causa de` antes de uma frase com verbo: `por causa de chove`.\n- Esquecer `de` ou não fazer a contração em `por causa de`: `por causa o trânsito`, `por causa de o frio`.\n\n**Registo e uso** — `Como` causal é mais comum na escrita.\n\n**Exceções e curiosidades** — Em resposta a uma pergunta pode começar-se com `Porque`.",
+      "llmDescription": "Causa: porque, como, por isso, por causa de; por isso antes da causa, como depois do resultado, porque com nome, por causa de com verbo ou sem contração.",
+      "examples": [
+        {
+          "wrong": "Parti a perna, por isso caí das escadas.",
+          "correct": "Parti a perna, porque caí das escadas.",
+          "note": "A queda é a causa: porque."
+        },
+        {
+          "wrong": "Tirei boa nota, por isso estudei muito.",
+          "correct": "Tirei boa nota, porque estudei muito.",
+          "note": "O estudo é a causa, não o resultado."
+        },
+        {
+          "wrong": "Atrasei-me por causa o trânsito.",
+          "correct": "Atrasei-me por causa do trânsito.",
+          "note": "Falta de, na forma do, antes de trânsito."
+        },
+        {
+          "wrong": "Não saímos por causa de a chuva.",
+          "correct": "Não saímos por causa da chuva.",
+          "note": "De a deve contrair em da."
+        },
+        {
+          "wrong": "Fechei a loja como não havia clientes.",
+          "correct": "Fechei a loja porque não havia clientes.",
+          "note": "Depois do resultado usa-se porque, não como."
+        },
+        {
+          "wrong": "Vou de táxi como está a chover.",
+          "correct": "Vou de táxi porque está a chover.",
+          "note": "Como causal só vem no início da frase."
+        },
+        {
+          "wrong": "O voo atrasou-se porque o nevoeiro.",
+          "correct": "O voo atrasou-se por causa do nevoeiro.",
+          "note": "Antes de um nome usa-se por causa de."
+        },
+        {
+          "wrong": "Não dormimos porque o barulho.",
+          "correct": "Não dormimos por causa do barulho.",
+          "note": "Porque não se liga a um nome."
+        },
+        {
+          "wrong": "Fechámos a janela por causa de faz frio.",
+          "correct": "Fechámos a janela porque faz frio.",
+          "note": "Antes de um verbo usa-se porque."
+        },
+        {
+          "wrong": "Ele faltou por causa de estava doente.",
+          "correct": "Ele faltou porque estava doente.",
+          "note": "Por causa de não leva um verbo conjugado."
+        }
+      ],
+      "tagIds": [
+        "pt.tag.a2",
+        "pt.tag.major",
+        "pt.tag.subordination",
+        "pt.tag.linking_ideas",
+        "pt.tag.everyday"
+      ]
+    },
+    {
+      "id": "pt.rule.mente_adverbs",
+      "title": "Advérbios em -mente",
+      "description": "**Porquê aprender** — Para dizer como se faz algo precisamos de palavras como devagar, rapidamente ou cuidadosamente. Muitas nascem de um adjetivo.\n\n**Em palavras simples** — Pega no adjetivo na forma feminina e junta `-mente`.\nadjetivo feminino + `mente`\n`Conduz calmamente.`\nQueres dizer como se faz a ação? Então advérbio. Queres descrever um nome? Então adjetivo.\n\n**A ideia** — O advérbio descreve o modo, não a pessoa ou a coisa. Por isso não muda com o género nem com o número.\n\n**A forma**\n- `rápido` → `rápida` → `rapidamente`\n- adjetivos sem forma feminina juntam `-mente` direto: `facilmente`, `felizmente`\n- o acento gráfico do adjetivo desaparece: `fácil` → `facilmente`\n- o advérbio é invariável\n- em dois advérbios seguidos, `-mente` fica só no último: `clara e simplesmente`\n- em negativa e pergunta não muda\n\n**Quando se usa**\n- modo de fazer: `falar`, `andar`, `escrever`\n- opinião sobre a frase: `felizmente`, `infelizmente`\n\n**Quando NÃO se usa**\n- Para descrever um nome usa-se o adjetivo\n- Teste: responde a «como se faz?» Advérbio. Responde a «como é?» Adjetivo\n\n**Erros típicos**\n- Usar o masculino antes de `-mente`: `rapidomente`.\n- Manter o acento: `fácilmente`.\n- Usar `bom` ou `mau` no lugar de `bem` ou `mal`: `canta muito boa`.\n- Fazer o advérbio concordar com o sujeito: `felizmentes`.\n- Repetir `-mente` nos dois de uma série em registo cuidado: `claramente e simplesmente`.\n\n**Registo e uso** — Na fala usam-se muitos adjetivos como advérbios (`fala baixo`, `anda depressa`).\n\n**Exceções e curiosidades** — `Bem` e `mal` são advérbios próprios e não usam `-mente`.",
+      "llmDescription": "Advérbios em -mente formados do feminino: masculino antes de mente, acento mantido, plural, bom em vez de bem.",
+      "examples": [
+        {
+          "wrong": "Ele respondeu rapidomente à mensagem.",
+          "correct": "Ele respondeu rapidamente à mensagem.",
+          "note": "Usa-se o feminino: rapidamente."
+        },
+        {
+          "wrong": "Ela abriu a porta cuidadosomente.",
+          "correct": "Ela abriu a porta cuidadosamente.",
+          "note": "Cuidadosa dá cuidadosamente."
+        },
+        {
+          "wrong": "Podes fazer isto fácilmente.",
+          "correct": "Podes fazer isto facilmente.",
+          "note": "Facilmente escreve-se sem acento."
+        },
+        {
+          "wrong": "Ontem chegámos ràpidamente a casa.",
+          "correct": "Ontem chegámos rapidamente a casa.",
+          "note": "Hoje o advérbio não leva acento grave."
+        },
+        {
+          "wrong": "Felizmentes, ninguém se magoou.",
+          "correct": "Felizmente, ninguém se magoou.",
+          "note": "O advérbio não tem plural."
+        },
+        {
+          "wrong": "As crianças brincam calmamentes no quintal.",
+          "correct": "As crianças brincam calmamente no quintal.",
+          "note": "Calmamente não vai para o plural."
+        },
+        {
+          "wrong": "A tua filha canta muito boa.",
+          "correct": "A tua filha canta muito bem.",
+          "note": "Para o modo usa-se bem."
+        },
+        {
+          "wrong": "Hoje dormi muito mau.",
+          "correct": "Hoje dormi muito mal.",
+          "note": "Mau é adjetivo; o advérbio é mal."
+        },
+        {
+          "wrong": "Explicou tudo claro e simplesmente.",
+          "correct": "Explicou tudo clara e simplesmente.",
+          "note": "O primeiro advérbio fica no feminino: clara."
+        },
+        {
+          "wrong": "Falou lento e cuidadosamente.",
+          "correct": "Falou lenta e cuidadosamente.",
+          "note": "Antes de e usa-se o feminino: lenta."
+        }
+      ],
+      "tagIds": [
+        "pt.tag.a2",
+        "pt.tag.minor",
+        "pt.tag.gender_number",
+        "pt.tag.describing_things",
+        "pt.tag.common"
+      ]
+    },
+    {
+      "id": "pt.rule.imperfect_irregular",
+      "title": "Imperfeito de ser, ter, vir, pôr",
+      "description": "**Porquê aprender** — Quando descrevemos a infância ou o passado, usamos muito `ser`, `ter`, `vir` e `pôr`. Têm formas próprias no imperfeito.\n\n**Em palavras simples** — Estes quatro verbos não seguem o modelo regular do imperfeito.\n`era`, `tinha`, `vinha`, `punha`\n`Quando era pequeno, tinha um cão.`\nÉ `ser`, `ter`, `vir` ou `pôr`? Então forma própria. Caso contrário, usa `-ava` ou `-ia`.\n\n**A ideia** — O imperfeito descreve como as coisas eram ou o que se fazia por hábito. Aqui o radical muda.\n\n**A forma**\n- `ser`: `era`, `eras`, `era`, `éramos`, `eram`\n- `ter`: `tinha`, `tinhas`, `tinha`, `tínhamos`, `tinham`\n- `vir`: `vinha`, `vinhas`, `vinha`, `vínhamos`, `vinham`\n- `pôr`: `punha`, `punhas`, `punha`, `púnhamos`, `punham`\n- `ir`: `ia`, `ias`, `ia`, `íamos`, `iam`\n- negativa e pergunta: a forma não muda\n\n**Quando se usa**\n- descrições: `antigamente`, `naquela altura`\n- hábitos: `todos os verões`, `sempre`\n- idade: `tinha dez anos`\n\n**Quando NÃO se usa**\n- Para um facto único e acabado usa-se o perfeito\n- Teste: era assim durante um tempo? Imperfeito. Aconteceu uma vez? Perfeito\n\n**Erros típicos**\n- Regularizar o verbo: `sia`, `tia`, `via` por `vinha`, `pondia`.\n- Usar o presente com marca de passado: `antigamente sou`.\n- Esquecer o acento em `éramos`, `tínhamos`, `vínhamos`.\n- Confundir `vinha` com `via`.\n- Usar a pessoa errada: `nós eram`.\n\n**Registo e uso** — Vale em todos os registos.\n\n**Exceções e curiosidades** — `Havia` é o imperfeito de `há`.",
+      "llmDescription": "Imperfeito irregular de ser, ter, vir, pôr, ir: era, tinha, vinha, punha, ia; formas regularizadas, presente, acento, pessoa.",
+      "examples": [
+        {
+          "wrong": "A minha avó sia muito alegre.",
+          "correct": "A minha avó era muito alegre.",
+          "note": "Ser no imperfeito é era."
+        },
+        {
+          "wrong": "O meu pai tia um carro azul.",
+          "correct": "O meu pai tinha um carro azul.",
+          "note": "Ter no imperfeito é tinha."
+        },
+        {
+          "wrong": "Antigamente, eu sou muito tímido.",
+          "correct": "Antigamente, eu era muito tímido.",
+          "note": "Com antigamente usa-se o passado era."
+        },
+        {
+          "wrong": "Naquela altura, temos uma casa pequena.",
+          "correct": "Naquela altura, tínhamos uma casa pequena.",
+          "note": "Temos é presente; aqui é tínhamos."
+        },
+        {
+          "wrong": "Nós eramos vizinhos quando éramos crianças.",
+          "correct": "Nós éramos vizinhos quando éramos crianças.",
+          "note": "Eramos precisa de acento: éramos."
+        },
+        {
+          "wrong": "Vinhamos a pé da escola todos os dias.",
+          "correct": "Vínhamos a pé da escola todos os dias.",
+          "note": "Falta o acento em vínhamos."
+        },
+        {
+          "wrong": "Todos os verões, o João via visitar-nos.",
+          "correct": "Todos os verões, o João vinha visitar-nos.",
+          "note": "Via é de ver; o certo é vinha."
+        },
+        {
+          "wrong": "Sempre que via ao Porto, trazia bolos.",
+          "correct": "Sempre que vinha ao Porto, trazia bolos.",
+          "note": "Vir no imperfeito é vinha."
+        },
+        {
+          "wrong": "A mãe pondia a mesa às sete.",
+          "correct": "A mãe punha a mesa às sete.",
+          "note": "Pôr no imperfeito é punha."
+        },
+        {
+          "wrong": "Nós iam ao cinema aos domingos.",
+          "correct": "Nós íamos ao cinema aos domingos.",
+          "note": "Com nós a forma é íamos."
+        }
+      ],
+      "tagIds": [
+        "pt.tag.a2",
+        "pt.tag.major",
+        "pt.tag.past_tenses",
+        "pt.tag.talking_about_past",
+        "pt.tag.everyday"
+      ]
+    },
+    {
+      "id": "pt.rule.exclamations_que_tao",
+      "title": "Exclamações com que e tão",
+      "description": "**Porquê aprender** — Reagimos a toda a hora com surpresa ou elogio: que bonito, tanta gente, tão caro. Estas frases mostram o que sentimos.\n\n**Em palavras simples** — `Que` + nome ou adjetivo, sem mais nada. `Tão` antes de adjetivo, `tanto` antes de nome.\n`Que` + nome / adjetivo!; `tão` + adjetivo; `tanto/a/os/as` + nome\n`Que dia tão bonito!`\nÉ um adjetivo? `tão`. É um nome? `que` ou `tanto`.\n\n**A ideia** — Uma exclamação mostra uma reação forte sem precisar de um verbo.\n\n**A forma**\n- `Que` + adjetivo: `Que bom!`\n- `Que` + nome + `tão/mais` + adjetivo: `Que casa tão linda!`\n- `tão` + adjetivo ou advérbio: `És tão simpático!`\n- `tanto`, `tanta`, `tantos`, `tantas` + nome\n- não se põe `um` depois de `que`\n- não é preciso verbo\n\n**Quando se usa**\n- elogios e surpresa: `que`, `tão`\n- quantidade surpreendente: `tanto`\n\n**Quando NÃO se usa**\n- Em perguntas usa-se `que` com verbo e ponto de interrogação\n- Teste: espero resposta? É pergunta. Só reajo? Exclamação\n\n**Erros típicos**\n- Pôr artigo depois de `que`: `Que um dia bonito!`.\n- Usar `tão` antes de um nome: `tão gente`.\n- Usar `tanto` antes de um adjetivo: `tanto caro`.\n- Não concordar `tanto` com o nome: `tanto pessoas`.\n- Usar `muito` depois de `que` antes do adjetivo: `Que muito lindo!`.\n\n**Registo e uso** — Muito frequente na conversa.\n\n**Exceções e curiosidades** — `Que pena!` é uma expressão fixa.",
+      "llmDescription": "Exclamações com que, tão, tanto: artigo depois de que, tão antes de nome, tanto antes de adjetivo, concordância, muito a mais.",
+      "examples": [
+        {
+          "wrong": "Que um dia bonito!",
+          "correct": "Que dia bonito!",
+          "note": "Depois de que não se põe um."
+        },
+        {
+          "wrong": "Que uma sorte incrível!",
+          "correct": "Que sorte incrível!",
+          "note": "O uma depois de que está a mais."
+        },
+        {
+          "wrong": "Há tão gente na praia hoje!",
+          "correct": "Há tanta gente na praia hoje!",
+          "note": "Antes de um nome usa-se tanta."
+        },
+        {
+          "wrong": "Ele tem tão paciência com os miúdos!",
+          "correct": "Ele tem tanta paciência com os miúdos!",
+          "note": "Paciência é um nome: tanta."
+        },
+        {
+          "wrong": "Este casaco é tanto caro!",
+          "correct": "Este casaco é tão caro!",
+          "note": "Antes de um adjetivo usa-se tão."
+        },
+        {
+          "wrong": "Os teus filhos são tanto educados!",
+          "correct": "Os teus filhos são tão educados!",
+          "note": "Tanto deve ser tão antes de educados."
+        },
+        {
+          "wrong": "Nunca vi tanto pessoas juntas!",
+          "correct": "Nunca vi tantas pessoas juntas!",
+          "note": "Pessoas é feminino plural: tantas."
+        },
+        {
+          "wrong": "Porque trouxeste tanto malas?",
+          "correct": "Porque trouxeste tantas malas?",
+          "note": "Malas pede tantas."
+        },
+        {
+          "wrong": "Que muito lindo, este jardim!",
+          "correct": "Que lindo, este jardim!",
+          "note": "O muito depois de que está a mais."
+        },
+        {
+          "wrong": "Que muito frio está esta manhã!",
+          "correct": "Que frio está esta manhã!",
+          "note": "Depois de que não se usa muito."
+        }
+      ],
+      "tagIds": [
+        "pt.tag.a2",
+        "pt.tag.minor",
+        "pt.tag.determiners",
+        "pt.tag.describing_things",
+        "pt.tag.everyday"
+      ]
+    },
+    {
       "id": "pt.rule.preterite_vs_imperfect",
       "title": "Pretérito perfeito ou imperfeito",
       "description": "**Porquê aprender** — É essencial para contar histórias e experiências com naturalidade. Aparece em todas as conversas sobre o passado.\n\n**Em palavras simples** — Perfeito = o que aconteceu (ação acabada). Imperfeito = como era o cenário ou o hábito. `Ontem jantei fora` (aconteceu) / `Quando era pequeno, jantava em casa` (era costume).\n\n**A ideia** — Ao contar algo passado, o falante escolhe entre dois tempos. O pretérito perfeito apresenta a ação como acabada e pontual; o imperfeito apresenta o cenário, o hábito ou a ação em curso. A escolha depende da perspetiva do falante, não só do tempo.\n\n**A forma**\n- perfeito: `falei`, `comeste`, `partiu`, `fomos`, `fizeram`\n- imperfeito: `falava`, `comias`, `partia`, `íamos`, `faziam`\n- no mesmo texto os dois alternam: o imperfeito dá o fundo, o perfeito dá o acontecimento\n- uma ação em curso interrompida: imperfeito + perfeito\n- ações simultâneas em curso: dois imperfeitos\n- a negativa e a pergunta mantêm o tempo escolhido\n\n**Quando se usa**\n- perfeito: ação única, acabada, com marca de tempo (`ontem`, `de repente`, `em 2010`)\n- imperfeito: hábito (`sempre`, `todos os dias`), descrição, idade, tempo atmosférico, estado de espírito\n- imperfeito + perfeito: `enquanto`, `quando` para o fundo e o acontecimento\n\n**Quando NÃO se usa**\n- Se o falante apresenta a ação como um todo e acabada, não se usa o imperfeito\n- Teste: foi uma vez, acabou? Perfeito. Era costume, cenário ou estava a decorrer? Imperfeito\n\n**Erros típicos**\n- Usar o perfeito para hábito: `fez` com `todos os dias`.\n- Usar o imperfeito para um acontecimento pontual: `de repente começava`.\n- Pôr dois perfeitos onde o primeiro é o cenário em curso.\n- Usar o imperfeito com número exato de vezes: `três vezes ia`.\n\n**Registo e uso** — Em narrativas escritas a distinção é essencial. Na fala informal, o imperfeito pode substituir o condicional.\n\n**Exceções e curiosidades** — Alguns verbos (`saber`, `querer`, `poder`, `conhecer`) mudam de sentido conforme o tempo. Com `ser` e `ter` descritivos usa-se quase sempre o imperfeito.",
@@ -2834,6 +4265,1046 @@
         "pt.tag.future_conditional",
         "pt.tag.requests_offers_permission",
         "pt.tag.hypotheticals_wishes",
+        "pt.tag.common"
+      ]
+    },
+    {
+      "id": "pt.rule.negative_imperative",
+      "title": "Imperativo negativo",
+      "description": "**Porquê aprender** — Avisar, pedir para não fazer algo ou acalmar alguém acontece todos os dias: não toques, não se preocupe, não esqueçam as chaves.\n\n**Em palavras simples** — Para proibir usa-se `não` e a forma do presente do conjuntivo, mesmo com `tu`.\n`não` + conjuntivo (`fales`, `fale`, `falemos`, `falem`)\n`Não fales tão alto.`\nA ordem é negativa? Então usa o conjuntivo. Caso contrário, usa o imperativo afirmativo.\n\n**A ideia** — A proibição é um pedido ou um aviso para que a ação não aconteça. O português usa uma forma diferente da que usa para mandar fazer.\n\n**A forma**\n- `-ar`: `não fales`, `não fale`, `não falemos`, `não falem`\n- `-er` e `-ir`: `não comas`, `não abra`, `não partam`\n- irregulares: `não sejas`, `não vás`, `não estejas`, `não dês`, `não saibas`\n- `fazer`, `dizer`, `pôr`: `não faças`, `não digas`, `não ponhas`\n- o pronome átono vem antes do verbo: `não me digas`\n\n**Quando se usa**\n- avisos e conselhos: `cuidado`, `por favor`\n- instruções e regras: `não fumem`\n\n**Quando NÃO se usa**\n- Na afirmativa com `tu` a forma é outra: `fala`, não `fales`\n- Teste: há `não`? Conjuntivo. Não há? Imperativo afirmativo\n\n**Erros típicos**\n- Usar a forma afirmativa de `tu` depois de `não`: `não fala`.\n- Usar o indicativo presente: `não falas`, como se fosse uma ordem.\n- Usar o infinitivo: `não fazer barulho`, ao falar com alguém.\n- Pôr o pronome depois do verbo: `não diga-me`.\n- Regularizar os irregulares: `não va`, `não faze`.\n\n**Registo e uso** — Em avisos escritos usa-se também o infinitivo (`Não fumar`), mas não numa conversa.\n\n**Exceções e curiosidades** — Com `o senhor` usa-se a forma de `você`: `não se preocupe`.",
+      "llmDescription": "Ordem negativa: não mais presente do conjuntivo, fales, sejas, vás, faças; forma afirmativa, indicativo, infinitivo ou pronome depois do verbo.",
+      "examples": [
+        {
+          "wrong": "Não fala com a boca cheia!",
+          "correct": "Não fales com a boca cheia!",
+          "note": "Com não, a forma de tu é fales."
+        },
+        {
+          "wrong": "Não come isso, está estragado.",
+          "correct": "Não comas isso, está estragado.",
+          "note": "Come deve ser comas depois de não."
+        },
+        {
+          "wrong": "Não falas ao telemóvel enquanto conduzes.",
+          "correct": "Não fales ao telemóvel enquanto conduzes.",
+          "note": "Falas é indicativo; o certo é fales."
+        },
+        {
+          "wrong": "Senhor Lopes, não entra ainda, por favor.",
+          "correct": "Senhor Lopes, não entre ainda, por favor.",
+          "note": "Entra deve ser entre com o senhor."
+        },
+        {
+          "wrong": "Crianças, não fazer barulho!",
+          "correct": "Crianças, não façam barulho!",
+          "note": "Falando com pessoas usa-se façam."
+        },
+        {
+          "wrong": "Filho, não abrir a porta a desconhecidos.",
+          "correct": "Filho, não abras a porta a desconhecidos.",
+          "note": "Infinitivo deve ser abras."
+        },
+        {
+          "wrong": "Não diga-me que perdeu o bilhete.",
+          "correct": "Não me diga que perdeu o bilhete.",
+          "note": "Com não, o pronome vem antes."
+        },
+        {
+          "wrong": "Não preocupes-te com isso.",
+          "correct": "Não te preocupes com isso.",
+          "note": "O pronome te vem antes do verbo."
+        },
+        {
+          "wrong": "Não va para a rua sem casaco.",
+          "correct": "Não vás para a rua sem casaco.",
+          "note": "A forma de ir é vás."
+        },
+        {
+          "wrong": "Não faze isso outra vez.",
+          "correct": "Não faças isso outra vez.",
+          "note": "A forma de fazer é faças."
+        }
+      ],
+      "tagIds": [
+        "pt.tag.b1",
+        "pt.tag.major",
+        "pt.tag.imperative",
+        "pt.tag.advice_obligation",
+        "pt.tag.everyday"
+      ]
+    },
+    {
+      "id": "pt.rule.relative_que_quem_onde",
+      "title": "Relativos que, quem e onde",
+      "description": "**Porquê aprender** — Para juntar duas informações sobre a mesma pessoa ou coisa sem repetir nomes, precisamos de uma palavra de ligação.\n\n**Em palavras simples** — `Que` serve para pessoas e coisas, `onde` para lugares, `quem` quase só sem nome antes.\nnome + `que / onde` + frase\n`A casa onde nasci é azul.`\nÉ um lugar onde algo acontece? `onde`. Caso contrário, `que`.\n\n**A ideia** — A segunda frase explica ou identifica o nome que a antecede. O relativo ocupa o lugar desse nome.\n\n**A forma**\n- `que`: `o livro que li`, `a mulher que canta`\n- `onde`: `a cidade onde vivo` (igual a «em que»)\n- `quem`: sem nome antes: `quem estuda passa`\n- o verbo da relativa concorda com o nome retomado: `os alunos que chegam`\n- não se repete o nome com um pronome: `o filme que vi`, não `que o vi`\n- negativa: `não` antes do verbo da relativa\n\n**Quando se usa**\n- identificar: `o homem que`, `a loja que`\n- lugar: `o sítio onde`, `a rua onde`\n- generalizar: `quem`\n\n**Quando NÃO se usa**\n- Depois de uma preposição usa-se a forma com preposição (`com quem`, `de que`)\n- Teste: o verbo da segunda frase pede preposição? Então a regra é outra\n\n**Erros típicos**\n- Usar `quem` depois de um nome sem preposição: `o homem quem falou`.\n- Usar `onde` para o que não é lugar: `o ano onde`, `a pessoa onde`.\n- Repetir o objeto com um pronome: `o bolo que o fiz`.\n- Pôr o verbo no singular com um nome no plural: `os homens que chega`.\n- Usar `o qual` sem preposição na fala corrente, ou `qual` sozinho: `o carro qual comprei`.\n\n**Registo e uso** — Depois de um nome, `que` é a escolha normal em todos os registos.\n\n**Exceções e curiosidades** — Em relativas explicativas usa-se vírgula antes de `que`.",
+      "llmDescription": "Relativas sem preposição: que, onde, quem; quem depois de nome, onde sem lugar, pronome repetido, concordância, qual isolado.",
+      "examples": [
+        {
+          "wrong": "O homem quem falou é o meu tio.",
+          "correct": "O homem que falou é o meu tio.",
+          "note": "Depois de um nome usa-se que."
+        },
+        {
+          "wrong": "Conheces a rapariga quem trabalha na padaria?",
+          "correct": "Conheces a rapariga que trabalha na padaria?",
+          "note": "Quem deve ser que."
+        },
+        {
+          "wrong": "Foi o ano onde nos casámos.",
+          "correct": "Foi o ano em que nos casámos.",
+          "note": "Ano não é lugar: em que."
+        },
+        {
+          "wrong": "Há um momento onde tudo muda.",
+          "correct": "Há um momento em que tudo muda.",
+          "note": "Momento não é um lugar."
+        },
+        {
+          "wrong": "O bolo que o fiz está no frigorífico.",
+          "correct": "O bolo que fiz está no frigorífico.",
+          "note": "O pronome o repete o bolo."
+        },
+        {
+          "wrong": "As fotografias que as tirei ficaram bem.",
+          "correct": "As fotografias que tirei ficaram bem.",
+          "note": "As está a mais depois de que."
+        },
+        {
+          "wrong": "Os vizinhos que mora ao lado são simpáticos.",
+          "correct": "Os vizinhos que moram ao lado são simpáticos.",
+          "note": "Vizinhos é plural: moram."
+        },
+        {
+          "wrong": "Vendemos as cadeiras que estava na garagem.",
+          "correct": "Vendemos as cadeiras que estavam na garagem.",
+          "note": "Cadeiras pede estavam."
+        },
+        {
+          "wrong": "O carro qual comprei já avariou.",
+          "correct": "O carro que comprei já avariou.",
+          "note": "Qual deve ser que."
+        },
+        {
+          "wrong": "A série qual vejo agora é ótima.",
+          "correct": "A série que vejo agora é ótima.",
+          "note": "Qual não liga aqui: usa-se que."
+        }
+      ],
+      "tagIds": [
+        "pt.tag.b1",
+        "pt.tag.major",
+        "pt.tag.relative_clauses",
+        "pt.tag.linking_ideas",
+        "pt.tag.everyday"
+      ]
+    },
+    {
+      "id": "pt.rule.start_stop_continue",
+      "title": "Começar a, deixar de, continuar a",
+      "description": "**Porquê aprender** — Falamos de mudanças na vida: começámos a fazer desporto, deixámos de fumar, continuamos a estudar.\n\n**Em palavras simples** — Cada verbo tem a sua pequena palavra antes do verbo em -r.\n`começar a`, `deixar de`, `continuar a` + verbo em -r\n`Deixei de fumar.`\nÉ um início ou uma continuação? Então `a`. É um fim? Então `de`.\n\n**A ideia** — Estas construções mostram em que fase está uma ação: no início, no fim ou em curso.\n\n**A forma**\n- `começar a`: `começo a trabalhar`\n- `continuar a`: `continuo a estudar`, `continua a chover`\n- `deixar de`: `deixou de ligar`\n- `parar de`: `parou de chorar`\n- o primeiro verbo concorda com o sujeito\n- negativa: `não` antes do primeiro verbo\n\n**Quando se usa**\n- início: `agora`, `em setembro`\n- fim: `já`, `desde que`\n- continuação: `ainda`, `mesmo assim`\n\n**Quando NÃO se usa**\n- Para uma ação que acabou de acontecer usa-se `acabar de`\n- Teste: terminou um hábito? `deixar de`. Acabou agora mesmo? `acabar de`\n\n**Erros típicos**\n- Trocar `a` e `de`: `começar de`, `deixar a`.\n- Esquecer a preposição: `comecei estudar`.\n- Conjugar o segundo verbo: `começa a chove`.\n- Usar a forma em -ndo: `continua a chovendo`.\n- Usar `deixar` sem `de` para parar um hábito: `deixei fumar`, que significa outra coisa.\n\n**Registo e uso** — No Brasil usa-se `continuar` + forma em -ndo; em Portugal prefere-se `continuar a`.\n\n**Exceções e curiosidades** — `Deixar` + verbo sem `de` significa «permitir».",
+      "llmDescription": "Fases da ação: começar a, continuar a, deixar de, parar de mais infinitivo; a e de trocados, preposição em falta, verbo conjugado, gerúndio.",
+      "examples": [
+        {
+          "wrong": "Comecei de estudar italiano em março.",
+          "correct": "Comecei a estudar italiano em março.",
+          "note": "Começar pede a, não de."
+        },
+        {
+          "wrong": "Ele deixou a fumar no ano passado.",
+          "correct": "Ele deixou de fumar no ano passado.",
+          "note": "Deixar pede de neste sentido."
+        },
+        {
+          "wrong": "Os miúdos começam chorar se não dormem.",
+          "correct": "Os miúdos começam a chorar se não dormem.",
+          "note": "Falta a antes de chorar."
+        },
+        {
+          "wrong": "Continuas trabalhar no hospital?",
+          "correct": "Continuas a trabalhar no hospital?",
+          "note": "Falta a depois de continuas."
+        },
+        {
+          "wrong": "Parou chover há pouco.",
+          "correct": "Parou de chover há pouco.",
+          "note": "Falta de antes de chover."
+        },
+        {
+          "wrong": "De repente, começou a chove.",
+          "correct": "De repente, começou a chover.",
+          "note": "Chove deve ser chover."
+        },
+        {
+          "wrong": "Quando deixaste de comes carne?",
+          "correct": "Quando deixaste de comer carne?",
+          "note": "Comes deve ser comer."
+        },
+        {
+          "wrong": "Ela continua a lendo até tarde.",
+          "correct": "Ela continua a ler até tarde.",
+          "note": "Lendo deve ser ler."
+        },
+        {
+          "wrong": "Deixei fumar por causa da saúde.",
+          "correct": "Deixei de fumar por causa da saúde.",
+          "note": "Parar um hábito pede deixar de."
+        },
+        {
+          "wrong": "Ontem à noite começou a nevando.",
+          "correct": "Ontem à noite começou a nevar.",
+          "note": "Nevando deve ser nevar."
+        }
+      ],
+      "tagIds": [
+        "pt.tag.b1",
+        "pt.tag.major",
+        "pt.tag.periphrasis",
+        "pt.tag.talking_about_present",
+        "pt.tag.everyday"
+      ]
+    },
+    {
+      "id": "pt.rule.andar_a_infinitive",
+      "title": "Andar a mais infinitivo",
+      "description": "**Porquê aprender** — Queremos dizer o que temos feito ultimamente, sem ser neste preciso segundo: ando a ler um livro, andamos a procurar casa.\n\n**Em palavras simples** — `Andar` + `a` + verbo em -r diz que a ação se repete ou continua nos últimos tempos.\n`andar` + `a` + verbo em -r\n`Ando a aprender a cozinhar.`\nÉ algo dos últimos dias, repetido? `andar a`. É agora mesmo? `estar a`.\n\n**A ideia** — A ação não é um facto único: estende-se por um período recente.\n\n**A forma**\n- `ando`, `andas`, `anda`, `andamos`, `andam` + `a` + verbo em -r\n- imperfeito: `andava a`\n- negativa: `não ando a dormir bem`\n- pergunta: `Andas a trabalhar muito?`\n- o segundo verbo fica em -r\n\n**Quando se usa**\n- período recente: `ultimamente`, `estes dias`, `há semanas`\n- preocupações e projetos em curso\n\n**Quando NÃO se usa**\n- Para a ação deste momento usa-se `estar a`\n- Teste: podes dizer «neste instante»? `estar a`. Podes dizer «ultimamente»? `andar a`\n\n**Erros típicos**\n- Esquecer `a`: `ando ler`.\n- Usar `de` em vez de `a`: `ando de estudar`.\n- Conjugar o segundo verbo: `anda a dorme`.\n- Usar a forma em -ndo depois de `a`: `ando a lendo`.\n- Não conjugar `andar` com a pessoa: `eles anda a`.\n\n**Registo e uso** — Comum na fala em Portugal; no Brasil diz-se `andar` + forma em -ndo.\n\n**Exceções e curiosidades** — `Andar` sozinho significa «caminhar».",
+      "llmDescription": "Ação recente repetida com andar a mais infinitivo: a em falta, de no lugar, verbo conjugado, gerúndio, concordância de andar.",
+      "examples": [
+        {
+          "wrong": "Ultimamente ando ler muito sobre história.",
+          "correct": "Ultimamente ando a ler muito sobre história.",
+          "note": "Falta a antes de ler."
+        },
+        {
+          "wrong": "Andas pensar em mudar de emprego?",
+          "correct": "Andas a pensar em mudar de emprego?",
+          "note": "Falta a depois de andas."
+        },
+        {
+          "wrong": "Ela anda de estudar para a carta.",
+          "correct": "Ela anda a estudar para a carta.",
+          "note": "De deve ser a."
+        },
+        {
+          "wrong": "Andamos de procurar uma casa maior.",
+          "correct": "Andamos a procurar uma casa maior.",
+          "note": "Andar pede a, não de."
+        },
+        {
+          "wrong": "O bebé anda a dorme pouco.",
+          "correct": "O bebé anda a dormir pouco.",
+          "note": "Dorme deve ser dormir."
+        },
+        {
+          "wrong": "Ando a trabalha até muito tarde.",
+          "correct": "Ando a trabalhar até muito tarde.",
+          "note": "Trabalha deve ser trabalhar."
+        },
+        {
+          "wrong": "Os vizinhos andam a fazendo obras.",
+          "correct": "Os vizinhos andam a fazer obras.",
+          "note": "Fazendo deve ser fazer."
+        },
+        {
+          "wrong": "Não ando a comendo bem estes dias.",
+          "correct": "Não ando a comer bem estes dias.",
+          "note": "Depois de a usa-se comer."
+        },
+        {
+          "wrong": "Eles anda a gastar muito dinheiro.",
+          "correct": "Eles andam a gastar muito dinheiro.",
+          "note": "Eles pede andam."
+        },
+        {
+          "wrong": "Nós anda a sentir-nos cansados.",
+          "correct": "Nós andamos a sentir-nos cansados.",
+          "note": "Nós pede andamos."
+        }
+      ],
+      "tagIds": [
+        "pt.tag.b1",
+        "pt.tag.minor",
+        "pt.tag.periphrasis",
+        "pt.tag.talking_about_present",
+        "pt.tag.common"
+      ]
+    },
+    {
+      "id": "pt.rule.voltar_a_infinitive",
+      "title": "Voltar a mais infinitivo",
+      "description": "**Porquê aprender** — Muitas coisas acontecem de novo: telefonar outra vez, adoecer outra vez, repetir uma viagem.\n\n**Em palavras simples** — `Voltar a` + verbo em -r significa fazer outra vez.\n`voltar` + `a` + verbo em -r\n`Voltei a ligar ao médico.`\nA ação repete-se depois de uma pausa? Então `voltar a`. Caso contrário, só o verbo.\n\n**A ideia** — O falante mostra que a ação já aconteceu antes e acontece de novo.\n\n**A forma**\n- `volto`, `voltas`, `volta`, `voltamos`, `voltam` + `a` + verbo em -r\n- passado: `voltei a`, `voltou a`\n- negativa: `não voltei a vê-lo`\n- pergunta: `Voltaste a tentar?`\n- não é preciso juntar `outra vez`\n\n**Quando se usa**\n- repetição: `de novo`, `mais uma vez`\n- recaídas e regressos a hábitos\n\n**Quando NÃO se usa**\n- Para regressar a um lugar usa-se `voltar` + `para` ou `a` + lugar\n- Teste: a seguir vem um verbo? Repetição. Vem um lugar? Regresso\n\n**Erros típicos**\n- Esquecer `a`: `voltou telefonar`.\n- Usar `de` em vez de `a`: `voltei de fumar`.\n- Conjugar o segundo verbo: `voltou a chorou`.\n- Usar a forma em -ndo: `voltou a chovendo`.\n- Não conjugar `voltar` com a pessoa: `eles voltou a`.\n\n**Registo e uso** — Muito usado na fala; em escrita cuidada evita-se juntar `novamente`, que repete a ideia.\n\n**Exceções e curiosidades** — `Voltar a si` significa recuperar os sentidos.",
+      "llmDescription": "Repetição com voltar a mais infinitivo: a em falta ou trocado, verbo conjugado, gerúndio, voltar mal conjugado.",
+      "examples": [
+        {
+          "wrong": "O Pedro voltou telefonar à noite.",
+          "correct": "O Pedro voltou a telefonar à noite.",
+          "note": "Falta a antes de telefonar."
+        },
+        {
+          "wrong": "Queres voltar tentar amanhã?",
+          "correct": "Queres voltar a tentar amanhã?",
+          "note": "Falta a depois de voltar."
+        },
+        {
+          "wrong": "Ele voltou de fumar depois do Natal.",
+          "correct": "Ele voltou a fumar depois do Natal.",
+          "note": "De deve ser a."
+        },
+        {
+          "wrong": "Nunca mais voltei de ver a minha professora.",
+          "correct": "Nunca mais voltei a ver a minha professora.",
+          "note": "Repetição pede a, não de."
+        },
+        {
+          "wrong": "A menina voltou a chorou.",
+          "correct": "A menina voltou a chorar.",
+          "note": "Chorou deve ser chorar."
+        },
+        {
+          "wrong": "Voltámos a perdemos o comboio.",
+          "correct": "Voltámos a perder o comboio.",
+          "note": "Perdemos deve ser perder."
+        },
+        {
+          "wrong": "Voltou a chovendo depois do almoço.",
+          "correct": "Voltou a chover depois do almoço.",
+          "note": "Chovendo deve ser chover."
+        },
+        {
+          "wrong": "Eles voltaram a discutindo por dinheiro.",
+          "correct": "Eles voltaram a discutir por dinheiro.",
+          "note": "Discutindo deve ser discutir."
+        },
+        {
+          "wrong": "Os meus primos voltou a telefonar.",
+          "correct": "Os meus primos voltaram a telefonar.",
+          "note": "Primos pede o plural voltaram."
+        },
+        {
+          "wrong": "Nós voltou a visitar a aldeia.",
+          "correct": "Nós voltámos a visitar a aldeia.",
+          "note": "Com nós a forma é voltámos."
+        }
+      ],
+      "tagIds": [
+        "pt.tag.b1",
+        "pt.tag.minor",
+        "pt.tag.periphrasis",
+        "pt.tag.talking_about_past",
+        "pt.tag.common"
+      ]
+    },
+    {
+      "id": "pt.rule.ha_desde_duration",
+      "title": "Há e desde para duração",
+      "description": "**Porquê aprender** — Quando nos apresentamos, dizemos há quanto tempo moramos, estudamos ou conhecemos alguém.\n\n**Em palavras simples** — Se a ação continua hoje, usa-se o presente com `há` + quantidade ou `desde` + momento inicial.\npresente + `há` + tempo; presente + `desde` + momento\n`Moro aqui há cinco anos.`\nÉ uma quantidade de tempo? `há`. É o ponto de partida? `desde`.\n\n**A ideia** — A ação começou no passado e ainda dura, por isso o verbo fica no presente.\n\n**A forma**\n- `há` + número + unidade: `há três meses`\n- `desde` + data ou momento: `desde maio`, `desde 2019`, `desde criança`\n- `há` + tempo + `que` + presente: `Há anos que o conheço`\n- negativa: `não o vejo há meses`\n- pergunta: `Há quanto tempo esperas?` / `Desde quando?`\n\n**Quando se usa**\n- duração até agora: `há muito`, `há uma hora`\n- início de uma situação: `desde ontem`\n\n**Quando NÃO se usa**\n- Para um facto acabado no passado usa-se o passado com `há`\n- Teste: ainda dura? Presente. Já acabou? Passado\n\n**Erros típicos**\n- Usar `desde` antes de uma quantidade de tempo: `desde dois anos`.\n- Usar `há` antes de uma data ou momento: `há 2019`.\n- Usar o passado quando a ação ainda dura: `morei aqui há anos`, com o sentido de que ainda moro.\n- Usar o presente composto `tenho morado` no lugar do presente para a duração simples.\n- Usar `durante` para a duração que chega até agora: `conheço-o durante dez anos`.\n\n**Registo e uso** — `Faz` + tempo ouve-se no Brasil.\n\n**Exceções e curiosidades** — `Desde sempre` é uma expressão fixa.",
+      "llmDescription": "Duração até agora: presente mais há com quantidade ou desde com momento; há e desde trocados, passado, composto, durante no lugar de há.",
+      "examples": [
+        {
+          "wrong": "Moro em Coimbra desde dois anos.",
+          "correct": "Moro em Coimbra há dois anos.",
+          "note": "Antes de uma quantidade usa-se há."
+        },
+        {
+          "wrong": "Espero-te desde meia hora.",
+          "correct": "Espero-te há meia hora.",
+          "note": "Meia hora pede há."
+        },
+        {
+          "wrong": "Estudo português há setembro.",
+          "correct": "Estudo português desde setembro.",
+          "note": "Antes do mês usa-se desde."
+        },
+        {
+          "wrong": "Ela não come carne há 2018.",
+          "correct": "Ela não come carne desde 2018.",
+          "note": "Antes de um ano usa-se desde."
+        },
+        {
+          "wrong": "Morei nesta rua desde criança e ainda aqui moro.",
+          "correct": "Moro nesta rua desde criança e ainda aqui moro.",
+          "note": "A situação dura: moro, não morei."
+        },
+        {
+          "wrong": "Trabalhei aqui desde 2015 e continuo cá.",
+          "correct": "Trabalho aqui desde 2015 e continuo cá.",
+          "note": "A ação dura: trabalho, não trabalhei."
+        },
+        {
+          "wrong": "Tenho morado neste prédio há um mês.",
+          "correct": "Moro neste prédio há um mês.",
+          "note": "Duração simples pede o presente."
+        },
+        {
+          "wrong": "Há quanto tempo tens esperado o autocarro?",
+          "correct": "Há quanto tempo esperas o autocarro?",
+          "note": "Usa-se o presente, não tens esperado."
+        },
+        {
+          "wrong": "Conheço o Rui durante dez anos.",
+          "correct": "Conheço o Rui há dez anos.",
+          "note": "Duração até agora pede há, não durante."
+        },
+        {
+          "wrong": "Ainda estou à espera do médico durante uma hora.",
+          "correct": "Ainda estou à espera do médico há uma hora.",
+          "note": "Durante deve ser há: a espera continua."
+        }
+      ],
+      "tagIds": [
+        "pt.tag.b1",
+        "pt.tag.major",
+        "pt.tag.present_tense",
+        "pt.tag.talking_about_present",
+        "pt.tag.everyday"
+      ]
+    },
+    {
+      "id": "pt.rule.ficar_change",
+      "title": "Ficar para mudança de estado",
+      "description": "**Porquê aprender** — Falamos de como as pessoas e as coisas mudam: ficar triste, ficar doente, ficar rico. É uma das formas mais usadas.\n\n**Em palavras simples** — `Ficar` + adjetivo diz que alguém passa a estar de outra maneira.\n`ficar` + adjetivo\n`Fiquei muito contente.`\nHá uma mudança? `ficar`. Já está assim? `estar`.\n\n**A ideia** — Ao contrário de `estar`, que mostra o estado, `ficar` mostra a passagem para esse estado.\n\n**A forma**\n- `fico`, `ficas`, `fica`, `ficamos`, `ficam` + adjetivo\n- passado: `fiquei`, `ficaste`, `ficou`, `ficámos`, `ficaram`\n- o adjetivo concorda com o sujeito\n- negativa: `não fiques triste`\n- pergunta: `Ficaste chateado?`\n\n**Quando se usa**\n- reações: `contente`, `triste`, `zangado`, `surpreendido`\n- mudanças físicas: `doente`, `cansado`, `molhado`\n\n**Quando NÃO se usa**\n- Para a profissão que se passa a ter usa-se `tornar-se`\n- Teste: o complemento é um adjetivo? `ficar`. É um nome de profissão? `tornar-se`\n\n**Erros típicos**\n- Usar `estar` para a mudança: `estou nervoso quando ouvi`.\n- Usar `ser` para a reação: `fui triste`.\n- Não concordar o adjetivo: `elas ficaram contente`.\n- Pôr `de` ou `a` entre `ficar` e o adjetivo: `ficou de doente`.\n- Usar a forma reflexa `ficar-se`: `fiquei-me cansado`.\n\n**Registo e uso** — Muito frequente na conversa.\n\n**Exceções e curiosidades** — `Ficar` também significa «permanecer» ou «estar situado».",
+      "llmDescription": "Mudança de estado com ficar mais adjetivo: estar ou ser no lugar, concordância, de ou a antes do adjetivo, ficar reflexo.",
+      "examples": [
+        {
+          "wrong": "De repente, ele esteve pálido e desmaiou.",
+          "correct": "De repente, ele ficou pálido e desmaiou.",
+          "note": "A mudança repentina pede ficou."
+        },
+        {
+          "wrong": "Mal ouviu o nome dele, ela esteve vermelha de repente.",
+          "correct": "Mal ouviu o nome dele, ela ficou vermelha de repente.",
+          "note": "Mudar de cor pede ficou, não esteve."
+        },
+        {
+          "wrong": "Fui muito triste quando o cão morreu.",
+          "correct": "Fiquei muito triste quando o cão morreu.",
+          "note": "Ser não marca a mudança: fiquei."
+        },
+        {
+          "wrong": "Não sejas chateado por tão pouco.",
+          "correct": "Não fiques chateado por tão pouco.",
+          "note": "Passar a estar chateado pede fiques."
+        },
+        {
+          "wrong": "As crianças ficaram contente com o presente.",
+          "correct": "As crianças ficaram contentes com o presente.",
+          "note": "Crianças pede contentes."
+        },
+        {
+          "wrong": "A minha mãe ficou preocupado.",
+          "correct": "A minha mãe ficou preocupada.",
+          "note": "Mãe pede preocupada."
+        },
+        {
+          "wrong": "Depois do jogo, o Tiago ficou de doente.",
+          "correct": "Depois do jogo, o Tiago ficou doente.",
+          "note": "O de antes de doente está a mais."
+        },
+        {
+          "wrong": "Quando viu a conta, o cliente ficou a furioso.",
+          "correct": "Quando viu a conta, o cliente ficou furioso.",
+          "note": "O a antes de furioso está a mais."
+        },
+        {
+          "wrong": "Fiquei-me cansado de esperar.",
+          "correct": "Fiquei cansado de esperar.",
+          "note": "O me está a mais."
+        },
+        {
+          "wrong": "Ficámo-nos molhados com a chuva.",
+          "correct": "Ficámos molhados com a chuva.",
+          "note": "Ficar aqui não é reflexo."
+        }
+      ],
+      "tagIds": [
+        "pt.tag.b1",
+        "pt.tag.major",
+        "pt.tag.copular_verbs",
+        "pt.tag.describing_things",
+        "pt.tag.everyday"
+      ]
+    },
+    {
+      "id": "pt.rule.dever_advice_probability",
+      "title": "Dever para conselho e probabilidade",
+      "description": "**Porquê aprender** — Damos conselhos e fazemos suposições: deves descansar, ele deve estar em casa.\n\n**Em palavras simples** — `Dever` + verbo em -r aconselha ou diz o que é provável.\n`dever` + verbo em -r; `deve ter` + particípio\n`Deves beber mais água.`\nÉ uma recomendação ou um palpite? `dever`. É uma obrigação forte? `ter de`.\n\n**A ideia** — O verbo mostra que algo é aconselhável ou provável, sem ser certo nem obrigatório.\n\n**A forma**\n- `devo`, `deves`, `deve`, `devemos`, `devem` + verbo em -r\n- conselho mais suave: `devias`, `deveria`\n- passado provável: `deve ter` + particípio (`deve ter saído`)\n- negativa: `não deves`\n- pergunta: `Devo levar casaco?`\n\n**Quando se usa**\n- conselho: `para a saúde`, `antes de`\n- suposição: `a estas horas`, `talvez`\n\n**Quando NÃO se usa**\n- Para uma obrigação sem escolha usa-se `ter de`\n- Teste: podes ignorar? `dever`. Não podes? `ter de`\n\n**Erros típicos**\n- Pôr `de` ou `a` depois de `dever`: `deves de ir`, `devo a ir`.\n- Conjugar o segundo verbo: `devia sais`.\n- Usar a forma em -ndo: `deve estando`.\n- Esquecer `ter` no passado provável: `deve saído`.\n- Usar o particípio errado depois de `ter`: `deve ter sair`.\n\n**Registo e uso** — `Dever de` para suposição ouve-se na fala, mas evita-se na escrita cuidada.\n\n**Exceções e curiosidades** — `Dever` também significa estar em dívida: `devo-te dez euros`.",
+      "llmDescription": "Conselho e suposição com dever mais infinitivo ou deve ter mais particípio: de ou a a mais, verbo conjugado, gerúndio, ter em falta.",
+      "examples": [
+        {
+          "wrong": "Deves de falar com um médico.",
+          "correct": "Deves falar com um médico.",
+          "note": "O de depois de dever está a mais."
+        },
+        {
+          "wrong": "Devo a levar guarda-chuva?",
+          "correct": "Devo levar guarda-chuva?",
+          "note": "A depois de devo está a mais."
+        },
+        {
+          "wrong": "Ele devia descansa um pouco.",
+          "correct": "Ele devia descansar um pouco.",
+          "note": "Descansa deve ser descansar."
+        },
+        {
+          "wrong": "Vocês deviam vão mais cedo.",
+          "correct": "Vocês deviam ir mais cedo.",
+          "note": "Vão deve ser ir."
+        },
+        {
+          "wrong": "Ela deve estando no trabalho.",
+          "correct": "Ela deve estar no trabalho.",
+          "note": "Estando deve ser estar."
+        },
+        {
+          "wrong": "A esta hora, o comboio deve chegando.",
+          "correct": "A esta hora, o comboio deve chegar.",
+          "note": "Chegando deve ser chegar."
+        },
+        {
+          "wrong": "As luzes estão apagadas; devem saído.",
+          "correct": "As luzes estão apagadas; devem ter saído.",
+          "note": "Falta ter antes de saído."
+        },
+        {
+          "wrong": "Não atende; deve adormecido.",
+          "correct": "Não atende; deve ter adormecido.",
+          "note": "Falta ter antes de adormecido."
+        },
+        {
+          "wrong": "O carro não está; ela deve ter sair.",
+          "correct": "O carro não está; ela deve ter saído.",
+          "note": "Depois de ter usa-se saído."
+        },
+        {
+          "wrong": "Estás cheio; deves ter comer muito.",
+          "correct": "Estás cheio; deves ter comido muito.",
+          "note": "Comer deve ser comido."
+        }
+      ],
+      "tagIds": [
+        "pt.tag.b1",
+        "pt.tag.major",
+        "pt.tag.periphrasis",
+        "pt.tag.advice_obligation",
+        "pt.tag.everyday"
+      ]
+    },
+    {
+      "id": "pt.rule.clitics_with_auxiliaries",
+      "title": "Pronome com verbo auxiliar",
+      "description": "**Porquê aprender** — Frases com dois verbos são muito frequentes: vou ver, posso ajudar, quero falar. O pronome tem de ficar no sítio certo.\n\n**Em palavras simples** — Com dois verbos, o pronome liga-se normalmente ao verbo em -r. Antes de `não`, pode ir antes do primeiro verbo.\nverbo + verbo em -r + `-` + pronome\n`Vou ajudar-te amanhã.`\nHá uma palavra como `não` ou `que` antes? Então o pronome pode vir antes do primeiro verbo. Caso contrário, depois do verbo em -r.\n\n**A ideia** — O pronome pertence à ação principal, que está no verbo em -r, mas pode subir para junto do primeiro verbo quando há uma palavra que o atrai.\n\n**A forma**\n- afirmativa: `Vou ajudar-te`, `Quero vê-la`\n- com `-r`: o `r` cai e o pronome `o`, `a` passa a `-lo`, `-la`\n- com `não`: `Não te vou ajudar` ou `Não vou ajudar-te`\n- pergunta: `Quando me vais telefonar?` ou `Quando vais telefonar-me?`\n- o pronome não fica solto entre os dois verbos sem hífen\n\n**Quando se usa**\n- com `ir`, `poder`, `querer`, `dever`, `saber` + verbo em -r\n- pedidos e planos\n\n**Quando NÃO se usa**\n- Com um só verbo, o pronome segue as regras do verbo simples\n- Teste: há dois verbos? Liga-se ao segundo. Há um só? Liga-se a ele\n\n**Erros típicos**\n- Pôr o pronome antes do primeiro verbo numa afirmativa simples: `Te vou ajudar`.\n- Deixar o pronome solto antes do segundo verbo: `vou te ajudar` sem hífen.\n- Juntar o pronome ao primeiro verbo com hífen: `quero-ver o filme`.\n- Não mudar para `-lo`, `-la`: `ver-o`.\n- Repetir o pronome nos dois sítios: `não te vou ajudar-te`.\n\n**Registo e uso** — No Brasil é normal `vou te ajudar`; em Portugal prefere-se o hífen depois do verbo em -r.\n\n**Exceções e curiosidades** — Com `estar a` e `acabar de`, o pronome fica depois do verbo em -r.",
+      "llmDescription": "Pronome átono com auxiliar mais infinitivo: antes do primeiro verbo sem atrativo, sem hífen, ver-o, pronome repetido.",
+      "examples": [
+        {
+          "wrong": "Te vou telefonar logo à noite.",
+          "correct": "Vou telefonar-te logo à noite.",
+          "note": "Frase afirmativa não começa com te."
+        },
+        {
+          "wrong": "Me podes dar uma ajuda?",
+          "correct": "Podes dar-me uma ajuda?",
+          "note": "Me não abre a frase."
+        },
+        {
+          "wrong": "Vou te explicar tudo amanhã.",
+          "correct": "Vou explicar-te tudo amanhã.",
+          "note": "Te deve ir depois de explicar, com hífen."
+        },
+        {
+          "wrong": "A Sofia quer me apresentar os pais.",
+          "correct": "A Sofia quer apresentar-me os pais.",
+          "note": "Me vai depois de apresentar."
+        },
+        {
+          "wrong": "Quero-ver esse filme no sábado.",
+          "correct": "Quero ver esse filme no sábado.",
+          "note": "O hífen entre quero e ver está a mais."
+        },
+        {
+          "wrong": "Posso-levar a minha irmã?",
+          "correct": "Posso levar a minha irmã?",
+          "note": "O hífen entre posso e levar está a mais."
+        },
+        {
+          "wrong": "Preciso de ver-o hoje.",
+          "correct": "Preciso de vê-lo hoje.",
+          "note": "Ver mais o dá vê-lo."
+        },
+        {
+          "wrong": "Vamos convidar-a para o almoço.",
+          "correct": "Vamos convidá-la para o almoço.",
+          "note": "Convidar mais a dá convidá-la."
+        },
+        {
+          "wrong": "Não te vou ajudar-te desta vez.",
+          "correct": "Não te vou ajudar desta vez.",
+          "note": "O pronome te está repetido."
+        },
+        {
+          "wrong": "Ainda não me quero levantar-me.",
+          "correct": "Ainda não me quero levantar.",
+          "note": "O segundo me está a mais."
+        }
+      ],
+      "tagIds": [
+        "pt.tag.b1",
+        "pt.tag.minor",
+        "pt.tag.clitics",
+        "pt.tag.sentence_building",
+        "pt.tag.everyday"
+      ]
+    },
+    {
+      "id": "pt.rule.contrast_connectors",
+      "title": "Mas, porém e no entanto",
+      "description": "**Porquê aprender** — Dizemos muitas vezes uma coisa e a seguir outra que a contraria: gosto, mas é caro. Isso organiza o pensamento.\n\n**Em palavras simples** — `Mas` liga duas ideias opostas. `Porém` e `no entanto` fazem o mesmo, mas soam mais formais.\nideia + `, mas` + ideia; ideia + `. No entanto,` + ideia\n`Quero sair, mas está a chover.`\nVai uma contra a outra? Então `mas`. Só se acrescenta? Então `e`.\n\n**A ideia** — A segunda ideia vai contra o que se esperava da primeira.\n\n**A forma**\n- `, mas ...` entre duas frases\n- `No entanto, ...` e `Porém, ...` no início de uma frase nova, com vírgula\n- `porém` pode vir também no meio: `..., porém, ...`\n- `apesar disso` aponta para o que se disse antes\n- não se juntam `mas` e `porém` na mesma ligação\n\n**Quando se usa**\n- contraste: `gosto`, `queria`, `tentei`\n- opinião com reserva\n\n**Quando NÃO se usa**\n- Para uma causa usa-se `porque`; para uma condição `se`\n- Teste: há surpresa ou oposição? `mas`. Há só soma? `e`\n\n**Erros típicos**\n- Juntar `mas` e `porém` na mesma ligação: `mas porém`.\n- Juntar `mas` e `no entanto`: `mas no entanto`.\n- Esquecer a vírgula antes de `mas`.\n- Esquecer a vírgula depois de `No entanto` no início.\n- Usar `embora` como `mas`, sem conjuntivo: `embora está caro`.\n\n**Registo e uso** — `Mas` domina a fala; `porém` e `no entanto` são mais da escrita.\n\n**Exceções e curiosidades** — `Mas` diferente de `más`, plural de `má`.",
+      "llmDescription": "Contraste com mas, porém, no entanto: conectores duplicados, vírgula antes de mas ou depois de No entanto, más, embora por mas.",
+      "examples": [
+        {
+          "wrong": "A casa é bonita, mas porém é cara.",
+          "correct": "A casa é bonita, mas é cara.",
+          "note": "Porém repete o sentido de mas."
+        },
+        {
+          "wrong": "Estudei muito, mas porém reprovei.",
+          "correct": "Estudei muito, mas reprovei.",
+          "note": "Não se juntam mas e porém."
+        },
+        {
+          "wrong": "Ele é simpático, mas no entanto fala pouco.",
+          "correct": "Ele é simpático, mas fala pouco.",
+          "note": "No entanto está a mais depois de mas."
+        },
+        {
+          "wrong": "Queríamos ir, mas no entanto não podemos.",
+          "correct": "Queríamos ir, mas não podemos.",
+          "note": "Basta um conector: mas."
+        },
+        {
+          "wrong": "Gosto de peixe mas hoje quero carne.",
+          "correct": "Gosto de peixe, mas hoje quero carne.",
+          "note": "Falta a vírgula antes de mas."
+        },
+        {
+          "wrong": "Liguei duas vezes mas ninguém atendeu.",
+          "correct": "Liguei duas vezes, mas ninguém atendeu.",
+          "note": "Antes de mas põe-se vírgula."
+        },
+        {
+          "wrong": "O hotel é barato. No entanto fica longe.",
+          "correct": "O hotel é barato. No entanto, fica longe.",
+          "note": "Falta a vírgula depois de No entanto."
+        },
+        {
+          "wrong": "Fizemos tudo. Porém o resultado foi fraco.",
+          "correct": "Fizemos tudo. Porém, o resultado foi fraco.",
+          "note": "Falta a vírgula depois de Porém."
+        },
+        {
+          "wrong": "Vou ao ginásio, más só ao sábado.",
+          "correct": "Vou ao ginásio, mas só ao sábado.",
+          "note": "Más é adjetivo; o contraste é mas."
+        },
+        {
+          "wrong": "Comprei o casaco, embora é caro.",
+          "correct": "Comprei o casaco, mas é caro.",
+          "note": "Embora pede outra forma; aqui usa-se mas."
+        }
+      ],
+      "tagIds": [
+        "pt.tag.b1",
+        "pt.tag.minor",
+        "pt.tag.subordination",
+        "pt.tag.linking_ideas",
+        "pt.tag.common"
+      ]
+    },
+    {
+      "id": "pt.rule.indirect_questions",
+      "title": "Perguntas indiretas",
+      "description": "**Porquê aprender** — Perguntar com delicadeza soa melhor: sabe onde fica a estação? Também contamos dúvidas: não sei se ele vem.\n\n**Em palavras simples** — A pergunta entra dentro de outra frase e perde o ponto de interrogação próprio.\n`Sabes` / `Não sei` + `se` ou palavra interrogativa + frase\n`Não sei onde ele mora.`\nA resposta é sim ou não? `se`. Caso contrário, a mesma palavra interrogativa.\n\n**A ideia** — A pergunta deixa de ser direta e passa a fazer parte de um pedido, de uma dúvida ou de um relato.\n\n**A forma**\n- sem palavra interrogativa: `se` + frase (`Sabes se abre?`)\n- com palavra: `onde`, `quando`, `porque`, `quanto`, `quem`, `o que`\n- ordem igual à da afirmação: sujeito antes do verbo é normal\n- o ponto de interrogação só fica se a frase principal for pergunta\n- o tempo do verbo segue o sentido\n\n**Quando se usa**\n- pedidos corteses: `Pode dizer-me`, `Sabe`\n- dúvida: `não sei`, `pergunto-me`\n\n**Quando NÃO se usa**\n- Numa pergunta direta usa-se `é que` ou a entoação\n- Teste: a pergunta está dentro de outra frase? Indireta\n\n**Erros típicos**\n- Usar `que` no lugar de `se` para sim ou não: `Não sei que ele vem`, com o sentido de dúvida.\n- Esquecer `se` numa dúvida de sim ou não: `não sei ele vem`.\n- Acrescentar `se` antes de uma palavra interrogativa: `sabes se onde`.\n- Usar `porquê` antes da frase: `não sei porquê saiu`, em vez de `porque`.\n- Pôr ponto de interrogação sem haver pergunta principal: `Não sei quando chega?`.\n\n**Registo e uso** — Na fala ouve-se também `é que` numa indireta: `onde é que mora`.\n\n**Exceções e curiosidades** — `Se` também introduz condições.",
+      "llmDescription": "Perguntas indiretas com se ou interrogativa: que por se, se em falta, porquê antes da frase, se antes de onde, ponto de interrogação.",
+      "examples": [
+        {
+          "wrong": "Não sei que ele vai à festa ou fica.",
+          "correct": "Não sei se ele vai à festa ou fica.",
+          "note": "Dúvida de sim ou não pede se."
+        },
+        {
+          "wrong": "Pergunta-lhe que já almoçou.",
+          "correct": "Pergunta-lhe se já almoçou.",
+          "note": "Que deve ser se."
+        },
+        {
+          "wrong": "Sabe se onde fica a farmácia?",
+          "correct": "Sabe onde fica a farmácia?",
+          "note": "Se está a mais antes de onde."
+        },
+        {
+          "wrong": "Não me lembro se quando começa o curso.",
+          "correct": "Não me lembro quando começa o curso.",
+          "note": "Se não se usa antes de quando."
+        },
+        {
+          "wrong": "Gostava de saber o hotel tem piscina.",
+          "correct": "Gostava de saber se o hotel tem piscina.",
+          "note": "Falta se antes de o hotel."
+        },
+        {
+          "wrong": "Diga-me porquê chegou tarde.",
+          "correct": "Diga-me porque chegou tarde.",
+          "note": "Antes da frase escreve-se porque."
+        },
+        {
+          "wrong": "Podes ver ainda há leite?",
+          "correct": "Podes ver se ainda há leite?",
+          "note": "Falta se antes de ainda há."
+        },
+        {
+          "wrong": "Não percebo porquê ele ficou zangado.",
+          "correct": "Não percebo porque ele ficou zangado.",
+          "note": "Porquê só se usa no fim da frase."
+        },
+        {
+          "wrong": "Não sei quando chega o autocarro?",
+          "correct": "Não sei quando chega o autocarro.",
+          "note": "Não é pergunta: ponto final."
+        },
+        {
+          "wrong": "Ela perguntou-me onde moro?",
+          "correct": "Ela perguntou-me onde moro.",
+          "note": "Relato não leva ponto de interrogação."
+        }
+      ],
+      "tagIds": [
+        "pt.tag.b1",
+        "pt.tag.minor",
+        "pt.tag.negation_questions",
+        "pt.tag.asking_questions",
+        "pt.tag.common"
+      ]
+    },
+    {
+      "id": "pt.rule.cada_qualquer",
+      "title": "Cada, qualquer e vários",
+      "description": "**Porquê aprender** — Falamos de elementos de um grupo um a um ou sem escolher: cada aluno, qualquer dia, várias vezes.\n\n**Em palavras simples** — `Cada` é um a um, `qualquer` é não importa qual, `vários` são mais do que alguns.\n`cada` + singular; `qualquer` + singular; `vários/as` + plural\n`Cada quarto tem janela.`\nUm por um? `cada`. Tanto faz qual? `qualquer`.\n\n**A ideia** — Estas palavras mostram como se olha para os elementos de um conjunto.\n\n**A forma**\n- `cada` + nome no singular, sem mudar de género\n- `qualquer` + singular; plural `quaisquer`\n- `vários`, `várias` + plural\n- `cada um`, `cada uma`\n- o verbo com `cada` fica no singular\n- negativa: `não` antes do verbo\n\n**Quando se usa**\n- distribuir: `cada um paga`\n- indiferença: `qualquer hora`\n- quantidade indefinida: `várias vezes`\n\n**Quando NÃO se usa**\n- Para todos em conjunto usa-se `todos`\n- Teste: queres o grupo inteiro junto? `todos`. Um por um? `cada`\n\n**Erros típicos**\n- Pôr o nome no plural depois de `cada`: `cada alunos`.\n- Pôr o verbo no plural com `cada`: `cada um têm`.\n- Usar `qualquer` no plural: `qualquer pessoas`.\n- Não concordar `vários` com o nome: `vários vezes`.\n- Usar `cada` com artigo: `o cada dia`.\n\n**Registo e uso** — `Qualquer` é muito frequente na fala.\n\n**Exceções e curiosidades** — Depois de um nome, `qualquer` pode soar depreciativo: `um livro qualquer`.",
+      "llmDescription": "Indefinidos cada, qualquer, vários: nome plural com cada ou qualquer, verbo plural com cada um, concordância de vários, artigo com cada.",
+      "examples": [
+        {
+          "wrong": "Cada alunos recebe um caderno.",
+          "correct": "Cada aluno recebe um caderno.",
+          "note": "Depois de cada usa-se o singular."
+        },
+        {
+          "wrong": "Mudamos de lençóis cada semanas.",
+          "correct": "Mudamos de lençóis cada semana.",
+          "note": "Semanas deve ser semana."
+        },
+        {
+          "wrong": "Cada um têm a sua opinião.",
+          "correct": "Cada um tem a sua opinião.",
+          "note": "Cada um pede tem, singular."
+        },
+        {
+          "wrong": "Cada uma das irmãs moram numa cidade.",
+          "correct": "Cada uma das irmãs mora numa cidade.",
+          "note": "Cada uma pede mora."
+        },
+        {
+          "wrong": "Qualquer pessoas pode entrar.",
+          "correct": "Qualquer pessoa pode entrar.",
+          "note": "Qualquer pede singular: pessoa."
+        },
+        {
+          "wrong": "Aceito qualquer propostas.",
+          "correct": "Aceito quaisquer propostas.",
+          "note": "Com plural usa-se quaisquer."
+        },
+        {
+          "wrong": "Já lá fui vários vezes.",
+          "correct": "Já lá fui várias vezes.",
+          "note": "Vezes é feminino: várias."
+        },
+        {
+          "wrong": "Há várias livros em cima da mesa.",
+          "correct": "Há vários livros em cima da mesa.",
+          "note": "Livros é masculino: vários."
+        },
+        {
+          "wrong": "O cada dia traz uma surpresa.",
+          "correct": "Cada dia traz uma surpresa.",
+          "note": "Antes de cada não se põe artigo."
+        },
+        {
+          "wrong": "Damos um presente à cada criança.",
+          "correct": "Damos um presente a cada criança.",
+          "note": "Cada não tem artigo: a sem acento."
+        }
+      ],
+      "tagIds": [
+        "pt.tag.b1",
+        "pt.tag.minor",
+        "pt.tag.determiners",
+        "pt.tag.describing_things",
+        "pt.tag.everyday"
+      ]
+    },
+    {
+      "id": "pt.rule.reciprocal_verbs",
+      "title": "Verbos recíprocos",
+      "description": "**Porquê aprender** — Contamos o que duas pessoas fazem uma à outra: cumprimentam-se, ajudamo-nos, escrevem-se.\n\n**Em palavras simples** — Com `nos` ou `se`, a ação vai e volta entre as pessoas.\nverbo no plural + `-nos / -se`\n`Eles abraçam-se.`\nA ação vai de um para o outro? Então forma recíproca. Cada um faz a si mesmo? Então reflexo.\n\n**A ideia** — Duas ou mais pessoas fazem a mesma ação, uma sobre a outra.\n\n**A forma**\n- `nós`: `vemo-nos` (o `s` do verbo cai antes de `-nos`)\n- `eles`, `vocês`: `-se`: `cumprimentam-se`\n- negativa: `não nos vemos`, `não se falam`\n- pergunta: `Quando se encontram?`\n- para clarificar: `um ao outro`, `uns aos outros`\n\n**Quando se usa**\n- encontros e relações: `conhecer`, `encontrar`, `ajudar`, `falar`\n- marcas: `um ao outro`, `mutuamente`\n\n**Quando NÃO se usa**\n- Se cada um faz a ação só a si, o verbo é reflexo\n- Teste: podes juntar `um ao outro`? Recíproco. Juntas `a si mesmo`? Reflexo\n\n**Erros típicos**\n- Esquecer o pronome: `eles abraçam` quando se abraçam um ao outro.\n- Manter o `s` antes de `-nos`: `vemos-nos`.\n- Usar o verbo no singular: `o Pedro e a Ana beija-se`.\n- Pôr o pronome depois do verbo numa negativa: `não falam-se`.\n- Usar `um ao outro` sem pronome: `ajudam um ao outro`.\n\n**Registo e uso** — Muito usado nas despedidas: `até já, falamo-nos`.\n\n**Exceções e curiosidades** — `Dar-se bem com` significa ter boa relação.",
+      "llmDescription": "Ação recíproca com nos ou se no plural: pronome em falta, vemos-nos, verbo singular, posição com negação, um ao outro sem pronome.",
+      "examples": [
+        {
+          "wrong": "Os dois irmãos abraçaram no aeroporto.",
+          "correct": "Os dois irmãos abraçaram-se no aeroporto.",
+          "note": "Falta o pronome se."
+        },
+        {
+          "wrong": "Nós conhecemos há muitos anos, um ao outro.",
+          "correct": "Nós conhecemo-nos há muitos anos, um ao outro.",
+          "note": "Falta o pronome nos."
+        },
+        {
+          "wrong": "Vemos-nos amanhã no café.",
+          "correct": "Vemo-nos amanhã no café.",
+          "note": "O s cai antes de nos."
+        },
+        {
+          "wrong": "Falamos-nos ao telefone todos os dias.",
+          "correct": "Falamo-nos ao telefone todos os dias.",
+          "note": "Antes de nos perde-se o s."
+        },
+        {
+          "wrong": "O Pedro e a Ana beija-se na rua.",
+          "correct": "O Pedro e a Ana beijam-se na rua.",
+          "note": "Duas pessoas pedem beijam."
+        },
+        {
+          "wrong": "Os vizinhos cumprimenta-se sempre.",
+          "correct": "Os vizinhos cumprimentam-se sempre.",
+          "note": "Vizinhos pede o plural cumprimentam."
+        },
+        {
+          "wrong": "Eles já não falam-se.",
+          "correct": "Eles já não se falam.",
+          "note": "Com não, se vem antes."
+        },
+        {
+          "wrong": "Nunca encontramo-nos aqui.",
+          "correct": "Nunca nos encontramos aqui.",
+          "note": "Com nunca, nos vem antes."
+        },
+        {
+          "wrong": "Os alunos ajudam um ao outro nos trabalhos.",
+          "correct": "Os alunos ajudam-se um ao outro nos trabalhos.",
+          "note": "Falta se antes de um ao outro."
+        },
+        {
+          "wrong": "Escrevemos um ao outro todas as semanas.",
+          "correct": "Escrevemo-nos um ao outro todas as semanas.",
+          "note": "Falta o nos recíproco."
+        }
+      ],
+      "tagIds": [
+        "pt.tag.b1",
+        "pt.tag.major",
+        "pt.tag.reflexive_verbs",
+        "pt.tag.sentence_building",
+        "pt.tag.common"
+      ]
+    },
+    {
+      "id": "pt.rule.demasiado_bastante",
+      "title": "Demasiado e bastante",
+      "description": "**Porquê aprender** — Queremos dizer que algo passa do limite ou que chega: demasiado sal, bastante tempo.\n\n**Em palavras simples** — `Demasiado` é mais do que se deve; `bastante` é em boa quantidade.\n`demasiado/a/os/as` + nome; `demasiado` + adjetivo; `bastante(s)` + nome\n`Está demasiado quente.`\nPassa do limite? `demasiado`. Chega ou é muito? `bastante`.\n\n**A ideia** — Estas palavras medem a quantidade ou a intensidade em relação ao que é desejável.\n\n**A forma**\n- antes de nome, `demasiado` concorda: `demasiadas pessoas`\n- antes de nome, `bastante` só muda no plural: `bastantes dias`\n- antes de adjetivo ou depois de verbo, ambos são invariáveis\n- `demais` vem depois: `comi demais`, `quente demais`\n- negativa: `não` antes do verbo\n\n**Quando se usa**\n- excesso: `demasiado`, `demais`\n- suficiência ou quantidade grande: `bastante`\n\n**Quando NÃO se usa**\n- Para uma quantidade simplesmente grande usa-se `muito`\n- Teste: há problema por ser tanto? `demasiado`\n\n**Erros típicos**\n- Não concordar antes do nome: `demasiado pessoas`.\n- Concordar antes do adjetivo: `demasiada cara`.\n- Pôr `demais` antes do nome ou do adjetivo: `demais sal`.\n- Fazer concordar `bastante` no género: `bastanta`.\n- Juntar `muito` a `demasiado`: `muito demasiado`.\n\n**Registo e uso** — `Demais` é muito comum na fala.\n\n**Exceções e curiosidades** — `Os demais` significa «os restantes».",
+      "llmDescription": "Excesso e quantidade: demasiado, demais, bastante; concordância antes de nome ou adjetivo, demais mal colocado, muito demasiado.",
+      "examples": [
+        {
+          "wrong": "Há demasiado pessoas no metro.",
+          "correct": "Há demasiadas pessoas no metro.",
+          "note": "Pessoas pede demasiadas."
+        },
+        {
+          "wrong": "Bebemos demasiada café ontem.",
+          "correct": "Bebemos demasiado café ontem.",
+          "note": "Café é masculino: demasiado."
+        },
+        {
+          "wrong": "A mala é demasiada pesada.",
+          "correct": "A mala é demasiado pesada.",
+          "note": "Antes de adjetivo fica demasiado."
+        },
+        {
+          "wrong": "As calças estão demasiadas largas.",
+          "correct": "As calças estão demasiado largas.",
+          "note": "Demasiado não muda antes de largas."
+        },
+        {
+          "wrong": "Puseste demais sal na sopa.",
+          "correct": "Puseste demasiado sal na sopa.",
+          "note": "Antes de nome usa-se demasiado."
+        },
+        {
+          "wrong": "Este exercício é demais difícil.",
+          "correct": "Este exercício é demasiado difícil.",
+          "note": "Demais não vem antes do adjetivo."
+        },
+        {
+          "wrong": "Há bastante dias que não chove.",
+          "correct": "Há bastantes dias que não chove.",
+          "note": "Com o plural usa-se bastantes."
+        },
+        {
+          "wrong": "Comprei bastanta fruta para a semana.",
+          "correct": "Comprei bastante fruta para a semana.",
+          "note": "Bastante não tem feminino."
+        },
+        {
+          "wrong": "Trabalhei muito demasiado este mês.",
+          "correct": "Trabalhei demasiado este mês.",
+          "note": "Muito está a mais."
+        },
+        {
+          "wrong": "O bilhete é muito demasiado caro.",
+          "correct": "O bilhete é demasiado caro.",
+          "note": "Não se juntam muito e demasiado."
+        }
+      ],
+      "tagIds": [
+        "pt.tag.b1",
+        "pt.tag.minor",
+        "pt.tag.determiners",
+        "pt.tag.describing_things",
+        "pt.tag.common"
+      ]
+    },
+    {
+      "id": "pt.rule.adjective_position",
+      "title": "Posição do adjetivo",
+      "description": "**Porquê aprender** — Ao descrever alguém, a posição do adjetivo pode mudar o sentido: um velho amigo não é um amigo velho.\n\n**Em palavras simples** — Normalmente o adjetivo vem depois do nome. Alguns, antes do nome, ganham outro sentido.\nnome + adjetivo; adjetivo + nome (sentido subjetivo)\n`Tenho um carro novo.`\nÉ uma característica objetiva? Depois. É uma apreciação ou um sentido especial? Antes.\n\n**A ideia** — Depois do nome, o adjetivo distingue a coisa; antes, dá uma impressão pessoal.\n\n**A forma**\n- cores, nacionalidades e formas: depois (`casa branca`, `livro português`)\n- `grande`: `um grande homem` (importante), `um homem grande` (de tamanho)\n- `velho`: `um velho amigo` (de há muito), `um amigo velho` (de idade)\n- `pobre`: `um pobre homem` (infeliz), `um homem pobre` (sem dinheiro)\n- a concordância mantém-se em qualquer posição\n\n**Quando se usa**\n- descrever e avaliar pessoas e coisas\n- nos textos descritivos e nas conversas\n\n**Quando NÃO se usa**\n- Os determinantes (`este`, `meu`) seguem outras regras\n- Teste: é uma cor ou nacionalidade? Depois. Sentimento sobre a pessoa? Antes\n\n**Erros típicos**\n- Pôr a cor antes do nome: `a azul camisola`.\n- Pôr a nacionalidade antes do nome: `um italiano restaurante`.\n- Pôr a forma antes do nome: `uma redonda mesa`.\n- Pôr antes do nome um adjetivo que indica o tipo ou a matéria: `um elétrico carro`.\n- Pôr antes do nome um adjetivo que indica o estado, como `partido` ou `aberto`: `uma partida janela`.\n\n**Registo e uso** — A posição antes do nome é mais literária.\n\n**Exceções e curiosidades** — `Bom` e `mau` podem vir antes sem mudar muito o sentido.",
+      "llmDescription": "Adjetivo depois do nome: cor, nacionalidade, forma, tipo e estado colocados antes; grande, velho, pobre mudam de sentido antes.",
+      "examples": [
+        {
+          "wrong": "Vesti a azul camisola.",
+          "correct": "Vesti a camisola azul.",
+          "note": "A cor vem depois do nome."
+        },
+        {
+          "wrong": "Ela tem um preto gato.",
+          "correct": "Ela tem um gato preto.",
+          "note": "Preto deve seguir gato."
+        },
+        {
+          "wrong": "Fomos a um italiano restaurante.",
+          "correct": "Fomos a um restaurante italiano.",
+          "note": "A nacionalidade vem depois."
+        },
+        {
+          "wrong": "Trouxe um francês queijo para o jantar.",
+          "correct": "Trouxe um queijo francês para o jantar.",
+          "note": "A nacionalidade francês segue o nome queijo."
+        },
+        {
+          "wrong": "Comprámos uma redonda mesa para a sala.",
+          "correct": "Comprámos uma mesa redonda para a sala.",
+          "note": "A forma redonda vem depois de mesa."
+        },
+        {
+          "wrong": "O bolo vem numa quadrada caixa.",
+          "correct": "O bolo vem numa caixa quadrada.",
+          "note": "Quadrada indica a forma: depois de caixa."
+        },
+        {
+          "wrong": "O meu vizinho tem um elétrico carro.",
+          "correct": "O meu vizinho tem um carro elétrico.",
+          "note": "Elétrico indica o tipo de carro: depois."
+        },
+        {
+          "wrong": "Precisas de fazer um médico exame.",
+          "correct": "Precisas de fazer um exame médico.",
+          "note": "Médico indica o tipo de exame: depois."
+        },
+        {
+          "wrong": "Entrou frio pela partida janela.",
+          "correct": "Entrou frio pela janela partida.",
+          "note": "O estado partida vem depois de janela."
+        },
+        {
+          "wrong": "Deixaste o leite numa aberta garrafa.",
+          "correct": "Deixaste o leite numa garrafa aberta.",
+          "note": "Aberta indica o estado: depois de garrafa."
+        }
+      ],
+      "tagIds": [
+        "pt.tag.b1",
+        "pt.tag.major",
+        "pt.tag.gender_number",
+        "pt.tag.describing_things",
+        "pt.tag.common"
+      ]
+    },
+    {
+      "id": "pt.rule.so_that_consequence",
+      "title": "Tão ou tanto que",
+      "description": "**Porquê aprender** — Para mostrar que algo foi tão forte que teve um resultado: estava tão cansado que adormeci.\n\n**Em palavras simples** — Primeiro a intensidade com `tão` ou `tanto`, depois `que` e o resultado.\n`tão` + adjetivo + `que`; `tanto/a/os/as` + nome + `que`; verbo + `tanto que`\n`Falou tanto que ficou rouco.`\nHá um resultado? `que`. Comparas duas coisas? `como`.\n\n**A ideia** — A intensidade explica o que aconteceu a seguir.\n\n**A forma**\n- `tão` + adjetivo ou advérbio + `que`\n- `tanto`, `tanta`, `tantos`, `tantas` + nome + `que`\n- verbo + `tanto que`\n- o resultado fica no indicativo quando é um facto\n- negativa: `não` antes do verbo\n\n**Quando se usa**\n- consequências: `adormeci`, `desisti`, `não consigo`\n- histórias e queixas\n\n**Quando NÃO se usa**\n- Para igualdade usa-se `tão ... como`\n- Teste: segue um resultado? `que`. Segue um termo de comparação? `como`\n\n**Erros típicos**\n- Usar `como` em vez de `que` no resultado: `tão cansado como adormeci`.\n- Usar `tanto` antes de adjetivo: `tanto caro que`.\n- Usar `tão` antes de nome: `tão gente que`.\n- Não concordar `tanto` com o nome: `tanto gente que`.\n- Esquecer `que`: `tão cedo acordei`.\n\n**Registo e uso** — Vale em todos os registos.\n\n**Exceções e curiosidades** — `De tal maneira que` é uma alternativa mais formal.",
+      "llmDescription": "Consequência com tão, tanto mais que: como no lugar de que, tanto antes de adjetivo, tão antes de nome, concordância, que em falta.",
+      "examples": [
+        {
+          "wrong": "Estava tão cansado como adormeci no sofá.",
+          "correct": "Estava tão cansado que adormeci no sofá.",
+          "note": "O resultado pede que, não como."
+        },
+        {
+          "wrong": "Choveu tanto como a rua ficou alagada.",
+          "correct": "Choveu tanto que a rua ficou alagada.",
+          "note": "Como deve ser que na consequência."
+        },
+        {
+          "wrong": "O bilhete era tanto caro que desistimos.",
+          "correct": "O bilhete era tão caro que desistimos.",
+          "note": "Antes de adjetivo usa-se tão."
+        },
+        {
+          "wrong": "Ela fala tanto depressa que não percebo.",
+          "correct": "Ela fala tão depressa que não percebo.",
+          "note": "Antes de advérbio usa-se tão."
+        },
+        {
+          "wrong": "Havia tão gente que não entrámos.",
+          "correct": "Havia tanta gente que não entrámos.",
+          "note": "Antes de nome usa-se tanta."
+        },
+        {
+          "wrong": "Tenho tão trabalho que não saio.",
+          "correct": "Tenho tanto trabalho que não saio.",
+          "note": "Trabalho é nome: tanto."
+        },
+        {
+          "wrong": "Comi tanto bolachas que me doeu a barriga.",
+          "correct": "Comi tantas bolachas que me doeu a barriga.",
+          "note": "Bolachas pede tantas."
+        },
+        {
+          "wrong": "Trouxe tanto sacos que precisou de ajuda.",
+          "correct": "Trouxe tantos sacos que precisou de ajuda.",
+          "note": "Sacos pede tantos."
+        },
+        {
+          "wrong": "O filme era tão triste chorei muito.",
+          "correct": "O filme era tão triste que chorei muito.",
+          "note": "Falta que antes do resultado."
+        },
+        {
+          "wrong": "Gritámos tanto perdemos a voz.",
+          "correct": "Gritámos tanto que perdemos a voz.",
+          "note": "Falta que depois de tanto."
+        }
+      ],
+      "tagIds": [
+        "pt.tag.b1",
+        "pt.tag.major",
+        "pt.tag.subordination",
+        "pt.tag.linking_ideas",
         "pt.tag.common"
       ]
     },

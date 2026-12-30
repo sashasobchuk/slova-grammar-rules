@@ -1,6 +1,6 @@
 {
   "lang": "fr",
-  "version": 4,
+  "version": 5,
   "groups": [
     {
       "id": "fr.group.level",
@@ -1607,6 +1607,461 @@
       ]
     },
     {
+      "id": "fr.rule.cardinal_numbers",
+      "title": "Les nombres cardinaux",
+      "description": "**Pourquoi l'apprendre**\nLes nombres sont partout : un prix, un âge, une adresse, un numéro de bus. Une petite erreur peut vous faire payer le mauvais prix ou mal noter un rendez-vous.\n\n**En clair**\nAprès 69, on compte avec des additions et des multiplications : 70 = 60 + 10, 80 = 4 × 20, 90 = 4 × 20 + 10.\n`dizaine (+ et) + unité`\nExemple : *Ma grand-mère a quatre-vingts ans.*\nTest : y a-t-il un autre nombre après *quatre-vingts* ? Si oui, pas de *s* ; sinon, un *s*.\n\n**L'idée**\nLe français fabrique les grands nombres avec des petits nombres. On assemble les morceaux dans un ordre fixe : milliers, centaines, puis dizaines et unités.\n\n**La forme**\n- 17 à 19 : *dix-sept*, *dix-huit*, *dix-neuf*\n- 21, 31, 41, 51, 61 : dizaine + *et un* (*vingt et un*) ; 71 : *soixante et onze* ; 72 : *soixante-douze* ; 80 : *quatre-vingts* ; 81 : *quatre-vingt-un* (sans *et*) ; 91 : *quatre-vingt-onze*\n- *cent* prend un *s* s'il est multiplié et à la fin (*deux cents*, mais *deux cent dix*)\n- *mille* ne change jamais (*trois mille*)\n- *un million de*, *deux millions de* + nom\n- *un* devient *une* devant un nom féminin (*vingt et une pages*)\n\n**Quand l'employer**\n- un âge : *avoir… ans* ; un prix : *coûter*, *euros*\n- une quantité comptée, une adresse, un numéro\n\n**Quand ne pas l'employer**\nPour le rang, on prend *premier*, *deuxième*. Test : « combien ? » demande un nombre simple ; « lequel dans la liste ? » demande un rang.\n\n**Erreurs typiques**\n- oublier *et* : *vingt un* au lieu de *vingt et un*\n- ajouter *et* à 81 : *quatre-vingt et un*\n- oublier le *s* : *quatre-vingt ans*, *deux cent euros*\n- garder le *s* devant un autre nombre : *deux cents cinquante*\n- mettre un *s* à *mille* : *trois milles*\n- oublier *de* après *million* : *un million habitants*\n- garder *un* devant un nom féminin : *vingt et un pages*\n- dire *dix et sept* au lieu de *dix-sept*\n\n**Registre et usage**\nEn Belgique et en Suisse, on entend aussi *septante* et *nonante* : ces formes sont correctes dans ces pays.\n\n**Exceptions et pièges**\n- *cent* et *mille* s'emploient sans *un* devant (*cent euros*, *mille euros*)",
+      "llmDescription": "Nombres en lettres ou à l'oral : vingt et un, soixante et onze, quatre-vingts, deux cents, mille invariable, million de, une devant féminin ; et ou s mal placé.",
+      "examples": [
+        {
+          "wrong": "Mon frère a vingt un ans.",
+          "correct": "Mon frère a vingt et un ans.",
+          "note": "Il manque *et* dans *vingt et un*."
+        },
+        {
+          "wrong": "Ma grand-mère a quatre-vingt ans.",
+          "correct": "Ma grand-mère a quatre-vingts ans.",
+          "note": "*Quatre-vingts* prend un *s* devant *ans*."
+        },
+        {
+          "wrong": "Ce manteau coûte deux cent euros.",
+          "correct": "Ce manteau coûte deux cents euros.",
+          "note": "*Cent* multiplié et final prend un *s*."
+        },
+        {
+          "wrong": "Nous payons deux cents cinquante euros.",
+          "correct": "Nous payons deux cent cinquante euros.",
+          "note": "Pas de *s* à *cent* devant *cinquante*."
+        },
+        {
+          "wrong": "La ville est à trois milles kilomètres.",
+          "correct": "La ville est à trois mille kilomètres.",
+          "note": "*Mille* ne prend jamais de *s*."
+        },
+        {
+          "wrong": "Cette région compte un million habitants.",
+          "correct": "Cette région compte un million d'habitants.",
+          "note": "Après *million*, il faut *de* ou *d'*."
+        },
+        {
+          "wrong": "Ton livre a vingt et un pages ?",
+          "correct": "Ton livre a vingt et une pages ?",
+          "note": "*Page* est féminin : *vingt et une*."
+        },
+        {
+          "wrong": "J'habite au numéro quatre-vingt et un.",
+          "correct": "J'habite au numéro quatre-vingt-un.",
+          "note": "Pas de *et* dans *quatre-vingt-un*."
+        },
+        {
+          "wrong": "Ma fille a dix et sept ans.",
+          "correct": "Ma fille a dix-sept ans.",
+          "note": "On dit *dix-sept*, sans *et*."
+        },
+        {
+          "wrong": "Ils ont soixante onze élèves.",
+          "correct": "Ils ont soixante et onze élèves.",
+          "note": "Il manque *et* dans *soixante et onze*."
+        }
+      ],
+      "tagIds": [
+        "fr.tag.a1",
+        "fr.tag.major",
+        "fr.tag.determiners",
+        "fr.tag.describing_things",
+        "fr.tag.everyday"
+      ]
+    },
+    {
+      "id": "fr.rule.telling_time",
+      "title": "Dire l'heure",
+      "description": "**Pourquoi l'apprendre**\nPour prendre un train, fixer un rendez-vous ou arriver au travail, il faut comprendre et dire l'heure. Une erreur peut vous faire arriver trop tard.\n\n**En clair**\nOn commence toujours par *il est*, puis le nombre, puis *heure* ou *heures*. Les minutes viennent après.\n`Il est + nombre + heure(s) + minutes`\nExemple : *Il est trois heures et quart.*\nTest : voulez-vous dire quand quelque chose arrive ? Alors ajoutez *à* ; sinon, dites *il est*.\n\n**L'idée**\nEn français, l'heure se dit avec *il* qui ne désigne personne. Le mot *heure* est féminin et il reste dans la phrase.\n\n**La forme**\n- *il est* + *une heure* ou *deux heures*, *trois heures*…\n- minutes après l'heure : *cinq heures dix*; quart : *et quart* ; demie : *et demie*\n- avant l'heure suivante : *six heures moins dix*, *moins le quart*\n- 12 h : *midi* ; 0 h : *minuit* (sans *heures*)\n- moment d'une action : *à* + heure (*à huit heures*) ; partie du jour : *du matin*, *de l'après-midi*, *du soir*\n- question : *Quelle heure est-il ?* ; *À quelle heure… ?* ; négation : *il n'est pas*\n\n**Quand l'employer**\n- pour répondre à *quelle heure est-il ?*\n- pour un horaire ou un rendez-vous : *à quelle heure*\n\n**Quand ne pas l'employer**\nPour une durée, on ne dit pas l'heure du jour : *deux heures de cours*, *pendant deux heures*. Test : si on répond à « combien de temps ? », c'est une durée.\n\n**Erreurs typiques**\n- oublier *heures* : *il est trois*\n- dire *il sont* à cause du pluriel : *il sont deux heures*\n- dire *un heure* au lieu de *une heure*, ou mettre *heures* au pluriel après *une*\n- oublier *e* à *demie* après *heure*\n- oublier *le* dans *moins le quart*, ou l'ajouter dans *et quart*\n- oublier *à* devant l'heure d'une action\n- mettre *heures* après *midi* ou *minuit* ; dire *quel heure* au lieu de *quelle heure*\n\n**Registre et usage**\nDans les gares, à la radio et au travail, on emploie aussi l'heure de 0 à 24 : *quinze heures trente*. Dans ce cas, on ne dit pas *et demie*.\n\n**Exceptions et pièges**\n- après *midi* et *minuit*, on écrit *et demi* sans *e*",
+      "llmDescription": "Dire l'heure avec il est … heure(s), et quart, et demie, moins le quart, midi, minuit, à + heure : heures oublié, il sont, quel heure, à absent.",
+      "examples": [
+        {
+          "wrong": "Il est trois, on part.",
+          "correct": "Il est trois heures, on part.",
+          "note": "Le mot *heures* manque après *trois*."
+        },
+        {
+          "wrong": "Il sont deux heures maintenant.",
+          "correct": "Il est deux heures maintenant.",
+          "note": "On dit toujours *il est*, jamais *il sont*."
+        },
+        {
+          "wrong": "Il est un heure.",
+          "correct": "Il est une heure.",
+          "note": "*Heure* est féminin : *une heure*."
+        },
+        {
+          "wrong": "Le film finit à dix heures et demi.",
+          "correct": "Le film finit à dix heures et demie.",
+          "note": "Après *heures*, on écrit *demie* avec *e*."
+        },
+        {
+          "wrong": "Il est six heures moins quart.",
+          "correct": "Il est six heures moins le quart.",
+          "note": "Il manque *le* dans *moins le quart*."
+        },
+        {
+          "wrong": "Nous mangeons à sept heures et le quart.",
+          "correct": "Nous mangeons à sept heures et quart.",
+          "note": "Pas de *le* dans *et quart*."
+        },
+        {
+          "wrong": "Mon train part huit heures.",
+          "correct": "Mon train part à huit heures.",
+          "note": "Il manque *à* devant l'heure du départ."
+        },
+        {
+          "wrong": "Il n'est pas encore midi heures.",
+          "correct": "Il n'est pas encore midi.",
+          "note": "Après *midi*, on ne met pas *heures*."
+        },
+        {
+          "wrong": "Quel heure est-il, s'il vous plaît ?",
+          "correct": "Quelle heure est-il, s'il vous plaît ?",
+          "note": "*Quel* doit être au féminin : *quelle*."
+        },
+        {
+          "wrong": "Tu arrives vers une heures ?",
+          "correct": "Tu arrives vers une heure ?",
+          "note": "Après *une*, *heure* reste au singulier."
+        }
+      ],
+      "tagIds": [
+        "fr.tag.a1",
+        "fr.tag.major",
+        "fr.tag.determiners",
+        "fr.tag.talking_about_present",
+        "fr.tag.everyday"
+      ]
+    },
+    {
+      "id": "fr.rule.dates_days_months",
+      "title": "La date, les jours, les mois",
+      "description": "**Pourquoi l'apprendre**\nOn donne une date pour un anniversaire, des vacances, un rendez-vous chez le médecin. Sans les bons petits mots, l'autre personne ne sait pas quel jour venir.\n\n**En clair**\nUn jour précis se dit avec *le* + nombre + mois. Un mois ou une année se dit avec *en*.\n`le + nombre + mois` ; `en + mois / année`\nExemple : *Mon anniversaire est le cinq mai.*\nTest : y a-t-il un numéro de jour ? Alors *le* ; seulement le mois ? Alors *en*.\n\n**L'idée**\nLe français choisit le petit mot selon la taille du moment : un jour précis, un mois, une année, une saison ou une habitude.\n\n**La forme**\n- date : *le* + nombre + mois (*le trois juin*), sans *de*\n- premier jour du mois : *le premier mai* ; les autres jours : *le deux*, *le trois* (nombres simples)\n- mois : *en mai* ou *au mois de mai* ; année : *en 2024*\n- saisons : *au printemps*, *en été*, *en automne*, *en hiver*\n- un jour proche : *lundi* (sans article ni préposition) ; une habitude : *le lundi* ou *tous les lundis*\n- question : *Quelle est la date ?*, *Nous sommes le combien ?*\n\n**Quand l'employer**\n- un anniversaire, une fête, un rendez-vous\n- une habitude : *chaque semaine*, *d'habitude* ; un projet : *en juillet*\n\n**Quand ne pas l'employer**\nN'employez pas *le* devant un jour unique et proche. Test : *lundi* = ce lundi-ci ; *le lundi* = chaque lundi.\n\n**Erreurs typiques**\n- ajouter *de* entre le jour et le mois : *le trois de mai*\n- dire *le un mai* au lieu de *le premier mai* ; employer *le deuxième* pour le 2 du mois\n- dire *dans mai* ou *à 2024* au lieu de *en*\n- confondre les saisons : *en printemps*, *au été*\n- ajouter une préposition devant un jour : *sur lundi*\n- écrire *tous les lundi* sans *s*\n- ajouter *en* devant une date complète : *en le 3 mai*\n\n**Registre et usage**\nÀ l'écrit, on note souvent la date en chiffres : *le 3 mai 2024*. Les jours et les mois s'écrivent avec une minuscule.\n\n**Exceptions et pièges**\n- on dit *le premier*, mais *le vingt et un* ; on peut dire *nous sommes lundi* ou *on est lundi*",
+      "llmDescription": "Date, jour, mois, saison, année : le + nombre + mois, le premier, en mai, en 2024, au printemps, lundi ou le lundi ; de ou préposition en trop, mauvais petit mot.",
+      "examples": [
+        {
+          "wrong": "Nous sommes le trois de mai.",
+          "correct": "Nous sommes le trois mai.",
+          "note": "Pas de *de* entre le jour et le mois."
+        },
+        {
+          "wrong": "La fête est le un janvier.",
+          "correct": "La fête est le premier janvier.",
+          "note": "Le premier jour du mois se dit *premier*."
+        },
+        {
+          "wrong": "Je pars le deuxième juin.",
+          "correct": "Je pars le deux juin.",
+          "note": "Après le premier, on dit *deux*."
+        },
+        {
+          "wrong": "Tu pars en vacances dans juillet ?",
+          "correct": "Tu pars en vacances en juillet ?",
+          "note": "Avec un mois, on met *en*."
+        },
+        {
+          "wrong": "Ils sont arrivés à 2020.",
+          "correct": "Ils sont arrivés en 2020.",
+          "note": "Avec une année, on met *en*, pas *à*."
+        },
+        {
+          "wrong": "En printemps, les arbres sont verts.",
+          "correct": "Au printemps, les arbres sont verts.",
+          "note": "On dit *au printemps*, pas *en printemps*."
+        },
+        {
+          "wrong": "Au été, nous nageons beaucoup.",
+          "correct": "En été, nous nageons beaucoup.",
+          "note": "Avec *été*, on met *en*."
+        },
+        {
+          "wrong": "Je ne travaille pas sur lundi.",
+          "correct": "Je ne travaille pas lundi.",
+          "note": "Un jour s'emploie sans *sur*."
+        },
+        {
+          "wrong": "Elle fait du sport tous les mardi.",
+          "correct": "Elle fait du sport tous les mardis.",
+          "note": "Après *tous les*, *mardis* prend un *s*."
+        },
+        {
+          "wrong": "Venez en le quatre avril.",
+          "correct": "Venez le quatre avril.",
+          "note": "*En* est en trop devant une date."
+        }
+      ],
+      "tagIds": [
+        "fr.tag.a1",
+        "fr.tag.major",
+        "fr.tag.prepositions",
+        "fr.tag.talking_about_present",
+        "fr.tag.everyday"
+      ]
+    },
+    {
+      "id": "fr.rule.weather_il_expressions",
+      "title": "Parler du temps qu'il fait",
+      "description": "**Pourquoi l'apprendre**\nOn parle du temps tous les jours : avec un voisin, avant une promenade, en préparant sa valise. C'est une façon simple de commencer une conversation.\n\n**En clair**\nPour le temps, le sujet est toujours *il*, qui ne désigne personne.\n`il fait + adjectif` ; `il y a + du / de la / des + nom` ; `il pleut / il neige`\nExemple : *Aujourd'hui, il fait beau.*\nTest : le mot est-il un adjectif ? Alors *il fait* ; un nom ? Alors *il y a*.\n\n**L'idée**\nPersonne ne « fait » le temps, mais la phrase a besoin d'un sujet. Le français emploie donc un *il* vide, toujours au singulier.\n\n**La forme**\n- *il fait* + adjectif masculin : *beau*, *chaud*, *froid*, *frais*, *gris*\n- *il fait* + *du soleil* / *du vent*\n- *il y a* + *du soleil*, *du vent*, *des nuages*, *du brouillard*\n- verbes du temps : *il pleut*, *il neige*, *il gèle*\n- négation : *il ne fait pas froid*, *il ne pleut pas*\n- question : *Quel temps fait-il ?*, *Est-ce qu'il pleut ?*\n\n**Quand l'employer**\n- le temps du jour : *aujourd'hui*, *ce matin*, *dehors*\n- le climat d'une saison : *en hiver*, *en été* ; la température : *il fait dix degrés*\n\n**Quand ne pas l'employer**\nPour ce qu'une personne sent dans son corps, on emploie *avoir* : *j'ai chaud*, *tu as froid*. Test : l'air dehors = *il fait* ; la personne = *avoir*.\n\n**Erreurs typiques**\n- employer *il est* au lieu de *il fait* : *dehors, il est froid*\n- employer *il y a* devant un adjectif : *il y a chaud*\n- dire *il fait pluie* ou *il fait neige* au lieu du verbe\n- dire *elle pleut* parce que *la pluie* est féminin\n- accorder l'adjectif : *il fait belle*\n- employer *il fait* devant *des nuages*\n- écrire *de* au lieu de *du* : *il y a de vent*\n- dire *quel temps est-il* au lieu de *quel temps fait-il*\n\n**Registre et usage**\nÀ l'oral familier, *il* peut se prononcer très faiblement. À l'écrit, on le garde toujours.\n\n**Exceptions et pièges**\n- *il pleut* et *il neige* ne s'emploient qu'avec *il* pour parler du temps",
+      "llmDescription": "Météo avec il impersonnel : il fait + adjectif, il y a du vent ou des nuages, il pleut, il neige, quel temps fait-il ; il est, elle pleut, il fait pluie.",
+      "examples": [
+        {
+          "wrong": "Dehors, il est très froid.",
+          "correct": "Dehors, il fait très froid.",
+          "note": "Pour le temps, *il fait*, pas *il est*."
+        },
+        {
+          "wrong": "Aujourd'hui, il y a chaud.",
+          "correct": "Aujourd'hui, il fait chaud.",
+          "note": "Devant l'adjectif *chaud*, on met *il fait*."
+        },
+        {
+          "wrong": "Prends un parapluie, il fait pluie.",
+          "correct": "Prends un parapluie, il pleut.",
+          "note": "La pluie se dit avec le verbe *pleut*."
+        },
+        {
+          "wrong": "En janvier, il fait neige ici.",
+          "correct": "En janvier, il neige ici.",
+          "note": "On emploie le verbe *neige* seul."
+        },
+        {
+          "wrong": "Est-ce qu'elle pleut à Lille ?",
+          "correct": "Est-ce qu'il pleut à Lille ?",
+          "note": "Le sujet est *il*, jamais *elle*."
+        },
+        {
+          "wrong": "Ce matin, il fait belle.",
+          "correct": "Ce matin, il fait beau.",
+          "note": "Après *il fait*, l'adjectif reste masculin."
+        },
+        {
+          "wrong": "Il fait des nuages sur la mer.",
+          "correct": "Il y a des nuages sur la mer.",
+          "note": "Devant *des nuages*, on met *il y a*."
+        },
+        {
+          "wrong": "Attention, il y a de vent.",
+          "correct": "Attention, il y a du vent.",
+          "note": "*Vent* demande *du*, pas *de*."
+        },
+        {
+          "wrong": "Quel temps est-il chez toi ?",
+          "correct": "Quel temps fait-il chez toi ?",
+          "note": "La question sur le temps utilise *fait*."
+        },
+        {
+          "wrong": "Il n'est pas chaud ce soir.",
+          "correct": "Il ne fait pas chaud ce soir.",
+          "note": "À la négation aussi, on dit *fait*."
+        }
+      ],
+      "tagIds": [
+        "fr.tag.a1",
+        "fr.tag.major",
+        "fr.tag.present_tense",
+        "fr.tag.talking_about_present",
+        "fr.tag.everyday"
+      ]
+    },
+    {
+      "id": "fr.rule.place_prepositions",
+      "title": "Prépositions de lieu",
+      "description": "**Pourquoi l'apprendre**\nPour trouver ses clés, expliquer un chemin ou indiquer un magasin, il faut dire où est une chose. Sans ces petits mots, on ne la trouve pas.\n\n**En clair**\nCertains mots de lieu vont seuls devant le nom, d'autres demandent *de*.\n`sur / sous / dans / devant / derrière + nom` ; `à côté de / près de / loin de / en face de + nom`\nExemple : *Le chat dort sous la table.*\nTest : le mot de lieu a-t-il plusieurs parties ou est-ce *près* ou *loin* ? Alors ajoutez *de*.\n\n**L'idée**\nUne préposition de lieu situe une chose par rapport à une autre. La première chose est celle qu'on cherche ; la seconde sert de repère.\n\n**La forme**\n- sans *de* : *sur*, *sous*, *dans*, *devant*, *derrière*, *entre*\n- avec *de* : *à côté de*, *près de*, *loin de*, *en face de*, *au-dessus de*\n- avec *de* aussi : *à gauche de*, *à droite de*, *à l'intérieur de*\n- *de* + *le* donne *du*, *de* + *les* donne *des*\n- *entre* relie deux repères avec *et*\n- négation : *Il n'est pas sur la chaise.*\n- question : *Où est… ?*\n\n**Quand l'employer**\n- répondre à *où est… ?*\n- décrire une pièce, une rue, une ville\n- donner un chemin : *à gauche*, *à droite*, *en face*\n\n**Quand ne pas l'employer**\nDevant une ville ou un pays, on emploie *à*, *en*, *au*. Test : un nom géographique = *à / en / au* ; un objet ou un bâtiment repère = une préposition de cette liste.\n\n**Erreurs typiques**\n- oublier *de* : *à côté la gare*, *à gauche la porte*\n- ajouter *de* après *devant*, *derrière* ou *sous* : *devant de la maison*\n- mettre *à* à la place de *de* : *loin à*, *en face à*, *près à*\n- oublier *et* avec *entre*\n- employer *dessous* comme préposition devant un nom : *dessous le lit*\n\n**Registre et usage**\nCes prépositions servent à l'oral comme à l'écrit. Sans repère, on peut dire *à côté*, *devant*, *derrière* tout seuls.\n\n**Exceptions et pièges**\n- *près* seul est possible (*c'est tout près*), mais avec un nom il faut *près de*\n- *face à* existe, mais on dit *en face de*",
+      "llmDescription": "Situer une chose : sur, sous, dans, devant, derrière, entre, à côté de, près de, loin de, en face de ; de oublié ou ajouté, à au lieu de de.",
+      "examples": [
+        {
+          "wrong": "La banque est à côté la gare.",
+          "correct": "La banque est à côté de la gare.",
+          "note": "Il manque *de* après *à côté*."
+        },
+        {
+          "wrong": "J'attends devant de la maison.",
+          "correct": "J'attends devant la maison.",
+          "note": "*Devant* ne prend pas *de*."
+        },
+        {
+          "wrong": "Tes chaussures sont sous de ton lit.",
+          "correct": "Tes chaussures sont sous ton lit.",
+          "note": "*Sous* s'emploie sans *de*."
+        },
+        {
+          "wrong": "Nous habitons loin à la mer.",
+          "correct": "Nous habitons loin de la mer.",
+          "note": "*Loin* demande *de*, pas *à*."
+        },
+        {
+          "wrong": "Le café est en face à la poste.",
+          "correct": "Le café est en face de la poste.",
+          "note": "On dit *en face de*, pas *en face à*."
+        },
+        {
+          "wrong": "Est-ce que l'école est près à chez toi ?",
+          "correct": "Est-ce que l'école est près de chez toi ?",
+          "note": "Après *près*, il faut *de*."
+        },
+        {
+          "wrong": "La pharmacie est entre la banque la boulangerie.",
+          "correct": "La pharmacie est entre la banque et la boulangerie.",
+          "note": "*Entre* relie les deux lieux avec *et*."
+        },
+        {
+          "wrong": "Le sac est dessous la chaise.",
+          "correct": "Le sac est sous la chaise.",
+          "note": "Devant un nom, on dit *sous*."
+        },
+        {
+          "wrong": "Les toilettes sont à gauche l'escalier.",
+          "correct": "Les toilettes sont à gauche de l'escalier.",
+          "note": "Il manque *de* après *à gauche*."
+        },
+        {
+          "wrong": "Il n'y a rien derrière de la porte.",
+          "correct": "Il n'y a rien derrière la porte.",
+          "note": "*De* est en trop après *derrière*."
+        }
+      ],
+      "tagIds": [
+        "fr.tag.a1",
+        "fr.tag.major",
+        "fr.tag.prepositions",
+        "fr.tag.describing_things",
+        "fr.tag.everyday"
+      ]
+    },
+    {
+      "id": "fr.rule.frequency_adverbs_position",
+      "title": "Les adverbes de fréquence",
+      "description": "**Pourquoi l'apprendre**\nPour parler de ses habitudes, on dit combien de fois on fait une chose : au travail, à la maison, avec des amis. Si le mot est mal placé, la phrase devient étrange.\n\n**En clair**\nLe petit mot de fréquence se met après le verbe conjugué, pas entre le sujet et le verbe.\n`sujet + verbe + toujours / souvent / parfois`\nExemple : *Je prends souvent le bus.*\nTest : le mot est-il juste après le sujet ? Alors déplacez-le après le verbe.\n\n**L'idée**\nCes mots disent à quelle fréquence l'action arrive. Ils accompagnent le verbe, donc ils restent tout près, après lui.\n\n**La forme**\n- mots courants : *toujours*, *souvent*, *parfois*, *quelquefois*, *rarement*\n- place : verbe conjugué + adverbe (*nous mangeons toujours*)\n- avec deux verbes : après le premier (*tu peux souvent venir*)\n- avec un verbe pronominal : *il se lève tôt*, *il se couche toujours tard*\n- négation : *ne* + verbe + *pas* + adverbe (*je ne sors pas souvent*)\n- *jamais* : *ne* + verbe + *jamais*, sans *pas*\n- expressions longues (*tous les jours*, *de temps en temps*) : souvent à la fin ou au début\n- question : *Est-ce que tu sors souvent ?*\n\n**Quand l'employer**\n- parler d'habitudes au présent : *d'habitude*, *le week-end*\n- répondre à *tu fais ça souvent ?*\n\n**Quand ne pas l'employer**\nPour dire le moment d'une seule action, on prend *aujourd'hui* ou *demain*. Test : « combien de fois ? » = fréquence ; « quand ? » = moment.\n\n**Erreurs typiques**\n- placer l'adverbe entre le sujet et le verbe : *je souvent vais*\n- le placer entre *ne* et le verbe : *je ne souvent sors pas*\n- le placer entre le pronom *me, te, se* et le verbe : *je me toujours lève*\n- placer une expression longue entre le sujet et le verbe : *je tous les jours travaille*\n- ajouter *pas* avec *jamais* : *il ne boit pas jamais*\n\n**Registre et usage**\n*Souvent* et *parfois* peuvent aussi ouvrir la phrase. À l'oral familier, *ne* disparaît souvent devant *jamais*.\n\n**Exceptions et pièges**\n- *d'habitude* se place souvent au début, avec une virgule",
+      "llmDescription": "Place de toujours, souvent, parfois, rarement, jamais, tous les jours : après le verbe conjugué ; adverbe entre sujet et verbe, après ne ou pronom, pas avec jamais.",
+      "examples": [
+        {
+          "wrong": "Je souvent vais au cinéma.",
+          "correct": "Je vais souvent au cinéma.",
+          "note": "*Souvent* se place après le verbe *vais*."
+        },
+        {
+          "wrong": "Nous toujours mangeons à midi.",
+          "correct": "Nous mangeons toujours à midi.",
+          "note": "*Toujours* doit suivre le verbe *mangeons*."
+        },
+        {
+          "wrong": "Elle ne souvent sort pas le soir.",
+          "correct": "Elle ne sort pas souvent le soir.",
+          "note": "Rien ne sépare *ne* et *sort* ici."
+        },
+        {
+          "wrong": "Ils ne jamais regardent la télé.",
+          "correct": "Ils ne regardent jamais la télé.",
+          "note": "*Jamais* se place après le verbe."
+        },
+        {
+          "wrong": "Je me toujours lève à sept heures.",
+          "correct": "Je me lève toujours à sept heures.",
+          "note": "*Toujours* ne sépare pas *me* et *lève*."
+        },
+        {
+          "wrong": "Est-ce que vous vous parfois promenez ?",
+          "correct": "Est-ce que vous vous promenez parfois ?",
+          "note": "*Parfois* se place après *promenez*."
+        },
+        {
+          "wrong": "Mon père tous les jours boit du café.",
+          "correct": "Mon père boit du café tous les jours.",
+          "note": "*Tous les jours* ne coupe pas sujet et verbe."
+        },
+        {
+          "wrong": "Tu de temps en temps cuisines ?",
+          "correct": "Tu cuisines de temps en temps ?",
+          "note": "*De temps en temps* suit le verbe."
+        },
+        {
+          "wrong": "Je ne bois pas jamais de bière.",
+          "correct": "Je ne bois jamais de bière.",
+          "note": "*Pas* est en trop avec *jamais*."
+        },
+        {
+          "wrong": "Il ne fume pas jamais chez lui.",
+          "correct": "Il ne fume jamais chez lui.",
+          "note": "Avec *jamais*, on supprime *pas*."
+        }
+      ],
+      "tagIds": [
+        "fr.tag.a1",
+        "fr.tag.minor",
+        "fr.tag.adverbs",
+        "fr.tag.talking_about_present",
+        "fr.tag.everyday"
+      ]
+    },
+    {
+      "id": "fr.rule.re_verbs_present",
+      "title": "Verbes en -re comme vendre",
+      "description": "**Pourquoi l'apprendre**\nOn a besoin de ces verbes pour attendre un bus, répondre à un message, perdre ses clés ou vendre un objet. Ils ont leurs propres finales.\n\n**En clair**\nOn enlève *-re* et on ajoute *-s, -s, rien, -ons, -ez, -ent*.\n`radical + s / s / – / ons / ez / ent`\nExemple : *Nous attendons le bus.*\nTest : le sujet est-il *il*, *elle* ou *on* ? Alors rien après le *d* ; sinon, ajoutez la finale.\n\n**L'idée**\nCes verbes forment une petite famille régulière. Le début du mot ne change pas, seule la fin suit le sujet.\n\n**La forme**\n- *je vends*, *tu vends*, *il vend*\n- *nous vendons*, *vous vendez*, *ils vendent*\n- même modèle : *attendre*, *entendre*, *répondre*, *perdre*, *descendre*, *rendre*\n- *je* devient *j'* devant une voyelle (*j'attends*, *j'entends*)\n- négation : *je ne réponds pas*\n- question : *est-ce que tu entends ?*\n\n**Quand l'employer**\n- une action maintenant : *là*, *en ce moment*\n- une habitude : *chaque jour*, *souvent*\n\n**Quand ne pas l'employer**\n*Prendre* et ses composés ne suivent pas tout ce modèle (*nous prenons*). *Mettre* non plus (*il met*). Test : le verbe finit-il en *-dre* sans être de la famille de *prendre* ? Alors ce modèle convient.\n\n**Erreurs typiques**\n- employer les finales de *-er* : *il vende*, *j'attende*\n- ajouter *t* à la troisième personne : *elle rendt*\n- oublier *s* avec *tu* ou *je* : *tu perd*\n- employer *-es* ou *-ont* au pluriel : *vous descendes*, *ils répondont*\n- copier les verbes en *-ir* : *nous entendissons*\n- laisser l'infinitif : *je répondre*\n- oublier la finale avec *ils* : *ils entend*\n\n**Registre et usage**\nÀ l'oral, on n'entend pas le *d* au singulier, mais on l'entend dans *ils vendent*. À l'écrit, on garde toujours les finales.\n\n**Exceptions et pièges**\n- *rompre* ajoute un *t* : *il rompt*\n- *répondre* se construit avec *à* : *répondre à un ami*",
+      "llmDescription": "Présent des verbes en -re (vendre, attendre, entendre, répondre, perdre) : -s, -s, rien, -ons, -ez, -ent ; finales de -er ou -ir, t ajouté, infinitif.",
+      "examples": [
+        {
+          "wrong": "J'attende le bus depuis dix minutes.",
+          "correct": "J'attends le bus depuis dix minutes.",
+          "note": "Avec *je*, la finale est *-s*."
+        },
+        {
+          "wrong": "Mon voisin vende sa voiture.",
+          "correct": "Mon voisin vend sa voiture.",
+          "note": "Avec *il*, rien après le *d*."
+        },
+        {
+          "wrong": "Elle me rendt mon livre ce soir.",
+          "correct": "Elle me rend mon livre ce soir.",
+          "note": "Pas de *t* après *rend*."
+        },
+        {
+          "wrong": "Tu perd souvent tes clés.",
+          "correct": "Tu perds souvent tes clés.",
+          "note": "Avec *tu*, il manque *s*."
+        },
+        {
+          "wrong": "Vous descendes à la prochaine gare ?",
+          "correct": "Vous descendez à la prochaine gare ?",
+          "note": "Avec *vous*, la finale est *-ez*."
+        },
+        {
+          "wrong": "Mes parents ne répondont pas au téléphone.",
+          "correct": "Mes parents ne répondent pas au téléphone.",
+          "note": "Avec *ils*, la finale est *-ent*."
+        },
+        {
+          "wrong": "Nous entendissons de la musique.",
+          "correct": "Nous entendons de la musique.",
+          "note": "Pas de *-iss-* dans les verbes en *-re*."
+        },
+        {
+          "wrong": "Je répondre à ton message maintenant.",
+          "correct": "Je réponds à ton message maintenant.",
+          "note": "Il faut conjuguer *répondre* : *réponds*."
+        },
+        {
+          "wrong": "Les enfants entend un bruit.",
+          "correct": "Les enfants entendent un bruit.",
+          "note": "Le sujet pluriel demande *entendent*."
+        },
+        {
+          "wrong": "Est-ce que tu entendes la pluie ?",
+          "correct": "Est-ce que tu entends la pluie ?",
+          "note": "Avec *tu*, on écrit *entends*."
+        }
+      ],
+      "tagIds": [
+        "fr.tag.a1",
+        "fr.tag.major",
+        "fr.tag.present_tense",
+        "fr.tag.talking_about_present",
+        "fr.tag.common"
+      ]
+    },
+    {
       "id": "fr.rule.passe_compose_avoir",
       "title": "Passé composé avec avoir",
       "description": "**Pourquoi l'apprendre**\nC'est le temps le plus utilisé pour raconter ce qui s'est passé : hier, ce week-end, pendant les vacances. Il est indispensable à l'oral comme à l'écrit courant.\n\n**En clair**\nOn prend *avoir* au présent + le participe passé du verbe : *j'ai mangé, tu as fini, il a vendu*. Les participes en *-é*, *-i*, *-u* sont les plus réguliers.\n\n**L'idée**\nLe passé composé raconte une action terminée dans le passé. Il se forme avec deux éléments : un auxiliaire au présent et un participe passé. La plupart des verbes prennent *avoir* comme auxiliaire.\n\n**La forme**\n- *avoir* au présent + participe passé\n- verbes en *-er* : participe en *-é* (*parler* → *parlé*)\n- verbes en *-ir* : participe en *-i* (*finir* → *fini*)\n- verbes en *-re* : participe en *-u* (*vendre* → *vendu*)\n- participes irréguliers : *fait*, *pris*, *eu*, *dit*, *écrit*, *vu*, *bu*, *lu*, *mis*, *ouvert*\n- négation : *ne* + auxiliaire + *pas* + participe\n- question : *est-ce que* + sujet + auxiliaire + participe\n- adverbes courts (*déjà*, *bien*, *beaucoup*) entre l'auxiliaire et le participe\n\n**Quand l'employer**\n- une action finie à un moment précis : *hier*, *ce matin*, *la semaine dernière*\n- une suite d'actions : *d'abord*, *puis*, *ensuite*\n- un fait terminé qui a un résultat maintenant : *déjà*, *pas encore*\n\n**Quand ne pas l'employer**\nNe confondez pas le participe passé et l'infinitif, ni *avoir* et *être* comme auxiliaire. Test : si le verbe est *aller*, *venir*, *partir*, *arriver*, *tomber* ou pronominal, on prend *être* ; sinon, *avoir*.\n\n**Erreurs typiques**\n- mettre l'infinitif : *j'ai manger* ; il faut le participe *mangé*\n- inventer un participe régulier : *prendu* au lieu de *pris*\n- oublier l'auxiliaire : *elle travaillé*\n- séparer mal la négation : *a ne pas fini*\n\n**Registre et usage**\nC'est le temps du passé le plus courant à l'oral et à l'écrit courant. Le passé simple le remplace seulement dans les récits littéraires.\n\n**Exceptions et pièges**\n- *-é* à l'oral peut se confondre avec l'infinitif en *-er* : on les entend de la même façon\n- le participe ne s'accorde pas avec le sujet quand l'auxiliaire est *avoir*",
@@ -3051,6 +3506,201 @@
       ]
     },
     {
+      "id": "fr.rule.partir_sortir_dormir_present",
+      "title": "Partir, sortir, dormir au présent",
+      "description": "**Pourquoi l'apprendre**\nOn dit à quelle heure on part, avec qui on sort et comment on dort. Ces verbes reviennent tous les jours et ils perdent une lettre au singulier.\n\n**En clair**\nAu singulier, la dernière consonne du radical disparaît ; au pluriel, elle revient.\n`je pars / nous partons` ; `je dors / nous dormons`\nExemple : *Je pars demain, mais vous partez ce soir.*\nTest : le sujet est-il singulier ? Alors sans *t* ou *m* devant la finale ; sinon, gardez la consonne.\n\n**L'idée**\nCes verbes en *-ir* n'ont pas la syllabe *-iss-*. Ils ont un radical court au singulier et un radical long au pluriel.\n\n**La forme**\n- *partir* : *je pars, tu pars, il part, nous partons, vous partez, ils partent*\n- *sortir* : *je sors, il sort, nous sortons, ils sortent*\n- *dormir* : *je dors, il dort, nous dormons, ils dorment*\n- même modèle : *sentir* (*je sens*), *servir* (*je sers*), *mentir*\n- négation : *je ne sors pas*\n- question : *est-ce que tu dors ?*\n\n**Quand l'employer**\n- un départ : *à huit heures*, *demain*\n- des sorties : *le soir*, *avec des amis*\n- le sommeil : *bien*, *mal*, *huit heures par nuit*\n\n**Quand ne pas l'employer**\nLes verbes comme *finir* gardent *-iss-* au pluriel (*nous finissons*). Test : *finir*, *choisir* = avec *-iss-* ; *partir*, *sortir*, *dormir* = sans.\n\n**Erreurs typiques**\n- ajouter *-iss-* : *nous partissons*, *ils dormissent*\n- garder la consonne au singulier : *je parts*, *tu dorms*\n- oublier la consonne au pluriel : *nous sorons*\n- oublier la finale *-s* avec *je* ou *tu* : *je sor*\n- employer *-d* avec *il* : *il dord*\n- laisser l'infinitif : *elle partir*\n\n**Registre et usage**\nÀ l'oral, la consonne s'entend seulement au pluriel : *il part* et *ils partent* sonnent différemment.\n\n**Exceptions et pièges**\n- *courir* est différent : *je cours, nous courons*\n- *répartir* suit le modèle de *finir* : *nous répartissons*",
+      "llmDescription": "Présent de partir, sortir, dormir, sentir, servir : pars, dors au singulier, partons, dorment au pluriel ; -iss- ajouté, consonne gardée ou perdue, finale fausse.",
+      "examples": [
+        {
+          "wrong": "Nous partissons en vacances samedi.",
+          "correct": "Nous partons en vacances samedi.",
+          "note": "*Partir* n'a pas *-iss-*."
+        },
+        {
+          "wrong": "Les bébés dormissent beaucoup.",
+          "correct": "Les bébés dorment beaucoup.",
+          "note": "Au pluriel, on dit *dorment*, sans *-iss-*."
+        },
+        {
+          "wrong": "Je parts au travail à huit heures.",
+          "correct": "Je pars au travail à huit heures.",
+          "note": "Au singulier, le *t* disparaît."
+        },
+        {
+          "wrong": "Tu dorms mal en ce moment ?",
+          "correct": "Tu dors mal en ce moment ?",
+          "note": "Avec *tu*, le *m* disparaît."
+        },
+        {
+          "wrong": "Nous ne sorons pas ce soir.",
+          "correct": "Nous ne sortons pas ce soir.",
+          "note": "Au pluriel, le *t* revient : *sortons*."
+        },
+        {
+          "wrong": "Vous servez le dîner et je ser le café.",
+          "correct": "Vous servez le dîner et je sers le café.",
+          "note": "Avec *je*, il faut le *s* final."
+        },
+        {
+          "wrong": "Mon chat dord sur le canapé.",
+          "correct": "Mon chat dort sur le canapé.",
+          "note": "Avec *il*, on écrit *dort*."
+        },
+        {
+          "wrong": "Elle partir toujours très tôt.",
+          "correct": "Elle part toujours très tôt.",
+          "note": "Il faut conjuguer *partir* : *part*."
+        },
+        {
+          "wrong": "Mes amis sorent le samedi soir.",
+          "correct": "Mes amis sortent le samedi soir.",
+          "note": "Au pluriel, il manque le *t* de *sortent*."
+        },
+        {
+          "wrong": "Est-ce que tu sor avec nous ?",
+          "correct": "Est-ce que tu sors avec nous ?",
+          "note": "Il manque le *s* à *sors*."
+        }
+      ],
+      "tagIds": [
+        "fr.tag.a2",
+        "fr.tag.major",
+        "fr.tag.present_tense",
+        "fr.tag.talking_about_present",
+        "fr.tag.everyday"
+      ]
+    },
+    {
+      "id": "fr.rule.avoir_besoin_envie_de",
+      "title": "Avoir besoin de, envie de",
+      "description": "**Pourquoi l'apprendre**\nOn dit ce qui nous manque ou ce qu'on désire : de l'aide, un café, des vacances. Au magasin ou chez le médecin, ces mots sont très utiles.\n\n**En clair**\nOn conjugue *avoir*, puis on ajoute *besoin de*, *envie de* ou *peur de*.\n`avoir + besoin / envie / peur + de + nom ou infinitif`\nExemple : *J'ai besoin d'un stylo.*\nTest : après *de*, y a-t-il un verbe ? Alors il reste à l'infinitif.\n\n**L'idée**\nLe français dit qu'on « a » un besoin, une envie ou une peur. Le verbe est *avoir*, et *de* relie ce mot à la chose.\n\n**La forme**\n- *avoir* conjugué + *besoin / envie / peur* + *de*\n- *de* devient *d'* devant une voyelle (*envie d'une glace*)\n- *de* + *le* donne *du* ; *de* + *les* donne *des*\n- chose non comptée ou idée générale : *besoin de sommeil*, *envie de chocolat*\n- verbe : infinitif (*peur de tomber*) ; négation : *je n'ai pas envie de*\n- question : *de quoi as-tu besoin ?*\n\n**Quand l'employer**\n- une nécessité : *pour*, *absolument* ; un désir : *ce soir*\n- une peur : *les chiens*, *le noir*\n\n**Quand ne pas l'employer**\nPour une demande polie, on dit plutôt *je voudrais*. Pour une obligation générale, on dit *il faut*. Test : besoin d'une personne précise = *avoir besoin de* ; règle pour tous = *il faut*.\n\n**Erreurs typiques**\n- employer *être* au lieu de *avoir* : *je suis besoin*\n- oublier *de* : *j'ai besoin un stylo*\n- employer *à* au lieu de *de* : *envie à manger*\n- conjuguer le second verbe : *peur de je tombe*\n- garder *de le* au lieu de *du*\n- ne pas écrire *d'* devant une voyelle : *envie de une glace*\n- ajouter *un* après *besoin de* avec une chose non comptée : *besoin d'un argent*\n\n**Registre et usage**\nCes expressions sont courantes à l'oral et à l'écrit. *Avoir besoin de* reste neutre, *avoir envie de* est très fréquent dans la conversation.\n\n**Exceptions et pièges**\n- on dit *très envie* à l'oral, mais *grand besoin* à l'écrit",
+      "llmDescription": "Avoir besoin, envie, peur de + nom ou infinitif : être à la place d'avoir, de oublié, à au lieu de de, du non contracté, verbe conjugué après de.",
+      "examples": [
+        {
+          "wrong": "Je suis besoin de repos.",
+          "correct": "J'ai besoin de repos.",
+          "note": "On emploie *avoir*, pas *être*."
+        },
+        {
+          "wrong": "Tu as besoin un parapluie.",
+          "correct": "Tu as besoin d'un parapluie.",
+          "note": "Il manque *de* après *besoin*."
+        },
+        {
+          "wrong": "Nous avons envie à voyager.",
+          "correct": "Nous avons envie de voyager.",
+          "note": "Après *envie*, on met *de*."
+        },
+        {
+          "wrong": "Mon fils a peur à l'eau.",
+          "correct": "Mon fils a peur de l'eau.",
+          "note": "*Peur* se construit avec *de*, pas *à*."
+        },
+        {
+          "wrong": "Elle a peur de tombe.",
+          "correct": "Elle a peur de tomber.",
+          "note": "Après *de*, on met l'infinitif."
+        },
+        {
+          "wrong": "J'ai besoin de le dictionnaire.",
+          "correct": "J'ai besoin du dictionnaire.",
+          "note": "*De le* devient *du*."
+        },
+        {
+          "wrong": "Est-ce que tu as envie de une glace ?",
+          "correct": "Est-ce que tu as envie d'une glace ?",
+          "note": "Devant une voyelle, *de* devient *d'*."
+        },
+        {
+          "wrong": "Ils n'ont pas besoin d'un argent.",
+          "correct": "Ils n'ont pas besoin d'argent.",
+          "note": "Pas de *un* devant *argent*."
+        },
+        {
+          "wrong": "Vous avez besoin aide ?",
+          "correct": "Vous avez besoin d'aide ?",
+          "note": "*D'* manque devant *aide*."
+        },
+        {
+          "wrong": "Les enfants sont envie de jouer.",
+          "correct": "Les enfants ont envie de jouer.",
+          "note": "Il faut *ont*, pas *sont*."
+        }
+      ],
+      "tagIds": [
+        "fr.tag.a2",
+        "fr.tag.major",
+        "fr.tag.prepositions",
+        "fr.tag.talking_about_present",
+        "fr.tag.everyday"
+      ]
+    },
+    {
+      "id": "fr.rule.dire_lire_ecrire_present",
+      "title": "Dire, lire, écrire au présent",
+      "description": "**Pourquoi l'apprendre**\nOn lit des messages, on écrit à des amis, on dit son nom. Ces trois verbes servent à l'école, au travail et sur le téléphone.\n\n**En clair**\nAu pluriel, une consonne apparaît : *s* pour *dire* et *lire*, *v* pour *écrire*.\n`nous disons, lisons, écrivons`\nExemple : *Nous lisons et vous écrivez.*\nTest : le sujet est-il *vous* avec *dire* ? Alors *dites* ; avec les deux autres, *lisez*, *écrivez*.\n\n**L'idée**\nLe singulier est court, le pluriel est plus long. Il faut apprendre la consonne qui revient et la forme spéciale *vous dites*.\n\n**La forme**\n- *dire* : *je dis, tu dis, il dit, nous disons, vous dites, ils disent*\n- *lire* : *je lis, tu lis, il lit, nous lisons, vous lisez, ils lisent*\n- *écrire* : *j'écris, tu écris, il écrit, nous écrivons, vous écrivez, ils écrivent*\n- même modèle : *décrire*, *inscrire*, *relire*\n- négation : *je ne dis rien*\n- question : *est-ce que vous lisez ?*\n\n**Quand l'employer**\n- des paroles : *bonjour*, *la vérité*, *que…*\n- la lecture : *un livre*, *le journal* ; l'écriture : *un mail*, *une lettre*\n\n**Quand ne pas l'employer**\nPour des paroles en général sans message précis, on emploie *parler*. Test : *dire* + une chose dite ; *parler* + à qui ou de quoi.\n\n**Erreurs typiques**\n- régulariser *vous dites* : *vous disez*\n- ajouter *-tes* à *lire* ou *écrire* : *vous lites*, *vous écrivites*\n- oublier la consonne du pluriel : *nous écrions*, *ils écrient*\n- ajouter la consonne au singulier : *j'écrivs*\n- oublier *t* avec *il* : *il écri*\n- employer *-ent* au singulier : *elle lisent*\n- laisser l'infinitif : *tu lire*\n- employer *-ont* au pluriel : *ils disont*\n\n**Registre et usage**\nCes trois verbes s'emploient à l'oral comme à l'écrit.\n\n**Exceptions et pièges**\n- *redire* fait *vous redites*, mais *interdire* fait *vous interdisez*",
+      "llmDescription": "Présent de dire, lire, écrire : dis, lis, écris ; disons, lisez, écrivent ; vous dites irrégulier ; consonne s ou v oubliée, vous disez, finale fausse.",
+      "examples": [
+        {
+          "wrong": "Vous disez toujours la vérité.",
+          "correct": "Vous dites toujours la vérité.",
+          "note": "Avec *vous*, *dire* fait *dites*."
+        },
+        {
+          "wrong": "Est-ce que vous écrivites à Paul ?",
+          "correct": "Est-ce que vous écrivez à Paul ?",
+          "note": "*Écrire* fait *écrivez* avec *vous*."
+        },
+        {
+          "wrong": "Nous écrions souvent des mails.",
+          "correct": "Nous écrivons souvent des mails.",
+          "note": "Il manque le *v* au pluriel."
+        },
+        {
+          "wrong": "Vous lites beaucoup de romans.",
+          "correct": "Vous lisez beaucoup de romans.",
+          "note": "Avec *vous*, *lire* fait *lisez*."
+        },
+        {
+          "wrong": "J'écrivs une carte à ma tante.",
+          "correct": "J'écris une carte à ma tante.",
+          "note": "Au singulier, pas de *v*."
+        },
+        {
+          "wrong": "Mon collègue écri très vite.",
+          "correct": "Mon collègue écrit très vite.",
+          "note": "Avec *il*, il faut le *t* final."
+        },
+        {
+          "wrong": "Ma mère lisent le journal le matin.",
+          "correct": "Ma mère lit le journal le matin.",
+          "note": "Sujet singulier : *lit*."
+        },
+        {
+          "wrong": "Tu lire ce message maintenant ?",
+          "correct": "Tu lis ce message maintenant ?",
+          "note": "Il faut conjuguer *lire* : *lis*."
+        },
+        {
+          "wrong": "Qu'est-ce qu'ils disont ?",
+          "correct": "Qu'est-ce qu'ils disent ?",
+          "note": "Avec *ils*, on dit *disent*."
+        },
+        {
+          "wrong": "Je ne disse rien à personne.",
+          "correct": "Je ne dis rien à personne.",
+          "note": "Avec *je*, la forme est *dis*."
+        }
+      ],
+      "tagIds": [
+        "fr.tag.a2",
+        "fr.tag.major",
+        "fr.tag.present_tense",
+        "fr.tag.talking_about_present",
+        "fr.tag.everyday"
+      ]
+    },
+    {
       "id": "fr.rule.imparfait_formation",
       "title": "Formation de l'imparfait",
       "description": "**Pourquoi l'apprendre**\nL'imparfait sert à parler du passé : souvenirs d'enfance, habitudes, descriptions. Presque tous les récits en ont besoin.\n\n**En clair**\nOn prend *nous* au présent, on enlève *-ons*, et on ajoute *-ais, -ais, -ait, -ions, -iez, -aient* : *nous parlons → je parlais*. Exception : *être → j'étais*.\n\n**L'idée**\nL'imparfait est un temps du passé qui décrit le décor, les habitudes et les états, sans dire quand l'action commence ou finit. Sa formation est très régulière : une seule règle vaut pour presque tous les verbes, sauf *être*.\n\n**La forme**\n- radical : la forme de *nous* au présent, sans *-ons* (*nous parlons* → *parl-*)\n- terminaisons : *-ais*, *-ais*, *-ait*, *-ions*, *-iez*, *-aient*\n- *être* : radical *ét-* (*j'étais*, *nous étions*)\n- verbes en *-ger* : *e* gardé devant *a* (*je mangeais*)\n- verbes en *-cer* : *ç* devant *a* (*je commençais*)\n- verbes en *-ier*, *-yer* : *nous étudiions*, *vous payiez* (double *i*)\n- négation : *ne* + verbe + *pas* ; question : *est-ce que*\n\n**Quand l'employer**\n- une habitude passée : *autrefois*, *souvent*, *chaque été*, *d'habitude*\n- une description du passé : le temps, l'âge, l'état\n- une action en cours dans le passé : *pendant que*\n\n**Quand ne pas l'employer**\nNe confondez pas la forme de l'imparfait avec celle du présent ou du conditionnel. Test : à *nous* et à *vous*, l'imparfait a *-ions* et *-iez* (*nous parlions*), le présent a *-ons* et *-ez* (*nous parlons*).\n\n**Erreurs typiques**\n- employer le présent pour une habitude passée : *autrefois* + présent\n- oublier le *ss* de *finir* : *elle finisait* au lieu de *finissait*\n- oublier le *e* de *manger* : *je mangais*\n- oublier la cédille : *je commencais*\n\n**Registre et usage**\nL'imparfait est courant à l'oral et à l'écrit. Il sert souvent pour raconter des souvenirs d'enfance.\n\n**Exceptions et pièges**\n- *-ais*, *-ait*, *-aient* se prononcent de la même façon\n- *il faut* → *il fallait* ; *il pleut* → *il pleuvait*",
@@ -4361,6 +5011,331 @@
         "fr.tag.negation",
         "fr.tag.infinitive",
         "fr.tag.negating",
+        "fr.tag.common"
+      ]
+    },
+    {
+      "id": "fr.rule.pour_infinitive_purpose",
+      "title": "Pour + infinitif : le but",
+      "description": "**Pourquoi l'apprendre**\nOn explique souvent pourquoi on fait quelque chose : on économise pour voyager, on appelle pour demander un conseil. C'est utile au travail comme à la maison.\n\n**En clair**\nPour dire le but, on met *pour* puis le verbe à l'infinitif, si c'est la même personne qui fait les deux actions.\n`action + pour + infinitif`\nExemple : *Je marche pour rester en forme.*\nTest : voulez-vous dire « dans quel but » ? Alors *pour* + infinitif.\n\n**L'idée**\nLa phrase a une action et un but. Le but est ce que la personne veut obtenir, et le verbe ne change pas après *pour*.\n\n**La forme**\n- *pour* + infinitif : *pour apprendre*\n- négation : *pour ne pas* + infinitif (*pour ne pas oublier*)\n- pronom : devant l'infinitif (*pour le voir*, *pour me reposer*)\n- question : *Pour quoi faire ?* ; *Pourquoi est-ce que… ?* avec réponse *pour…*\n- autre forme, plus soutenue : *afin de* + infinitif\n\n**Quand l'employer**\n- un projet : *j'économise*, *je travaille*\n- un usage d'un objet : *un outil pour couper*\n- une réponse à *pourquoi* quand on indique un but\n\n**Quand ne pas l'employer**\nSi la cause est déjà là, on dit *parce que*. Si les deux actions ont des sujets différents, on dit *pour que* avec une autre forme du verbe. Test : même personne = *pour* + infinitif.\n\n**Erreurs typiques**\n- conjuguer le verbe après *pour* : *pour je dors*\n- employer le participe : *pour voyagé*\n- ajouter *de* ou *à* : *pour de voir*, *pour à aider*\n- employer *par* au lieu de *pour* : *par acheter*\n- mettre *ne pas* après l'infinitif : *pour oublier ne pas*\n- mettre le pronom après l'infinitif : *pour voir le*\n\n**Registre et usage**\n*Pour* est courant partout. *Afin de* se trouve surtout à l'écrit et dans les discours.\n\n**Exceptions et pièges**\n- *trop… pour* et *assez… pour* prennent aussi l'infinitif (*trop petit pour conduire*)",
+      "llmDescription": "But avec pour + infinitif, pour ne pas, pronom devant l'infinitif, même sujet : verbe conjugué ou participe après pour, de ou à ajouté, par au lieu de pour.",
+      "examples": [
+        {
+          "wrong": "Je fais du sport pour je dors mieux.",
+          "correct": "Je fais du sport pour dormir mieux.",
+          "note": "Après *pour*, même sujet : infinitif."
+        },
+        {
+          "wrong": "Nous économisons pour voyagé cet été.",
+          "correct": "Nous économisons pour voyager cet été.",
+          "note": "Il faut l'infinitif, pas le participe."
+        },
+        {
+          "wrong": "Il est venu pour de voir sa mère.",
+          "correct": "Il est venu pour voir sa mère.",
+          "note": "*De* est en trop après *pour*."
+        },
+        {
+          "wrong": "Elle reste tard pour à aider ses collègues.",
+          "correct": "Elle reste tard pour aider ses collègues.",
+          "note": "*À* est en trop après *pour*."
+        },
+        {
+          "wrong": "Je vais au marché par acheter des fruits.",
+          "correct": "Je vais au marché pour acheter des fruits.",
+          "note": "Le but se dit avec *pour*, pas *par*."
+        },
+        {
+          "wrong": "Note l'adresse pour oublier ne pas.",
+          "correct": "Note l'adresse pour ne pas oublier.",
+          "note": "*Ne pas* se place devant l'infinitif."
+        },
+        {
+          "wrong": "Ta sœur arrive, tu viens pour voir la ?",
+          "correct": "Ta sœur arrive, tu viens pour la voir ?",
+          "note": "Le pronom *la* précède l'infinitif."
+        },
+        {
+          "wrong": "Ce couteau sert par couper le pain.",
+          "correct": "Ce couteau sert pour couper le pain.",
+          "note": "L'usage d'un objet se dit avec *pour*."
+        },
+        {
+          "wrong": "Tu es trop jeune pour conduit.",
+          "correct": "Tu es trop jeune pour conduire.",
+          "note": "Après *trop… pour*, on met l'infinitif."
+        },
+        {
+          "wrong": "Ils partent tôt pour arrivent à l'heure.",
+          "correct": "Ils partent tôt pour arriver à l'heure.",
+          "note": "Après *pour*, le verbe reste à l'infinitif."
+        }
+      ],
+      "tagIds": [
+        "fr.tag.b1",
+        "fr.tag.major",
+        "fr.tag.infinitive",
+        "fr.tag.linking_ideas",
+        "fr.tag.everyday"
+      ]
+    },
+    {
+      "id": "fr.rule.avant_de_infinitive",
+      "title": "Avant de + infinitif",
+      "description": "**Pourquoi l'apprendre**\nPour donner des instructions ou raconter sa journée, on dit ce qu'on fait en premier : fermer la porte avant de partir, se laver les mains avant de manger.\n\n**En clair**\nOn met *avant de* puis l'infinitif, quand la même personne fait les deux actions.\n`action + avant de + infinitif`\nExemple : *Je me lave les mains avant de cuisiner.*\nTest : est-ce la même personne pour les deux actions ? Alors *avant de* + infinitif.\n\n**L'idée**\nOn place deux actions dans le temps. L'action après *avant de* arrive en second, même si elle est dite en dernier ou en premier.\n\n**La forme**\n- *avant de* + infinitif (*avant de sortir*)\n- *de* devient *d'* devant une voyelle (*avant d'entrer*)\n- avec un verbe pronominal : le pronom suit la personne (*avant de me coucher*)\n- pronom complément : devant l'infinitif (*avant de le lire*)\n- on peut commencer la phrase par *avant de…*, suivi d'une virgule\n\n**Quand l'employer**\n- des étapes : *d'abord*, *ensuite*\n- des conseils et des règles : *il faut*, *pensez à*\n- des habitudes : *le matin*, *le soir*\n\n**Quand ne pas l'employer**\nSi la seconde action a un autre sujet, on dit *avant que* avec une autre forme du verbe. Devant un nom, on dit *avant* seul (*avant le repas*). Test : verbe ? *avant de* ; nom ? *avant*.\n\n**Erreurs typiques**\n- oublier *de* : *avant partir*\n- conjuguer le verbe : *avant de tu sors*\n- ajouter *de* devant un nom : *avant de le dîner*\n- employer *que* devant un infinitif : *avant que partir*\n- garder *se* pour toutes les personnes : *avant de se coucher* avec *je*\n- ne pas écrire *d'* devant une voyelle : *avant de entrer*\n- employer le participe : *avant de fini*\n\n**Registre et usage**\nL'expression est neutre et très fréquente dans les consignes.\n\n**Exceptions et pièges**\n- *après* se construit autrement, avec *avoir* ou *être* + participe",
+      "llmDescription": "Avant de + infinitif, même sujet ; avant + nom : de oublié ou ajouté devant un nom, que devant l'infinitif, verbe conjugué, pronom réfléchi non accordé, élision.",
+      "examples": [
+        {
+          "wrong": "Ferme les fenêtres avant partir.",
+          "correct": "Ferme les fenêtres avant de partir.",
+          "note": "Il manque *de* après *avant*."
+        },
+        {
+          "wrong": "Appelle-moi avant de tu sors.",
+          "correct": "Appelle-moi avant de sortir.",
+          "note": "Après *avant de*, on met l'infinitif."
+        },
+        {
+          "wrong": "Nous buvons un café avant de le travail.",
+          "correct": "Nous buvons un café avant le travail.",
+          "note": "Devant un nom, on dit *avant*."
+        },
+        {
+          "wrong": "Elle réfléchit avant que répondre.",
+          "correct": "Elle réfléchit avant de répondre.",
+          "note": "Devant l'infinitif, on met *de*, pas *que*."
+        },
+        {
+          "wrong": "Je lis un peu avant de se coucher.",
+          "correct": "Je lis un peu avant de me coucher.",
+          "note": "Avec *je*, le pronom est *me*."
+        },
+        {
+          "wrong": "Frappez à la porte avant de entrer.",
+          "correct": "Frappez à la porte avant d'entrer.",
+          "note": "Devant une voyelle, *de* devient *d'*."
+        },
+        {
+          "wrong": "Ne pars pas avant de fini ton repas.",
+          "correct": "Ne pars pas avant de finir ton repas.",
+          "note": "*Finir* doit être à l'infinitif."
+        },
+        {
+          "wrong": "Avant de signez le contrat, lisez-le.",
+          "correct": "Avant de signer le contrat, lisez-le.",
+          "note": "Après *de*, *signer* reste à l'infinitif."
+        },
+        {
+          "wrong": "Ils ont visité la ville avant prendre le train.",
+          "correct": "Ils ont visité la ville avant de prendre le train.",
+          "note": "*De* manque devant *prendre*."
+        },
+        {
+          "wrong": "Tu te brosses les dents avant de se coucher ?",
+          "correct": "Tu te brosses les dents avant de te coucher ?",
+          "note": "Avec *tu*, on dit *te coucher*."
+        }
+      ],
+      "tagIds": [
+        "fr.tag.b1",
+        "fr.tag.major",
+        "fr.tag.infinitive",
+        "fr.tag.linking_ideas",
+        "fr.tag.everyday"
+      ]
+    },
+    {
+      "id": "fr.rule.chaque_quelques_plusieurs",
+      "title": "Chaque, quelques, plusieurs",
+      "description": "**Pourquoi l'apprendre**\nOn dit souvent qu'on fait une chose tous les jours, qu'on a des amis ou qu'on a vu un film plusieurs fois. Ces mots précisent la quantité sans donner de nombre.\n\n**En clair**\n*Chaque* va avec un nom au singulier. *Quelques* et *plusieurs* vont avec un nom au pluriel.\n`chaque + singulier` ; `quelques / plusieurs + pluriel`\nExemple : *Chaque élève a plusieurs cahiers.*\nTest : parle-t-on des éléments un par un ? Alors *chaque* ; d'un petit groupe ? Alors *quelques*.\n\n**L'idée**\n*Chaque* regarde les éléments un par un. *Quelques* indique un petit nombre. *Plusieurs* indique plus d'un, souvent pour insister sur le nombre.\n\n**La forme**\n- *chaque* : même forme au masculin et au féminin, verbe au singulier\n- *quelques* : nom au pluriel avec *s*\n- *plusieurs* : même forme au masculin et au féminin, nom au pluriel\n- ces mots remplacent l'article : pas de *des* devant ni après\n- négation : *je n'ai pas plusieurs choix* ; pronom : *chacun* / *chacune*, *quelques-uns*\n\n**Quand l'employer**\n- répétition : *chaque matin*, *chaque fois*\n- petite quantité : *quelques minutes*, *quelques euros*\n- nombre notable : *plusieurs fois*, *plusieurs années*\n\n**Quand ne pas l'employer**\nDevant une chose non comptée, on dit *un peu de* (*un peu de lait*). Test : peut-on compter la chose ? Alors *quelques* ; sinon, *un peu de*.\n\n**Erreurs typiques**\n- mettre un pluriel après *chaque* : *chaque jours*\n- mettre le verbe au pluriel après *chaque* : *chaque enfant ont*\n- oublier le *s* : *quelques minute*\n- ajouter *de* : *plusieurs de fois*, *quelques de*\n- ajouter *des* : *des plusieurs amis*\n- accorder *plusieurs* : *plusieures*\n- employer *quelques* devant une chose non comptée : *quelques lait*\n- employer *chaque* seul sans nom : *chaque est différent*\n\n**Registre et usage**\nCes mots sont neutres à l'oral et à l'écrit.\n\n**Exceptions et pièges**\n- on dit *quelque temps* au singulier dans cette expression",
+      "llmDescription": "Chaque + singulier, quelques et plusieurs + pluriel sans article ni de : pluriel après chaque, s oublié, de ou des en trop, plusieures, chaque sans nom.",
+      "examples": [
+        {
+          "wrong": "Je cours chaque jours avant le travail.",
+          "correct": "Je cours chaque jour avant le travail.",
+          "note": "*Chaque* veut un nom au singulier."
+        },
+        {
+          "wrong": "Chaque enfant ont un cadeau.",
+          "correct": "Chaque enfant a un cadeau.",
+          "note": "Avec *chaque*, le verbe est singulier."
+        },
+        {
+          "wrong": "Attendez quelques minute, s'il vous plaît.",
+          "correct": "Attendez quelques minutes, s'il vous plaît.",
+          "note": "Après *quelques*, il faut le pluriel."
+        },
+        {
+          "wrong": "J'ai visité Lyon plusieurs de fois.",
+          "correct": "J'ai visité Lyon plusieurs fois.",
+          "note": "*De* est en trop après *plusieurs*."
+        },
+        {
+          "wrong": "Nous avons invité des plusieurs amis.",
+          "correct": "Nous avons invité plusieurs amis.",
+          "note": "*Des* ne précède pas *plusieurs*."
+        },
+        {
+          "wrong": "Elle a reçu plusieures lettres.",
+          "correct": "Elle a reçu plusieurs lettres.",
+          "note": "*Plusieurs* ne prend pas de *e*."
+        },
+        {
+          "wrong": "Ajoute quelques lait dans le café.",
+          "correct": "Ajoute un peu de lait dans le café.",
+          "note": "Le lait ne se compte pas : *un peu de*."
+        },
+        {
+          "wrong": "Les maisons sont jolies, chaque est différente.",
+          "correct": "Les maisons sont jolies, chacune est différente.",
+          "note": "Sans nom, on dit *chacune*."
+        },
+        {
+          "wrong": "Il reste quelques de places.",
+          "correct": "Il reste quelques places.",
+          "note": "*De* est en trop après *quelques*."
+        },
+        {
+          "wrong": "Chaque voitures coûte cher ici.",
+          "correct": "Chaque voiture coûte cher ici.",
+          "note": "*Voiture* reste au singulier après *chaque*."
+        }
+      ],
+      "tagIds": [
+        "fr.tag.b1",
+        "fr.tag.minor",
+        "fr.tag.determiners",
+        "fr.tag.describing_things",
+        "fr.tag.everyday"
+      ]
+    },
+    {
+      "id": "fr.rule.consequence_donc_alors",
+      "title": "La conséquence : donc, si… que",
+      "description": "**Pourquoi l'apprendre**\nAprès une cause, on veut dire le résultat : on était fatigué, on est resté chez soi. Cela aide à expliquer ses décisions.\n\n**En clair**\n*Donc* et *alors* introduisent un résultat. *Si* ou *tellement* + *que* montrent qu'une qualité est très forte et ce qu'elle provoque.\n`cause, donc + résultat` ; `si + adjectif + que + résultat`\nExemple : *Il pleut, donc je prends un parapluie.*\nTest : la phrase après le mot est-elle le résultat ? Alors *donc*.\n\n**L'idée**\nLa conséquence est ce qui arrive à cause d'un fait. Elle vient après la cause.\n\n**La forme**\n- *donc* / *alors* + phrase complète\n- *c'est pourquoi* + phrase\n- *si* + adjectif ou adverbe + *que* + phrase\n- *tellement* + adjectif ou verbe + *que*\n- *tellement de* + nom + *que*\n- *si* devient *tellement* avec un verbe : *il travaille tellement qu'il oublie de manger*\n- *que* devient *qu'* devant une voyelle\n\n**Quand l'employer**\n- un résultat logique : *donc*, *alors*, *c'est pourquoi*\n- une intensité : *si*, *tellement*\n\n**Quand ne pas l'employer**\nPour dire la cause, on emploie *parce que*. Test : la partie après le mot explique-t-elle pourquoi ? Alors *parce que* ; ce qui arrive ensuite ? Alors *donc*.\n\n**Erreurs typiques**\n- ajouter *que* après *donc* ou *alors* : *donc que je reste*\n- employer *très… que* au lieu de *si… que* : *très froid que*\n- oublier d'écrire *qu'* devant une voyelle : *que elle*\n- employer *si* directement avec un verbe : *il mange si que*\n- oublier *de* devant un nom : *tellement travail*\n- employer *c'est pour* au lieu de *c'est pourquoi* : *c'est pour je reste*\n- employer *tant de* avec un adjectif : *tant de beau*\n\n**Registre et usage**\n*Alors* est très courant à l'oral. *C'est pourquoi* et *par conséquent* sont plus soignés.\n\n**Exceptions et pièges**\n- *donc* peut aussi renforcer une question (*qui donc ?*)",
+      "llmDescription": "Conséquence avec donc, alors, c'est pourquoi, si ou tellement + que, tellement de + nom : que ajouté après donc ou alors, très… que, qu' non élidé, de oublié.",
+      "examples": [
+        {
+          "wrong": "Il n'y a plus de pain, donc que je vais à la boulangerie.",
+          "correct": "Il n'y a plus de pain, donc je vais à la boulangerie.",
+          "note": "*Que* est en trop après *donc*."
+        },
+        {
+          "wrong": "Il fait très froid que nous restons dedans.",
+          "correct": "Il fait si froid que nous restons dedans.",
+          "note": "Avec *que*, on dit *si*, pas *très*."
+        },
+        {
+          "wrong": "Elle est si fatiguée que elle s'endort.",
+          "correct": "Elle est si fatiguée qu'elle s'endort.",
+          "note": "Devant *elle*, *que* devient *qu'*."
+        },
+        {
+          "wrong": "Mon frère parle si que personne ne l'écoute.",
+          "correct": "Mon frère parle tellement que personne ne l'écoute.",
+          "note": "Après un verbe, on dit *tellement*."
+        },
+        {
+          "wrong": "J'ai tellement travail que je rentre tard.",
+          "correct": "J'ai tellement de travail que je rentre tard.",
+          "note": "Devant un nom, il faut *de*."
+        },
+        {
+          "wrong": "Le bus est en panne, c'est pour je marche.",
+          "correct": "Le bus est en panne, c'est pourquoi je marche.",
+          "note": "On dit *c'est pourquoi*, pas *c'est pour*."
+        },
+        {
+          "wrong": "Ce village est tant de beau que j'y reviens.",
+          "correct": "Ce village est tellement beau que j'y reviens.",
+          "note": "Devant un adjectif, *tant de* est impossible."
+        },
+        {
+          "wrong": "Vous chantez très bien que tout le monde applaudit.",
+          "correct": "Vous chantez si bien que tout le monde applaudit.",
+          "note": "*Très* ne s'emploie pas avec *que*."
+        },
+        {
+          "wrong": "Tu es malade, alors que reste au lit.",
+          "correct": "Tu es malade, alors reste au lit.",
+          "note": "*Que* est en trop après *alors*."
+        },
+        {
+          "wrong": "Il y avait tellement monde que nous sommes partis.",
+          "correct": "Il y avait tellement de monde que nous sommes partis.",
+          "note": "*De* manque devant *monde*."
+        }
+      ],
+      "tagIds": [
+        "fr.tag.b1",
+        "fr.tag.major",
+        "fr.tag.subordination",
+        "fr.tag.linking_ideas",
+        "fr.tag.common"
+      ]
+    },
+    {
+      "id": "fr.rule.opposition_pourtant_malgre",
+      "title": "Opposition : pourtant, malgré",
+      "description": "**Pourquoi l'apprendre**\nOn dit souvent qu'un résultat surprend : il pleut, mais on sort quand même. Ces mots permettent de nuancer un récit ou un avis.\n\n**En clair**\n*Malgré* va avec un nom. *Pourtant* relie deux phrases.\n`malgré + nom` ; `phrase. Pourtant, + phrase`\nExemple : *Malgré la pluie, nous sortons.*\nTest : après le mot, y a-t-il seulement un nom ? Alors *malgré* ; une phrase entière ? Alors *pourtant* ou *mais*.\n\n**L'idée**\nOn présente deux faits qui ne vont pas ensemble. Le second n'est pas ce qu'on attendait après le premier.\n\n**La forme**\n- *malgré* + nom ou pronom (*malgré la fatigue*, *malgré lui*), sans *de* ni *que*\n- *pourtant* : après un point, une virgule ou le verbe\n- *mais* + phrase : relie deux idées opposées\n- *quand même* : après le verbe (*je viens quand même*)\n- *par contre* : pour comparer deux faits\n\n**Quand l'employer**\n- une difficulté qui n'empêche rien : *malgré le bruit*\n- une surprise : *et pourtant*\n- deux côtés d'une chose : *par contre*\n\n**Quand ne pas l'employer**\nPour une cause, on dit *à cause de*. Test : le fait aide-t-il le résultat ? Alors *à cause de* ; il va contre ? Alors *malgré*.\n\n**Erreurs typiques**\n- ajouter *de* après *malgré* : *malgré de la pluie*\n- mettre une phrase après *malgré* : *malgré il pleut*\n- ajouter *que* : *malgré que la pluie*\n- employer *pourtant* devant un nom seul : *pourtant le froid*\n- placer *quand même* avant le verbe : *je quand même viens*\n\n**Registre et usage**\n*Cependant* et *toutefois* sont plus écrits que *pourtant*. *Quand même* est surtout oral.\n\n**Exceptions et pièges**\n- *malgré que* se rencontre à l'oral, mais il est déconseillé ; évitez-le à l'écrit",
+      "llmDescription": "Opposition avec malgré + nom, pourtant, quand même, par contre : de ou phrase après malgré, pourtant devant un nom, quand même avant le verbe, mais cependant.",
+      "examples": [
+        {
+          "wrong": "Malgré de la pluie, ils jouent dehors.",
+          "correct": "Malgré la pluie, ils jouent dehors.",
+          "note": "Pas de *de* après *malgré*."
+        },
+        {
+          "wrong": "Il est tard, malgré je continue.",
+          "correct": "Il est tard, pourtant je continue.",
+          "note": "Devant une phrase, on dit *pourtant*, pas *malgré*."
+        },
+        {
+          "wrong": "Pourtant le froid, elle sort sans manteau.",
+          "correct": "Malgré le froid, elle sort sans manteau.",
+          "note": "Devant un nom, on dit *malgré*."
+        },
+        {
+          "wrong": "Je suis malade, mais je quand même travaille.",
+          "correct": "Je suis malade, mais je travaille quand même.",
+          "note": "*Quand même* se place après le verbe."
+        },
+        {
+          "wrong": "Il pleut, mais nous quand même sortons.",
+          "correct": "Il pleut, mais nous sortons quand même.",
+          "note": "*Quand même* suit le verbe *sortons*."
+        },
+        {
+          "wrong": "Malgré de son âge, mon grand-père court.",
+          "correct": "Malgré son âge, mon grand-père court.",
+          "note": "*De* est en trop devant *son âge*."
+        },
+        {
+          "wrong": "Il travaille malgré que son rhume.",
+          "correct": "Il travaille malgré son rhume.",
+          "note": "Entre *malgré* et le nom, rien."
+        },
+        {
+          "wrong": "Nous avons faim, malgré nous venons de manger.",
+          "correct": "Nous avons faim, pourtant nous venons de manger.",
+          "note": "Devant une phrase, on dit *pourtant*."
+        },
+        {
+          "wrong": "Malgré que le bruit, tu dors bien ?",
+          "correct": "Malgré le bruit, tu dors bien ?",
+          "note": "*Que* est en trop devant le nom."
+        },
+        {
+          "wrong": "Vous êtes arrivés à l'heure pourtant les bouchons ?",
+          "correct": "Vous êtes arrivés à l'heure malgré les bouchons ?",
+          "note": "Devant *les bouchons*, on met *malgré*."
+        }
+      ],
+      "tagIds": [
+        "fr.tag.b1",
+        "fr.tag.major",
+        "fr.tag.prepositions",
+        "fr.tag.linking_ideas",
         "fr.tag.common"
       ]
     },

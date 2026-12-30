@@ -1,6 +1,6 @@
 {
   "lang": "de",
-  "version": 4,
+  "version": 5,
   "groups": [
     {
       "id": "de.group.level",
@@ -409,6 +409,14 @@
       "id": "de.tag.adverb",
       "name": "adverb",
       "description": "Gebrauch und Stellung von Adverbien wie gern, schon, noch, erst sowie die Reihenfolge der Angaben im Mittelfeld.",
+      "groupIds": [
+        "de.group.area"
+      ]
+    },
+    {
+      "id": "de.tag.numeral",
+      "name": "numeral",
+      "description": "Zahlwörter und Zahlen: Grundzahlen, Ordnungszahlen, Uhrzeit und Datum.",
       "groupIds": [
         "de.group.area"
       ]
@@ -1463,6 +1471,726 @@
         "de.tag.minor",
         "de.tag.preposition",
         "de.tag.talking_about_future",
+        "de.tag.everyday"
+      ]
+    },
+    {
+      "id": "de.rule.cardinal_numbers",
+      "title": "Grundzahlen von 13 bis 99",
+      "description": "**Warum wichtig:** Zahlen brauchst du beim Einkaufen, beim Alter, bei Preisen und bei Telefonnummern. Eine falsche Zahl führt schnell zu einem Missverständnis.\n\n**Einfach erklärt:** Zwischen 21 und 99 sagt man zuerst die kleine Zahl und dann die große. Dazwischen steht `und`. Schema: `Einer + und + Zehner`. Beispiel: `Ich bin fünfundzwanzig.` Selbsttest: Liegt die Zahl über 20 und endet nicht auf 0? Dann zuerst die Einer. Sonst gibt es ein eigenes Wort.\n\n**Die Idee:** Deutsche Zahlen werden aus wenigen Bausteinen gebaut. Die Reihenfolge ist anders als die der Ziffern. Man schreibt jede Zahl unter 100 als ein Wort.\n\n**Die Form:**\n- 13 bis 19: Einer + `zehn`: `dreizehn`, `vierzehn`\n- Sonderformen: `sechzehn` (ohne `s`), `siebzehn` (ohne `en`)\n- Zehner: Einer + `zig`: `vierzig`, `fünfzig`\n- Sonderformen: `zwanzig`, `dreißig`, `sechzig`, `siebzig`\n- 21 bis 99: Einer + `und` + Zehner: `zweiundvierzig`\n- Aus `eins` wird in der Mitte `ein`: `einunddreißig`\n- Am Ende bleibt `eins`: `hunderteins`\n- Verneinung: `nicht` vor der Zahl: `nicht zwanzig`\n- Frage: `Wie alt ...?`, `Wie viel kostet ...?`\n\n**Wann man es benutzt:**\n- Alter: `Jahre alt`\n- Preise: `Euro`, `kostet`\n- Mengen und Nummern: `Zimmer`, `Seite`, `Bus`\n\n**Wann es NICHT passt:** Für die Reihenfolge (der erste, der zweite) braucht man Ordnungszahlen. Test: Kann man `wie viele` fragen? Dann die Grundzahl. Fragt man `an welcher Stelle`, dann die Ordnungszahl.\n\n**Typische Fehler:**\n- Zuerst die Zehner sagen (`zwanzigeins`): Man folgt der Reihenfolge der Ziffern.\n- Das `und` weglassen (`fünfvierzig`): Ohne `und` ist es keine Zahl.\n- `sechs` und `sieben` nicht kürzen (`sechszehn`, `siebenzig`): Man setzt das ganze Wort ein.\n- `dreizig` statt `dreißig` schreiben: Man kopiert das Muster von `vierzig`.\n- `einsund` sagen (`einsundzwanzig`): In der Mitte fällt das `s` weg.\n\n**Gut zu wissen:** Jahreszahlen vor 2000 liest man oft in Hundertern: `neunzehnhundertneunzig`.",
+      "llmDescription": "Deutsche Grundzahlen falsch gebildet: zwanzigeins, fünfvierzig ohne und, sechszehn, siebenzig, dreizig, einsundzwanzig.",
+      "examples": [
+        {
+          "wrong": "Ich bin zwanzigfünf Jahre alt.",
+          "correct": "Ich bin fünfundzwanzig Jahre alt.",
+          "note": "Zuerst kommt fünf, dann und, dann zwanzig."
+        },
+        {
+          "wrong": "Das Buch kostet dreißigzwei Euro.",
+          "correct": "Das Buch kostet zweiunddreißig Euro.",
+          "note": "Die Einer stehen vor dreißig."
+        },
+        {
+          "wrong": "Mein Vater ist fünfvierzig.",
+          "correct": "Mein Vater ist fünfundvierzig.",
+          "note": "Zwischen fünf und vierzig fehlt und."
+        },
+        {
+          "wrong": "Wir haben achtzwanzig Grad.",
+          "correct": "Wir haben achtundzwanzig Grad.",
+          "note": "Vor zwanzig fehlt das und."
+        },
+        {
+          "wrong": "Er ist erst sechszehn.",
+          "correct": "Er ist erst sechzehn.",
+          "note": "In sechzehn fällt das s weg."
+        },
+        {
+          "wrong": "Meine Oma ist siebenzig geworden.",
+          "correct": "Meine Oma ist siebzig geworden.",
+          "note": "Sieben wird hier zu sieb gekürzt."
+        },
+        {
+          "wrong": "Die Fahrt dauert dreizig Minuten.",
+          "correct": "Die Fahrt dauert dreißig Minuten.",
+          "note": "Dreißig schreibt man mit ß statt z."
+        },
+        {
+          "wrong": "Kostet die Karte wirklich dreizig Euro?",
+          "correct": "Kostet die Karte wirklich dreißig Euro?",
+          "note": "Die Zehnerzahl zu drei endet auf ßig."
+        },
+        {
+          "wrong": "Sie wohnt in Zimmer einsundzwanzig.",
+          "correct": "Sie wohnt in Zimmer einundzwanzig.",
+          "note": "Vor und steht ein, nicht eins."
+        },
+        {
+          "wrong": "Nimm bitte den Bus einsunddreißig.",
+          "correct": "Nimm bitte den Bus einunddreißig.",
+          "note": "In der Mitte verliert eins sein s."
+        }
+      ],
+      "tagIds": [
+        "de.tag.a1",
+        "de.tag.major",
+        "de.tag.numeral",
+        "de.tag.describing_things",
+        "de.tag.everyday"
+      ]
+    },
+    {
+      "id": "de.rule.clock_time_reading",
+      "title": "Die Uhrzeit sagen",
+      "description": "**Warum wichtig:** Ohne die Uhrzeit verpasst man Züge und Treffen. Wenn jemand auf der Straße nach der Zeit fragt, brauchst du diese Formen.\n\n**Einfach erklärt:** Die Antwort beginnt mit `es ist`. Achtung: `halb` meint die halbe Stunde vor der nächsten vollen Stunde. Schema: `es ist + Zeit`. Beispiel: `Es ist halb neun.` Selbsttest: Sind es dreißig Minuten nach einer Stunde? Dann `halb` und die nächste Stunde. Sonst Stunde oder `Viertel`.\n\n**Die Idee:** Man nennt entweder die Zahlen wie auf der Uhr oder beschreibt die Lage der Zeiger. Bei der halben Stunde schaut man schon auf die kommende Stunde.\n\n**Die Form:**\n- Volle Stunde: `es ist drei Uhr` oder `es ist drei`\n- Ein Uhr: `ein Uhr`, aber ohne `Uhr`: `eins`\n- Offiziell: Stunde + `Uhr` + Minuten: `acht Uhr zwanzig`\n- Nach der Stunde: `Viertel nach vier`, `zehn nach vier`\n- Vor der Stunde: `Viertel vor fünf`, `zehn vor fünf`\n- Dreißig Minuten: `halb` + nächste Stunde: 4:30 = `halb fünf`\n- Verneinung: `es ist noch nicht acht`\n- Frage: `Wie spät ist es?`, `Wie viel Uhr ist es?`\n\n**Wann man es benutzt:**\n- Antwort auf `Wie spät ist es?`\n- Angaben mit `jetzt`, `schon`, `erst`\n- Fahrpläne und Ansagen: die offizielle Form mit Minuten\n\n**Wann es NICHT passt:** `Stunde` meint eine Dauer, `Uhr` einen Zeitpunkt. Test: Fragt man `wie lange`, dann `Stunde`. Fragt man `wie spät`, dann `Uhr`.\n\n**Typische Fehler:**\n- Bei `halb` die vergangene Stunde nennen (2:30 = `halb zwei`): Man denkt an zwei plus eine halbe.\n- `vor` und `nach` vertauschen (3:15 = `Viertel vor drei`): Man schaut auf die falsche Stunde.\n- `eins Uhr` sagen oder `ein` ohne `Uhr`: Die Form hängt vom Wort danach ab.\n- Das `es` weglassen (`Jetzt ist neun Uhr`): Der Satz braucht ein Subjekt.\n- `Stunden` statt `Uhr` sagen (`Es ist drei Stunden`): Man verwechselt Dauer und Zeitpunkt.\n\n**Register und Gebrauch:** Im Alltag sagt man `halb` und `Viertel`, bei Durchsagen die Zahlen bis 24.",
+      "llmDescription": "Uhrzeit nennen: halb mit falscher Stunde, Viertel vor und nach vertauscht, eins Uhr, ein ohne Uhr, fehlendes es, Stunden statt Uhr.",
+      "examples": [
+        {
+          "wrong": "Es ist 2:30, also halb zwei.",
+          "correct": "Es ist 2:30, also halb drei.",
+          "note": "Halb nennt die kommende Stunde: drei."
+        },
+        {
+          "wrong": "Um 7:30 sagt man: halb sieben.",
+          "correct": "Um 7:30 sagt man: halb acht.",
+          "note": "7:30 ist eine halbe Stunde vor acht."
+        },
+        {
+          "wrong": "Es ist 3:15, also Viertel vor drei.",
+          "correct": "Es ist 3:15, also Viertel nach drei.",
+          "note": "Nach drei Uhr steht nach, nicht vor."
+        },
+        {
+          "wrong": "Es ist 9:50, also zehn nach zehn.",
+          "correct": "Es ist 9:50, also zehn vor zehn.",
+          "note": "Zehn Uhr kommt erst, daher vor."
+        },
+        {
+          "wrong": "Es ist jetzt eins Uhr.",
+          "correct": "Es ist jetzt ein Uhr.",
+          "note": "Vor Uhr steht ein ohne s."
+        },
+        {
+          "wrong": "Ist es wirklich schon ein?",
+          "correct": "Ist es wirklich schon eins?",
+          "note": "Ohne das Wort Uhr sagt man eins."
+        },
+        {
+          "wrong": "Jetzt ist neun Uhr.",
+          "correct": "Jetzt ist es neun Uhr.",
+          "note": "Nach dem Verb fehlt das Wort es."
+        },
+        {
+          "wrong": "Ist schon Viertel nach sechs.",
+          "correct": "Es ist schon Viertel nach sechs.",
+          "note": "Am Satzanfang fehlt es."
+        },
+        {
+          "wrong": "Es ist gerade drei Stunden.",
+          "correct": "Es ist gerade drei Uhr.",
+          "note": "Für den Zeitpunkt braucht man Uhr."
+        },
+        {
+          "wrong": "Ist es schon zehn Stunden?",
+          "correct": "Ist es schon zehn Uhr?",
+          "note": "Stunden meint eine Dauer, hier passt Uhr."
+        }
+      ],
+      "tagIds": [
+        "de.tag.a1",
+        "de.tag.major",
+        "de.tag.numeral",
+        "de.tag.talking_about_present",
+        "de.tag.everyday"
+      ]
+    },
+    {
+      "id": "de.rule.predicative_adjective",
+      "title": "Adjektiv nach sein ohne Endung",
+      "description": "**Warum wichtig:** Du beschreibst ständig Dinge und Menschen: das Essen, das Wetter, die Wohnung. Diese Sätze sind einfach, wenn man nichts anhängt.\n\n**Einfach erklärt:** Steht das Eigenschaftswort nach `sein`, bleibt es so wie im Wörterbuch. Es bekommt keine Endung. Schema: `Nomen + sein + Adjektiv`. Beispiel: `Die Suppe ist heiß.` Selbsttest: Steht nach dem Adjektiv noch ein Nomen? Dann braucht es eine Endung. Sonst bleibt es ohne Endung.\n\n**Die Idee:** Das Eigenschaftswort sagt hier etwas über das Subjekt aus. Es gehört zum Verb und nicht direkt zu einem Nomen. Darum ändert es sich nie.\n\n**Die Form:**\n- Subjekt + `sein` + Adjektiv: `er ist nett`\n- Ebenso nach `werden`: `es wird kalt`\n- Ebenso nach `bleiben`: `sie bleibt ruhig`\n- Verneinung: `nicht` vor dem Adjektiv: `nicht teuer`\n- Frage: `Ist ... neu?`, `Wie ist ...?`\n- Gleiche Form bei `der`, `die`, `das` und in der Mehrzahl\n\n**Wann man es benutzt:**\n- Beschreibung nach `ist`, `sind`, `war`\n- Veränderung nach `wird`, `werden`\n- Antwort auf `Wie ist ...?`\n- Oft mit `sehr`, `zu`, `ganz`\n\n**Wann es NICHT passt:** Vor einem Nomen braucht das Adjektiv eine Endung: `ein neues Auto`. Test: Folgt direkt ein Nomen, dann mit Endung. Endet der Satz nach dem Adjektiv, dann ohne.\n\n**Typische Fehler:**\n- Bei weiblichen Nomen `-e` anhängen (`Die Suppe ist heiße`): Man denkt an den Artikel `die`.\n- Bei männlichen oder sächlichen Nomen `-er` oder `-es` anhängen (`Das Haus ist großes`): Man kopiert die Form vor dem Nomen.\n- In der Mehrzahl `-e` anhängen (`Die Schuhe sind neue`): Man passt das Adjektiv an die Mehrzahl an.\n- Ein `ein` davor setzen (`Er ist ein nett`): Ohne Nomen steht kein Artikel.\n- Das Verb `sein` weglassen (`Das Wetter schön`): Ein deutscher Satz braucht ein Verb.\n\n**Gut zu wissen:** Bei `teuer` und `dunkel` bleibt nach `sein` die volle Form stehen.",
+      "llmDescription": "Adjektiv nach sein, werden, bleiben ohne Nomen mit falscher Endung (ist heiße, großes, neue), mit ein davor oder ohne das Verb sein.",
+      "examples": [
+        {
+          "wrong": "Die Suppe ist heiße.",
+          "correct": "Die Suppe ist heiß.",
+          "note": "Nach ist bekommt heiß keine Endung."
+        },
+        {
+          "wrong": "Meine Lehrerin bleibt immer ruhige.",
+          "correct": "Meine Lehrerin bleibt immer ruhig.",
+          "note": "Ruhig braucht nach bleiben kein e."
+        },
+        {
+          "wrong": "Unser Haus ist sehr großes.",
+          "correct": "Unser Haus ist sehr groß.",
+          "note": "Die Endung es ist hier falsch."
+        },
+        {
+          "wrong": "Der Kaffee wird schon kalter.",
+          "correct": "Der Kaffee wird schon kalt.",
+          "note": "Kalt steht nach werden ohne er."
+        },
+        {
+          "wrong": "Die Schuhe sind neue.",
+          "correct": "Die Schuhe sind neu.",
+          "note": "Auch in der Mehrzahl steht neu ohne e."
+        },
+        {
+          "wrong": "Sind die Tickets wirklich teure?",
+          "correct": "Sind die Tickets wirklich teuer?",
+          "note": "In der Frage heißt es einfach teuer."
+        },
+        {
+          "wrong": "Mein neuer Kollege ist ein nett.",
+          "correct": "Mein neuer Kollege ist nett.",
+          "note": "Ohne Nomen steht nach ist kein ein."
+        },
+        {
+          "wrong": "Deine Idee ist eine toll.",
+          "correct": "Deine Idee ist toll.",
+          "note": "Vor toll ist eine zu viel."
+        },
+        {
+          "wrong": "Heute das Wetter schön.",
+          "correct": "Heute ist das Wetter schön.",
+          "note": "Es fehlt das Verb ist."
+        },
+        {
+          "wrong": "Warum du so müde?",
+          "correct": "Warum bist du so müde?",
+          "note": "In der Frage fehlt bist."
+        }
+      ],
+      "tagIds": [
+        "de.tag.a1",
+        "de.tag.minor",
+        "de.tag.adjective_declension",
+        "de.tag.describing_things",
+        "de.tag.everyday"
+      ]
+    },
+    {
+      "id": "de.rule.viel_viele",
+      "title": "Viel oder viele",
+      "description": "**Warum wichtig:** Man spricht oft darüber, wie groß eine Menge ist: Arbeit, Geld, Freunde. Mit dem falschen Wort klingt der Satz sofort falsch.\n\n**Einfach erklärt:** `viel` steht bei Dingen, die man nicht zählt, und `viele` bei Dingen, die man zählen kann. Schema: `viel + Stoff` oder `viele + Mehrzahl`. Beispiel: `Er hat viele Bücher.` Selbsttest: Kann man eins, zwei, drei davor setzen? Dann `viele`. Sonst `viel`.\n\n**Die Idee:** Die Sprache trennt zwischen einer Masse und einzelnen Stücken. Eine Masse hat keine Mehrzahl, deshalb bleibt `viel` ohne Endung.\n\n**Die Form:**\n- `viel` + Nomen ohne Mehrzahl: `viel Zeit`, `viel Geld`\n- `viele` + Nomen in der Mehrzahl: `viele Leute`\n- Nach einem Verb allein: `viel`: `er arbeitet viel`\n- Verneinung: `nicht viel`, `nicht viele`\n- Frage: `wie viel Zeit`, `wie viele Kinder`\n- Mit `zu` und `sehr`: `zu viel`, `sehr viele`\n\n**Wann man es benutzt:**\n- Große Menge: `viel Arbeit`, `viele Termine`\n- Häufige oder lange Handlung: `viel lesen`, `viel schlafen`\n- Fragen nach der Menge mit `wie`\n\n**Wann es NICHT passt:** `sehr` verstärkt ein Eigenschaftswort oder ein Gefühl. `viel` nennt eine Menge. Test: Geht es um die Menge, dann `viel`. Geht es um die Stärke einer Eigenschaft, dann `sehr`.\n\n**Typische Fehler:**\n- `viel` vor einer Mehrzahl (`viel Termine`): Die Endung `-e` wird vergessen.\n- `viele` vor Stoffen und Begriffen (`viele Geld`): Man behandelt die Masse wie Stücke.\n- `sehr` statt `viel` vor einem Nomen (`sehr Arbeit`): Man verwechselt Stärke und Menge.\n- `viel` statt `sehr` vor einem Eigenschaftswort (`viel nett`): Die beiden Wörter werden vertauscht.\n- `wie viele` vor einer Masse (`wie viele Zucker`): Man nimmt die Frageform für Stücke.\n\n**Gut zu wissen:** Im festen Ausdruck `vielen Dank` hat `viel` eine Endung, bei `viel Spaß` und `viel Glück` nicht.",
+      "llmDescription": "viel und viele verwechselt: viel vor Mehrzahl, viele vor Masse, sehr statt viel vor Nomen, viel statt sehr vor Adjektiv, wie viele Zucker.",
+      "examples": [
+        {
+          "wrong": "Ich habe heute viel Termine.",
+          "correct": "Ich habe heute viele Termine.",
+          "note": "Termine kann man zählen, also viele."
+        },
+        {
+          "wrong": "In der Stadt wohnen viel Studenten.",
+          "correct": "In der Stadt wohnen viele Studenten.",
+          "note": "Vor Studenten fehlt die Endung e."
+        },
+        {
+          "wrong": "Er verdient nicht viele Geld.",
+          "correct": "Er verdient nicht viel Geld.",
+          "note": "Geld braucht viel ohne Endung."
+        },
+        {
+          "wrong": "Wir haben leider nicht viele Zeit.",
+          "correct": "Wir haben leider nicht viel Zeit.",
+          "note": "Zeit ist hier eine Masse."
+        },
+        {
+          "wrong": "Am Montag habe ich sehr Arbeit.",
+          "correct": "Am Montag habe ich viel Arbeit.",
+          "note": "Die Menge der Arbeit verlangt viel."
+        },
+        {
+          "wrong": "Trinkst du im Sommer sehr Wasser?",
+          "correct": "Trinkst du im Sommer viel Wasser?",
+          "note": "Vor Wasser passt sehr nicht."
+        },
+        {
+          "wrong": "Deine Schwester ist viel nett.",
+          "correct": "Deine Schwester ist sehr nett.",
+          "note": "Vor nett steht sehr, nicht viel."
+        },
+        {
+          "wrong": "Der Film war viel spannend.",
+          "correct": "Der Film war sehr spannend.",
+          "note": "Spannend wird mit sehr verstärkt."
+        },
+        {
+          "wrong": "Wie viele Zucker nehmen Sie?",
+          "correct": "Wie viel Zucker nehmen Sie?",
+          "note": "Zucker zählt man nicht, also wie viel."
+        },
+        {
+          "wrong": "Wie viele Milch brauchen wir?",
+          "correct": "Wie viel Milch brauchen wir?",
+          "note": "Die Frage nach Milch heißt wie viel."
+        }
+      ],
+      "tagIds": [
+        "de.tag.a1",
+        "de.tag.minor",
+        "de.tag.plural",
+        "de.tag.describing_things",
+        "de.tag.everyday"
+      ]
+    },
+    {
+      "id": "de.rule.quantity_expressions",
+      "title": "Mengenangaben ohne von",
+      "description": "**Warum wichtig:** Im Café und im Supermarkt bestellt und kauft man Mengen: eine Tasse, eine Flasche, ein Kilo. Das braucht man fast jeden Tag.\n\n**Einfach erklärt:** Zuerst steht das Maß, direkt danach die Ware. Dazwischen steht kein Wort. Schema: `Zahl + Maß + Ware`. Beispiel: `Ich nehme eine Tasse Tee.` Selbsttest: Steht nach dem Maß noch `von` oder ein Artikel? Dann streichen. Sonst ist die Angabe richtig.\n\n**Die Idee:** Das Maß und die Ware bilden zusammen eine Gruppe. Das Maß bestimmt den Artikel, die Ware folgt ohne Zusatz.\n\n**Die Form:**\n- Maß + Ware: `ein Glas Saft`, `ein Kilo Reis`\n- Artikel nach dem Maß: `eine Flasche`, `ein Glas`, `eine Packung`\n- Weibliche Maße in der Mehrzahl mit `-n` oder `-en`: `zwei Tassen`, `drei Packungen`\n- `Kilo`, `Gramm`, `Liter` bleiben unverändert: `zwei Liter`\n- Zählbare Ware steht in der Mehrzahl: `ein Kilo Tomaten`\n- Verneinung: `keine Flasche Wasser`\n- Frage: `Wie viele Flaschen Saft ...?`\n\n**Wann man es benutzt:**\n- Bestellen: `Tasse`, `Glas`, `Stück`\n- Einkaufen: `Kilo`, `Gramm`, `Liter`, `Packung`\n- Kochen und Rezepte\n\n**Wann es NICHT passt:** Meint man eine bestimmte, schon bekannte Ware, steht `von` mit Artikel: `ein Stück von dem Kuchen`. Test: Geht es um irgendeine Ware, dann ohne `von`. Geht es um genau diese, dann mit `von`.\n\n**Typische Fehler:**\n- `von` zwischen Maß und Ware setzen (`ein Glas von Wasser`): Man verbindet die Wörter zu locker.\n- Vor die Ware einen Artikel setzen (`eine Tasse einen Kaffee`): Man wiederholt den Artikel.\n- Bei weiblichen Maßen die Mehrzahl vergessen (`zwei Flasche`): Man überträgt die Regel für `Kilo`.\n- Zählbare Ware in der Einzahl lassen (`ein Kilo Apfel`): Ein Kilo sind mehrere Stück.\n- Den Artikel nach der Ware wählen (`eine Glas Milch`): Der Artikel gehört zum Maß.\n\n**Register und Gebrauch:** Beim Bestellen sagt man kurz auch `zwei Kaffee`.",
+      "llmDescription": "Mengenangaben mit Maß und Ware: von oder Artikel vor der Ware, zwei Flasche, ein Kilo Apfel, eine Glas Milch.",
+      "examples": [
+        {
+          "wrong": "Ich trinke ein Glas von Wasser.",
+          "correct": "Ich trinke ein Glas Wasser.",
+          "note": "Zwischen Glas und Wasser steht kein von."
+        },
+        {
+          "wrong": "Wir brauchen ein Kilo von Kartoffeln.",
+          "correct": "Wir brauchen ein Kilo Kartoffeln.",
+          "note": "Nach Kilo ist von zu viel."
+        },
+        {
+          "wrong": "Möchtest du eine Tasse einen Kaffee?",
+          "correct": "Möchtest du eine Tasse Kaffee?",
+          "note": "Vor Kaffee steht kein einen."
+        },
+        {
+          "wrong": "Er kauft eine Packung die Nudeln.",
+          "correct": "Er kauft eine Packung Nudeln.",
+          "note": "Der Artikel die muss weg."
+        },
+        {
+          "wrong": "Bitte bringen Sie zwei Flasche Saft.",
+          "correct": "Bitte bringen Sie zwei Flaschen Saft.",
+          "note": "Flasche braucht in der Mehrzahl ein n."
+        },
+        {
+          "wrong": "Sie hat drei Tasse Tee getrunken.",
+          "correct": "Sie hat drei Tassen Tee getrunken.",
+          "note": "Nach drei heißt es Tassen."
+        },
+        {
+          "wrong": "Ich nehme ein Kilo Apfel.",
+          "correct": "Ich nehme ein Kilo Äpfel.",
+          "note": "Die Äpfel stehen hier in der Mehrzahl."
+        },
+        {
+          "wrong": "Kauf bitte ein Pfund Tomate.",
+          "correct": "Kauf bitte ein Pfund Tomaten.",
+          "note": "Tomate muss in der Mehrzahl stehen."
+        },
+        {
+          "wrong": "Das Kind möchte eine Glas Milch.",
+          "correct": "Das Kind möchte ein Glas Milch.",
+          "note": "Glas ist sächlich, also ein."
+        },
+        {
+          "wrong": "Ich hole noch ein Flasche Öl.",
+          "correct": "Ich hole noch eine Flasche Öl.",
+          "note": "Flasche ist weiblich und verlangt eine."
+        }
+      ],
+      "tagIds": [
+        "de.tag.a1",
+        "de.tag.minor",
+        "de.tag.plural",
+        "de.tag.article",
+        "de.tag.describing_things",
+        "de.tag.everyday"
+      ]
+    },
+    {
+      "id": "de.rule.moegen_with_noun",
+      "title": "Mögen mit Nomen",
+      "description": "**Warum wichtig:** Du sagst oft, was dir schmeckt oder gefällt: Essen, Musik, Menschen. Dafür braucht man ein häufiges Verb mit eigenen Formen.\n\n**Einfach erklärt:** Mit `mögen` sagst du, dass du etwas oder jemanden gut findest. Danach steht eine Person oder Sache. Schema: `ich mag + Nomen`. Beispiel: `Ich mag den Sommer.` Selbsttest: Folgt ein Ding oder eine Person? Dann `mögen`. Sonst, bei einer Tätigkeit, besser Verb mit `gern`.\n\n**Die Idee:** `mögen` drückt eine dauerhafte Vorliebe aus. Es ist kein Wunsch für jetzt. Die Formen in der Einzahl haben einen anderen Vokal als der Infinitiv.\n\n**Die Form:**\n- `ich mag`, `du magst`, `er/sie/es mag`\n- `wir mögen`, `ihr mögt`, `sie/Sie mögen`\n- `ich` und `er` haben keine Endung\n- Das Ding steht im Akkusativ: `den`, `die`, `das`, `einen`\n- Verneinung: `nicht` oder `kein`: `ich mag ihn nicht`\n- Frage: `Magst du ...?`, `Was mögen Sie?`\n\n**Wann man es benutzt:**\n- Essen und Getränke: `Kaffee`, `Fisch`\n- Menschen und Tiere: `Hunde`, `meinen Chef`\n- Themen und Dinge: `Musik`, `den Film`\n\n**Wann es NICHT passt:** `möchten` sagt, was man jetzt haben will. Test: Geht es um einen Wunsch in diesem Moment, dann `möchte`. Geht es um die Vorliebe im Allgemeinen, dann `mag`.\n\n**Typische Fehler:**\n- Regelmäßige Endungen anhängen (`ich mage`, `er magt`): Man behandelt `mögen` wie `machen`.\n- Den Umlaut in der Einzahl behalten (`du mögst`): Man geht vom Infinitiv aus.\n- Den Umlaut in der Mehrzahl weglassen (`wir magen`): Man überträgt die Einzahl.\n- Bei männlichen Wörtern `der` oder `ein` nehmen (`Ich mag der Hund`): Der Akkusativ wird vergessen.\n- `gern` statt `mögen` vor ein Nomen setzen (`Ich gern Kaffee`): Dann fehlt das Verb.\n\n**Register und Gebrauch:** In Gesprächen ist `mögen` mit Nomen sehr häufig.",
+      "llmDescription": "mögen mit Nomen: falsche Formen wie ich mage, du mögst, wir magen; Nominativ statt Akkusativ; gern ohne Verb vor Nomen.",
+      "examples": [
+        {
+          "wrong": "Ich mage den Herbst sehr.",
+          "correct": "Ich mag den Herbst sehr.",
+          "note": "Bei ich hat mag keine Endung."
+        },
+        {
+          "wrong": "Mein Sohn magt keine Tomaten.",
+          "correct": "Mein Sohn mag keine Tomaten.",
+          "note": "Die Endung t ist hier falsch."
+        },
+        {
+          "wrong": "Du mögst Katzen, oder?",
+          "correct": "Du magst Katzen, oder?",
+          "note": "In der Einzahl steht a statt ö."
+        },
+        {
+          "wrong": "Mögst du scharfes Essen?",
+          "correct": "Magst du scharfes Essen?",
+          "note": "Die du-Form heißt magst."
+        },
+        {
+          "wrong": "Wir magen diese Band.",
+          "correct": "Wir mögen diese Band.",
+          "note": "In der Mehrzahl braucht wir ein ö."
+        },
+        {
+          "wrong": "Meine Eltern magen Reisen nicht.",
+          "correct": "Meine Eltern mögen Reisen nicht.",
+          "note": "Zur Mehrzahl gehört mögen mit Umlaut."
+        },
+        {
+          "wrong": "Ich mag der Film sehr.",
+          "correct": "Ich mag den Film sehr.",
+          "note": "Film ist hier Objekt: den."
+        },
+        {
+          "wrong": "Meine Tochter mag der Zoo.",
+          "correct": "Meine Tochter mag den Zoo.",
+          "note": "Nach mag steht den, nicht der."
+        },
+        {
+          "wrong": "Ich gern dunkle Schokolade.",
+          "correct": "Ich mag dunkle Schokolade.",
+          "note": "gern ersetzt hier kein Verb."
+        },
+        {
+          "wrong": "Mein Bruder gern Hunde.",
+          "correct": "Mein Bruder mag Hunde.",
+          "note": "Es fehlt das Verb mag."
+        }
+      ],
+      "tagIds": [
+        "de.tag.a1",
+        "de.tag.minor",
+        "de.tag.verb_conjugation",
+        "de.tag.describing_things",
+        "de.tag.everyday"
+      ]
+    },
+    {
+      "id": "de.rule.place_question_words",
+      "title": "Fragen mit wo, wohin, woher",
+      "description": "**Warum wichtig:** Man fragt ständig nach Orten: nach dem Weg, nach der Heimat, nach Plänen. Das falsche Fragewort führt zu einer falschen Antwort.\n\n**Einfach erklärt:** `wo` fragt nach dem Platz, `wohin` nach dem Ziel und `woher` nach dem Start. Schema: `Fragewort + Verb + Person`. Beispiel: `Wohin fährst du?` Selbsttest: Bewegt sich etwas zu einem Ziel? Dann `wohin`. Kommt es von dort, dann `woher`. Sonst `wo`.\n\n**Die Idee:** Die Sprache unterscheidet drei Richtungen: bleiben, hingehen und herkommen. Die Teile `hin` und `her` zeigen die Richtung.\n\n**Die Form:**\n- `wo` + Verb der Lage: `sein`, `wohnen`, `stehen`, `arbeiten`\n- `wohin` + Verb der Bewegung: `gehen`, `fahren`, `legen`\n- `woher` + Herkunft: `kommen`, `haben`, `wissen`\n- Getrennt auch: `wo ... hin`, `wo ... her`\n- Verneinung: `Wo ist er nicht?`\n- Indirekt: `Ich weiß, wo er ist.`\n\n**Wann man es benutzt:**\n- Platz: Antwort mit `in`, `bei`, `zu Hause`\n- Ziel: Antwort mit `nach`, `zu`, `ins`\n- Start: Antwort mit `aus`, `von`\n\n**Wann es NICHT passt:** Fragt man nach der Zeit, benutzt man `wann`. Test: Ist die Antwort ein Ort, dann eines der drei Wörter. Ist sie eine Zeit, dann `wann`.\n\n**Typische Fehler:**\n- `wo` für die Herkunft (`Wo kommst du?`): Der Teil `her` fehlt.\n- `wo` für das Ziel (`Wo fliegt ihr?`): Der Teil `hin` fehlt.\n- `wohin` für einen festen Platz (`Wohin wohnst du?`): Man denkt, jede Ortsfrage braucht `hin`.\n- `woher` und `wohin` vertauschen (`Woher legst du das?`): Start und Ziel werden verwechselt.\n- `her` oder `hin` doppelt sagen (`Woher kommst du her?`): Der Teil steht schon im Fragewort.\n\n**Register und Gebrauch:** Gesprochen wird `wohin` oft getrennt: `wo gehst du hin`.",
+      "llmDescription": "Ortsfragewort falsch: wo statt woher oder wohin, wohin bei wohnen oder sein, woher statt wohin, doppeltes her oder hin.",
+      "examples": [
+        {
+          "wrong": "Wo kommst du eigentlich?",
+          "correct": "Woher kommst du eigentlich?",
+          "note": "Die Herkunft erfragt man mit woher."
+        },
+        {
+          "wrong": "Wo kommt dieser Wein?",
+          "correct": "Woher kommt dieser Wein?",
+          "note": "Die Herkunft des Weins erfragt woher."
+        },
+        {
+          "wrong": "Wo bringst du die Kinder?",
+          "correct": "Wohin bringst du die Kinder?",
+          "note": "Beim Ziel braucht bringst wohin."
+        },
+        {
+          "wrong": "Wo schicken Sie das Paket?",
+          "correct": "Wohin schicken Sie das Paket?",
+          "note": "Das Paket hat ein Ziel: wohin."
+        },
+        {
+          "wrong": "Wohin wohnt deine Schwester jetzt?",
+          "correct": "Wo wohnt deine Schwester jetzt?",
+          "note": "wohnen beschreibt einen Platz, also wo."
+        },
+        {
+          "wrong": "Ich weiß nicht, wohin er arbeitet.",
+          "correct": "Ich weiß nicht, wo er arbeitet.",
+          "note": "arbeitet verlangt wo statt wohin."
+        },
+        {
+          "wrong": "Woher legst du den Schlüssel immer?",
+          "correct": "Wohin legst du den Schlüssel immer?",
+          "note": "legen fragt nach dem Ziel."
+        },
+        {
+          "wrong": "Wohin stammt dieser Käse?",
+          "correct": "Woher stammt dieser Käse?",
+          "note": "stammen fragt nach dem Ursprung."
+        },
+        {
+          "wrong": "Woher kommt ihr denn her?",
+          "correct": "Woher kommt ihr denn?",
+          "note": "Das her am Ende ist doppelt."
+        },
+        {
+          "wrong": "Wohin gehst du heute Abend hin?",
+          "correct": "Wohin gehst du heute Abend?",
+          "note": "Das hin am Ende ist überflüssig."
+        }
+      ],
+      "tagIds": [
+        "de.tag.a1",
+        "de.tag.major",
+        "de.tag.adverb",
+        "de.tag.asking_questions",
+        "de.tag.everyday"
+      ]
+    },
+    {
+      "id": "de.rule.frequency_adverbs",
+      "title": "Häufigkeitswörter wie immer und nie",
+      "description": "**Warum wichtig:** Über Gewohnheiten spricht man oft: wie oft du kochst, Sport machst oder zu spät kommst. Dafür braucht man diese kleinen Wörter am richtigen Platz.\n\n**Einfach erklärt:** `immer`, `oft`, `manchmal`, `selten` und `nie` sagen, wie oft etwas passiert. Im einfachen Satz stehen sie meist nach dem Verb. Schema: `Person + Verb + oft`. Beispiel: `Er kocht oft.` Selbsttest: Steht das Wort am Satzanfang? Dann kommt direkt das Verb. Sonst steht es nach dem Verb.\n\n**Die Idee:** Das Wort gibt an, wie häufig die Handlung ist. Der Platz des Verbs bleibt dabei immer an zweiter Stelle.\n\n**Die Form:**\n- Reihe: `immer`, `meistens`, `oft`, `manchmal`, `selten`, `nie`\n- Nach dem Verb: `ich lese oft`\n- Am Anfang: Wort + Verb + Person: `manchmal koche ich`\n- Mit zweitem Verb oder Partizip: davor: `ich habe nie geraucht`\n- Frage: nach der Person: `Kommst du oft ...?`\n- Verneinung: `nie` allein genügt, ohne `nicht`\n\n**Wann man es benutzt:**\n- Gewohnheiten im Alltag\n- Antwort auf `Wie oft ...?`\n- Erfahrungen mit `nie` und `schon oft`\n\n**Wann es NICHT passt:** Für genaue Abstände sagt man `jeden Tag` oder `einmal pro Woche`. Test: Nennst du eine Zahl, dann die genaue Angabe. Schätzt du nur, dann ein Häufigkeitswort.\n\n**Typische Fehler:**\n- Das Wort zwischen Person und Verb setzen (`ich oft gehe`): Das Verb rutscht von der zweiten Stelle.\n- Nach dem Wort am Anfang die Person zuerst nennen (`Manchmal ich koche`): Das Verb muss direkt folgen.\n- In der Frage das Wort vor die Person setzen (`Gehst oft du`): Die Person folgt dem Verb.\n- Das Wort hinter das zweite Verb setzen (`gesehen nie`): Der Schluss gehört dem Verb.\n- `nie` und `nicht` zusammen benutzen (`nie nicht`): Die Verneinung wird doppelt.\n\n**Gut zu wissen:** `niemals` bedeutet `nie`, klingt aber stärker.",
+      "llmDescription": "Häufigkeitsadverb immer, oft, manchmal, selten, nie falsch gestellt: vor dem Verb, ohne Inversion, hinter Partizip oder nie mit nicht.",
+      "examples": [
+        {
+          "wrong": "Ich oft gehe zu Fuß.",
+          "correct": "Ich gehe oft zu Fuß.",
+          "note": "oft steht nach dem Verb gehe."
+        },
+        {
+          "wrong": "Mein Chef immer kommt sehr früh.",
+          "correct": "Mein Chef kommt immer sehr früh.",
+          "note": "immer steht hier vor statt nach kommt."
+        },
+        {
+          "wrong": "Manchmal wir kochen zusammen.",
+          "correct": "Manchmal kochen wir zusammen.",
+          "note": "Nach manchmal folgt sofort das Verb."
+        },
+        {
+          "wrong": "Selten er trinkt Kaffee.",
+          "correct": "Selten trinkt er Kaffee.",
+          "note": "trinkt muss vor er stehen."
+        },
+        {
+          "wrong": "Gehst oft du ins Kino?",
+          "correct": "Gehst du oft ins Kino?",
+          "note": "du steht direkt nach dem Verb."
+        },
+        {
+          "wrong": "Lest manchmal ihr die Zeitung?",
+          "correct": "Lest ihr manchmal die Zeitung?",
+          "note": "manchmal gehört hinter ihr."
+        },
+        {
+          "wrong": "Ich habe Schnee gesehen nie.",
+          "correct": "Ich habe nie Schnee gesehen.",
+          "note": "nie darf nicht hinter gesehen stehen."
+        },
+        {
+          "wrong": "Sie will Fleisch essen nie.",
+          "correct": "Sie will nie Fleisch essen.",
+          "note": "essen gehört ans Ende, nicht nie."
+        },
+        {
+          "wrong": "Ich rauche zu Hause nie nicht.",
+          "correct": "Ich rauche zu Hause nie.",
+          "note": "Nach nie ist nicht zu viel."
+        },
+        {
+          "wrong": "Er ruft mich nie nicht an.",
+          "correct": "Er ruft mich nie an.",
+          "note": "Die Verneinung nie braucht kein nicht."
+        }
+      ],
+      "tagIds": [
+        "de.tag.a1",
+        "de.tag.minor",
+        "de.tag.adverb",
+        "de.tag.word_order",
+        "de.tag.talking_about_present",
+        "de.tag.everyday"
+      ]
+    },
+    {
+      "id": "de.rule.past_sein_haben",
+      "title": "War und hatte",
+      "description": "**Warum wichtig:** Wenn du erzählst, wo du warst oder was du hattest, brauchst du diese zwei Formen. Man hört sie in fast jedem Gespräch über gestern.\n\n**Einfach erklärt:** Aus `ich bin` wird `ich war`, aus `ich habe` wird `ich hatte`. Schema: `Person + war` oder `Person + hatte`. Beispiel: `Gestern war ich krank.` Selbsttest: Würde man heute `bin` sagen? Dann früher `war`. Würde man `habe` sagen? Dann `hatte`.\n\n**Die Idee:** Für etwas, das vorbei ist, hat jedes der beiden Verben eine eigene kurze Form. Man braucht kein zweites Verb dazu.\n\n**Die Form:**\n- `ich war`, `du warst`, `er/sie/es war`\n- `wir waren`, `ihr wart`, `sie/Sie waren`\n- `ich hatte`, `du hattest`, `er/sie/es hatte`\n- `wir hatten`, `ihr hattet`, `sie/Sie hatten`\n- `ich` und `er` sind gleich\n- Verneinung: `war nicht`, `hatte kein`\n- Frage: Verb an erster Stelle: `Warst du ...?`\n\n**Wann man es benutzt:**\n- Ort und Zustand früher: `gestern`, `letzte Woche`\n- Besitz oder Gefühl früher: `Zeit`, `Hunger`, `Angst`\n- Erzählen über die Kindheit mit `damals`\n\n**Wann es NICHT passt:** Gilt etwas jetzt, braucht man `bin` oder `habe`. Test: Steht `gestern` oder `damals` im Satz, dann `war` oder `hatte`. Steht `jetzt` da, dann die Gegenwart.\n\n**Typische Fehler:**\n- Die Endung der Person vergessen (`du war`): Man benutzt die Form für `ich`.\n- Regelmäßige Formen erfinden (`habte`, `seinte`): Man folgt `machte`.\n- `war` und `hatte` vertauschen (`ich hatte müde`): Man wählt das falsche Verb.\n- Die Gegenwart mit `gestern` benutzen (`Gestern bin ich krank`): Die Zeit passt nicht.\n- `ihr` falsch bilden (`ihr waren`, `ihr hatten`): Man kopiert die Form für `wir`.\n\n**Register und Gebrauch:** Gesprochen und geschrieben gleich üblich.",
+      "llmDescription": "war und hatte für Vergangenes: du war, ihr waren, habte, seinte, hatte statt war bei Adjektiven, bin oder habe mit gestern.",
+      "examples": [
+        {
+          "wrong": "Du war gestern nicht im Büro.",
+          "correct": "Du warst gestern nicht im Büro.",
+          "note": "Bei du fehlt die Endung st."
+        },
+        {
+          "wrong": "Du hatte damals lange Haare.",
+          "correct": "Du hattest damals lange Haare.",
+          "note": "Die du-Form endet auf test."
+        },
+        {
+          "wrong": "Ich habte keine Zeit.",
+          "correct": "Ich hatte keine Zeit.",
+          "note": "habte gibt es nicht, richtig ist hatte."
+        },
+        {
+          "wrong": "Er seinte früher Koch.",
+          "correct": "Er war früher Koch.",
+          "note": "Die Vergangenheit von sein ist war."
+        },
+        {
+          "wrong": "Nach der Arbeit hatte ich sehr müde.",
+          "correct": "Nach der Arbeit war ich sehr müde.",
+          "note": "müde verlangt war, nicht hatte."
+        },
+        {
+          "wrong": "Wart ihr am Abend Hunger?",
+          "correct": "Hattet ihr am Abend Hunger?",
+          "note": "Hunger steht mit hatte."
+        },
+        {
+          "wrong": "Gestern bin ich leider krank.",
+          "correct": "Gestern war ich leider krank.",
+          "note": "Zu gestern passt war."
+        },
+        {
+          "wrong": "Letzte Woche haben wir keinen Strom.",
+          "correct": "Letzte Woche hatten wir keinen Strom.",
+          "note": "Vorbei ist vorbei: hatten statt haben."
+        },
+        {
+          "wrong": "Waren ihr auf der Party?",
+          "correct": "Wart ihr auf der Party?",
+          "note": "Zu ihr gehört die Form wart."
+        },
+        {
+          "wrong": "Ihr hatten großes Glück.",
+          "correct": "Ihr hattet großes Glück.",
+          "note": "Bei ihr steht hattet."
+        }
+      ],
+      "tagIds": [
+        "de.tag.a1",
+        "de.tag.minor",
+        "de.tag.tense",
+        "de.tag.verb_conjugation",
+        "de.tag.talking_about_past",
+        "de.tag.everyday"
+      ]
+    },
+    {
+      "id": "de.rule.impersonal_es_weather",
+      "title": "Unpersönliches es beim Wetter",
+      "description": "**Warum wichtig:** Über das Wetter spricht man oft, auch als Anfang eines Gesprächs. Diese Sätze brauchen ein kleines Wort, das man leicht vergisst.\n\n**Einfach erklärt:** Beim Wetter gibt es niemanden, der etwas tut. Trotzdem braucht der Satz ein Subjekt, und das ist `es`. Schema: `es + Verb` oder `es ist + Adjektiv`. Beispiel: `Es schneit.` Selbsttest: Tut eine Person oder ein Ding etwas? Dann nenne es. Sonst `es`.\n\n**Die Idee:** Ein deutscher Satz hat fast immer ein Subjekt. `es` füllt diesen Platz und bedeutet selbst nichts.\n\n**Die Form:**\n- Wetterverb: `es regnet`, `es schneit`, `es donnert`\n- `es ist` + Adjektiv: `es ist kalt`, `es ist sonnig`\n- Veränderung: `es wird dunkel`\n- Am Anfang: `es regnet`\n- Nach einer Zeitangabe: `heute regnet es`\n- Verneinung: `es regnet nicht`\n- Frage: `Schneit es?`\n\n**Wann man es benutzt:**\n- Regen, Schnee, Wind\n- Temperatur: `warm`, `kalt`, `heiß`\n- Licht: `hell`, `dunkel`\n\n**Wann es NICHT passt:** Nennt man ein Ding als Subjekt, fällt `es` weg: `die Sonne scheint`. Test: Steht schon ein Nomen als Subjekt da? Dann kein `es`.\n\n**Typische Fehler:**\n- `es` am Anfang weglassen (`Heute ist kalt` ohne `es`): Der Satz hat kein Subjekt.\n- `es` in der Frage weglassen (`Regnet heute?`): Man denkt, das Verb reicht.\n- `er` statt `es` nehmen (`Er regnet`): Man denkt an `der Regen`.\n- `ist` vor ein Wetterverb setzen (`es ist regnet`): Zwei Verbformen stehen nebeneinander.\n- `macht` statt `ist` sagen (`es macht kalt`): Das Verb passt nicht zu dieser Wendung.",
+      "llmDescription": "Wettersätze ohne es, mit er statt es, es ist regnet oder es macht kalt; Verben regnet, schneit, Adjektive kalt, warm, dunkel.",
+      "examples": [
+        {
+          "wrong": "Heute ist sehr kalt.",
+          "correct": "Heute ist es sehr kalt.",
+          "note": "Nach ist fehlt das Subjekt es."
+        },
+        {
+          "wrong": "Im Winter schneit oft.",
+          "correct": "Im Winter schneit es oft.",
+          "note": "Hinter schneit fehlt es."
+        },
+        {
+          "wrong": "Regnet bei euch auch?",
+          "correct": "Regnet es bei euch auch?",
+          "note": "Auch die Frage braucht es."
+        },
+        {
+          "wrong": "Wird jetzt schon dunkel?",
+          "correct": "Wird es jetzt schon dunkel?",
+          "note": "Zwischen Wird und jetzt fehlt es."
+        },
+        {
+          "wrong": "Er regnet seit dem Morgen.",
+          "correct": "Es regnet seit dem Morgen.",
+          "note": "Beim Wetter steht es, nicht er."
+        },
+        {
+          "wrong": "Gestern hat er stark geschneit.",
+          "correct": "Gestern hat es stark geschneit.",
+          "note": "Statt er gehört hier es hin."
+        },
+        {
+          "wrong": "Es ist regnet schon wieder.",
+          "correct": "Es regnet schon wieder.",
+          "note": "Das Wort ist ist zu viel."
+        },
+        {
+          "wrong": "Morgen ist es schneit vielleicht.",
+          "correct": "Morgen schneit es vielleicht.",
+          "note": "schneit braucht kein zusätzliches ist."
+        },
+        {
+          "wrong": "Draußen macht es heute kalt.",
+          "correct": "Draußen ist es heute kalt.",
+          "note": "Vor kalt passt ist statt macht."
+        },
+        {
+          "wrong": "Im Juli macht es hier heiß.",
+          "correct": "Im Juli ist es hier heiß.",
+          "note": "heiß verlangt ist, nicht macht."
+        }
+      ],
+      "tagIds": [
+        "de.tag.a1",
+        "de.tag.minor",
+        "de.tag.pronoun",
+        "de.tag.talking_about_present",
+        "de.tag.sentence_building",
+        "de.tag.everyday"
+      ]
+    },
+    {
+      "id": "de.rule.how_are_you",
+      "title": "Wie geht es dir?",
+      "description": "**Warum wichtig:** Diese Frage hört man bei fast jeder Begrüßung. Man muss sie stellen und auch beantworten können.\n\n**Einfach erklärt:** Man fragt mit `gehen`, und die Person steht im Dativ. Das Wort `es` bleibt immer dabei. Schema: `Wie geht es + Person (Dativ)?` Beispiel: `Wie geht es dir?` Selbsttest: Fragst du, wie sich jemand fühlt? Dann `es geht` mit Dativ. Sonst, beim Laufen, ist die Person das Subjekt.\n\n**Die Idee:** Nicht die Person geht, sondern `es` geht ihr gut oder schlecht. Darum richtet sich das Verb nach `es` und nicht nach der Person.\n\n**Die Form:**\n- Frage: `Wie geht es` + Person im Dativ\n- Fürwörter: `mir`, `dir`, `ihm`, `ihr`, `uns`, `euch`, `ihnen`\n- Höflich: `Ihnen`\n- Namen und Nomen: `deinem Vater`, `deiner Mutter`, `den Kindern`\n- Antwort: `Mir geht es gut.` oder kurz `Gut, danke.`\n- Das Verb bleibt `geht`\n- Verneinung: `Mir geht es nicht gut.`\n- Kurzform: `geht's`\n\n**Wann man es benutzt:**\n- Begrüßung: nach `Hallo` oder `Guten Tag`\n- Nachfragen nach Krankheit oder Stress\n- Fragen nach anderen Menschen: `Wie geht es ...?`\n\n**Wann es NICHT passt:** Nach dem Namen oder dem Beruf fragt man mit `sein` oder `heißen`. Test: Geht es um das Befinden, dann `Wie geht es`. Geht es um Eigenschaften, dann `Wie ist`.\n\n**Typische Fehler:**\n- Die Person im Nominativ oder Akkusativ nennen (`es du`, `es dich`): Man denkt, die Person geht.\n- Das Wort `es` weglassen (`Mir geht gut`): Das Subjekt fehlt.\n- Das Verb an die Person anpassen (`Wie gehst es dir`): Das Subjekt ist `es`.\n- Mit `ich gehe` antworten (`Ich gehe gut`): Das spricht vom Laufen.\n- Bei Nomen den Dativ vergessen (`Wie geht es deine Mutter`): Auch Nomen brauchen ihn.\n\n**Register und Gebrauch:** `dir` und `euch` sind vertraut, `Ihnen` ist höflich.",
+      "llmDescription": "Frage und Antwort zum Befinden mit es geht plus Dativ: es du, es dich, fehlendes es, gehst statt geht, ich gehe gut.",
+      "examples": [
+        {
+          "wrong": "Wie geht es du heute?",
+          "correct": "Wie geht es dir heute?",
+          "note": "Die Person steht im Dativ: dir."
+        },
+        {
+          "wrong": "Guten Tag, wie geht es Sie?",
+          "correct": "Guten Tag, wie geht es Ihnen?",
+          "note": "Höflich heißt der Dativ Ihnen."
+        },
+        {
+          "wrong": "Danke, mir geht sehr gut.",
+          "correct": "Danke, mir geht es sehr gut.",
+          "note": "Nach geht fehlt es."
+        },
+        {
+          "wrong": "Wie geht dir denn so?",
+          "correct": "Wie geht es dir denn so?",
+          "note": "Die Frage braucht das Subjekt es."
+        },
+        {
+          "wrong": "Hallo Tom, wie gehst es dir?",
+          "correct": "Hallo Tom, wie geht es dir?",
+          "note": "Zu es gehört geht, nicht gehst."
+        },
+        {
+          "wrong": "Wie gehen es euch beiden?",
+          "correct": "Wie geht es euch beiden?",
+          "note": "Das Verb bleibt wegen es geht."
+        },
+        {
+          "wrong": "Danke, ich gehe heute gut.",
+          "correct": "Danke, mir geht es heute gut.",
+          "note": "Das Befinden sagt man mit mir geht es."
+        },
+        {
+          "wrong": "Danke, wir gehen heute sehr gut.",
+          "correct": "Danke, uns geht es heute sehr gut.",
+          "note": "Das Befinden heißt uns geht es."
+        },
+        {
+          "wrong": "Wie geht es deine Mutter?",
+          "correct": "Wie geht es deiner Mutter?",
+          "note": "Mutter braucht den Dativ deiner."
+        },
+        {
+          "wrong": "Wie geht es dein Bruder?",
+          "correct": "Wie geht es deinem Bruder?",
+          "note": "Bruder steht im Dativ: deinem."
+        }
+      ],
+      "tagIds": [
+        "de.tag.a1",
+        "de.tag.minor",
+        "de.tag.case",
+        "de.tag.pronoun",
+        "de.tag.asking_questions",
         "de.tag.everyday"
       ]
     },
@@ -2714,6 +3442,531 @@
         "de.tag.word_order",
         "de.tag.talking_about_future",
         "de.tag.common"
+      ]
+    },
+    {
+      "id": "de.rule.demonstrative_dieser",
+      "title": "Das Zeigewort dieser",
+      "description": "**Warum wichtig:** Im Geschäft oder auf Fotos willst du genau zeigen, was du meinst. Ohne das passende Wort bleibt unklar, welches Ding gemeint ist.\n\n**Einfach erklärt:** `dieser` zeigt auf etwas Bestimmtes. Seine Endung ist fast wie beim Artikel `der`, `die`, `das`. Schema: `dies + Endung + Nomen`. Beispiel: `Dieser Stuhl ist bequem.` Selbsttest: Welchen Artikel hätte das Nomen hier? Dann nimm dessen Endung. Sonst prüfe Geschlecht und Fall.\n\n**Die Idee:** Mit `dieser` hebt man ein Ding oder eine Person hervor. Es ersetzt den Artikel und zeigt zugleich Geschlecht, Zahl und Fall.\n\n**Die Form:**\n- Nominativ: `dieser` (männlich), `diese` (weiblich), `dieses` (sächlich), `diese` (Mehrzahl)\n- Akkusativ: nur männlich anders: `diesen`\n- Dativ: `diesem`, `dieser`, `diesem`, `diesen`\n- In der Dativ-Mehrzahl bekommt das Nomen `-n`\n- Kein Artikel davor oder danach\n- Verneinung: `nicht diesen Zug`\n- Frage: `Kennst du diesen Mann?`\n\n**Wann man es benutzt:**\n- Etwas in der Nähe zeigen\n- Zeit, die jetzt läuft: `diese Woche`, `dieses Jahr`\n- Auswahl zwischen mehreren Dingen\n\n**Wann es NICHT passt:** `der`, `die`, `das` reichen, wenn man nichts besonders zeigt. Test: Könnte man mit dem Finger darauf zeigen oder `genau das` sagen? Dann `dieser`.\n\n**Typische Fehler:**\n- Die Endung weglassen (`dies Mann`): Man behandelt das Wort wie ein festes Wort.\n- Beim Geschlecht irren (`diese Buch`): Der Artikel des Nomens ist unsicher.\n- Im Akkusativ männlich `dieser` lassen (`Ich kenne dieser Mann`): Man vergisst, dass sich die Form hier ändert.\n- Im Dativ die falsche Endung nehmen (`in diese Haus`): Der Fall wird vergessen.\n- Zusätzlich einen Artikel setzen (`die diese Frau`): Zwei Zeigewörter sind zu viel.\n\n**Gut zu wissen:** `dies` steht allein am Anfang: `Dies ist ...`.",
+      "llmDescription": "dieser, diese, dieses mit falscher Endung nach Geschlecht oder Fall (dies Mann, diese Buch, dieser statt diesen) oder mit zusätzlichem Artikel.",
+      "examples": [
+        {
+          "wrong": "Dies Mann arbeitet bei uns.",
+          "correct": "Dieser Mann arbeitet bei uns.",
+          "note": "Vor Mann braucht dies die Endung er."
+        },
+        {
+          "wrong": "Dies Wohnung gefällt mir nicht.",
+          "correct": "Diese Wohnung gefällt mir nicht.",
+          "note": "Zu Wohnung gehört diese."
+        },
+        {
+          "wrong": "Diese Buch ist sehr spannend.",
+          "correct": "Dieses Buch ist sehr spannend.",
+          "note": "Buch ist sächlich: dieses."
+        },
+        {
+          "wrong": "Wann beginnt dieser Spiel?",
+          "correct": "Wann beginnt dieses Spiel?",
+          "note": "Spiel verlangt dieses statt dieser."
+        },
+        {
+          "wrong": "Ich kenne dieser Film nicht.",
+          "correct": "Ich kenne diesen Film nicht.",
+          "note": "Als Objekt heißt es diesen."
+        },
+        {
+          "wrong": "Nimm bitte dieser Schlüssel mit.",
+          "correct": "Nimm bitte diesen Schlüssel mit.",
+          "note": "Schlüssel ist hier Objekt: diesen."
+        },
+        {
+          "wrong": "In diese Haus wohnt niemand.",
+          "correct": "In diesem Haus wohnt niemand.",
+          "note": "Nach in mit Ort steht diesem."
+        },
+        {
+          "wrong": "Wir fahren mit diese Bahn.",
+          "correct": "Wir fahren mit dieser Bahn.",
+          "note": "mit verlangt den Dativ dieser."
+        },
+        {
+          "wrong": "Die diese Tasche ist zu teuer.",
+          "correct": "Diese Tasche ist zu teuer.",
+          "note": "Das Die vor Diese ist zu viel."
+        },
+        {
+          "wrong": "Gefällt dir diese die Farbe?",
+          "correct": "Gefällt dir diese Farbe?",
+          "note": "Nach diese ist die überflüssig."
+        }
+      ],
+      "tagIds": [
+        "de.tag.a2",
+        "de.tag.minor",
+        "de.tag.article",
+        "de.tag.case",
+        "de.tag.describing_things",
+        "de.tag.everyday"
+      ]
+    },
+    {
+      "id": "de.rule.jeder_alle",
+      "title": "Jeder und alle",
+      "description": "**Warum wichtig:** Über Gewohnheiten und Gruppen sprichst du oft mit `jeder` und `alle`. Die beiden sehen ähnlich aus, verlangen aber verschiedene Formen.\n\n**Einfach erklärt:** `jeder` meint die Dinge einzeln und steht in der Einzahl. `alle` meint die ganze Gruppe und steht in der Mehrzahl. Schema: `jeder + Einzahl` oder `alle + Mehrzahl`. Beispiel: `Jeder Gast bekommt Kuchen.` Selbsttest: Steht das Nomen in der Einzahl? Dann `jeder`. Sonst `alle`.\n\n**Die Idee:** Beide sagen, dass niemand fehlt. `jeder` schaut auf einen nach dem anderen, `alle` auf alle zusammen.\n\n**Die Form:**\n- `jeder` (männlich), `jede` (weiblich), `jedes` (sächlich)\n- Akkusativ männlich: `jeden`\n- Dativ: `jedem`, `jeder`, `jedem`\n- `alle` für die Mehrzahl, Dativ: `allen`\n- Verb: nach `jeder` Einzahl, nach `alle` Mehrzahl\n- Verneinung: `nicht alle`, `nicht jeder`\n- Frage: `Hat jeder ...?`, `Sind alle ...?`\n\n**Wann man es benutzt:**\n- Regelmäßige Zeit: `jeden Tag`, `jede Woche`\n- Gruppen: `alle Kinder`, `alle Freunde`\n- Allgemeine Aussagen: `jeder weiß das`\n\n**Wann es NICHT passt:** `ganz` meint ein einziges Ding von Anfang bis Ende. Test: Sind es mehrere Stücke, dann `alle` oder `jeder`. Ist es eines, dann `ganz`.\n\n**Typische Fehler:**\n- `jeder` mit Mehrzahl verbinden (`jede Tage`): Man denkt an viele Tage.\n- `alle` mit Einzahl verbinden (`alle Tag`): Die Mehrzahl des Nomens fehlt.\n- Die Endung nicht an das Geschlecht anpassen (`jeder Woche`): Man nimmt immer `jeder`.\n- Nach `jeder` die Mehrzahl im Verb (`jeder haben`): Man denkt an die Gruppe.\n- Nach `alle` die Einzahl im Verb (`alle ist`): Man denkt an ein Ganzes.\n\n**Gut zu wissen:** `alles` steht allein und meint Sachen: `alles gut`.",
+      "llmDescription": "jeder und alle verwechselt: jede Tage, alle Tag, falsche Endung wie jeder Woche, jeder haben, alle ist.",
+      "examples": [
+        {
+          "wrong": "Ich laufe jede Tage im Park.",
+          "correct": "Ich laufe jeden Tag im Park.",
+          "note": "jeden steht mit der Einzahl Tag."
+        },
+        {
+          "wrong": "Jeder Studenten hat einen Ausweis.",
+          "correct": "Jeder Student hat einen Ausweis.",
+          "note": "Nach Jeder steht die Einzahl Student."
+        },
+        {
+          "wrong": "Er arbeitet fast alle Tag.",
+          "correct": "Er arbeitet fast alle Tage.",
+          "note": "Nach alle steht die Mehrzahl Tage."
+        },
+        {
+          "wrong": "Alle Kind spielen im Hof.",
+          "correct": "Alle Kinder spielen im Hof.",
+          "note": "Alle verlangt die Mehrzahl Kinder."
+        },
+        {
+          "wrong": "Jeder Woche besuchen wir Oma.",
+          "correct": "Jede Woche besuchen wir Oma.",
+          "note": "Woche ist weiblich: jede."
+        },
+        {
+          "wrong": "Ich lerne neue Wörter jede Abend.",
+          "correct": "Ich lerne neue Wörter jeden Abend.",
+          "note": "Abend ist männlich, also jeden."
+        },
+        {
+          "wrong": "Jeder haben eine eigene Meinung.",
+          "correct": "Jeder hat eine eigene Meinung.",
+          "note": "Nach Jeder steht hat."
+        },
+        {
+          "wrong": "Kommen jeder heute Abend?",
+          "correct": "Kommt jeder heute Abend?",
+          "note": "jeder braucht das Verb in der Einzahl."
+        },
+        {
+          "wrong": "Alle ist schon nach Hause gegangen.",
+          "correct": "Alle sind schon nach Hause gegangen.",
+          "note": "Alle braucht sind statt ist."
+        },
+        {
+          "wrong": "Warum wartet alle vor der Tür?",
+          "correct": "Warum warten alle vor der Tür?",
+          "note": "Zu alle gehört warten."
+        }
+      ],
+      "tagIds": [
+        "de.tag.a2",
+        "de.tag.minor",
+        "de.tag.pronoun",
+        "de.tag.plural",
+        "de.tag.describing_things",
+        "de.tag.everyday"
+      ]
+    },
+    {
+      "id": "de.rule.ordinal_dates",
+      "title": "Ordnungszahlen beim Datum",
+      "description": "**Warum wichtig:** Für Geburtstage, Termine und Reisen nennst du ständig ein Datum. Dafür braucht man eine besondere Zahlform.\n\n**Einfach erklärt:** Beim Datum sagt man nicht `drei`, sondern `dritte`. Nach `am` endet die Zahl auf `-n`. Schema: `der + Zahl-te` oder `am + Zahl-ten`. Beispiel: `Heute ist der fünfte Mai.` Selbsttest: Steht `am` davor? Dann `-ten` oder `-sten`. Sonst, nach `der`, `-te` oder `-ste`.\n\n**Die Idee:** Ordnungszahlen sagen, an welcher Stelle etwas kommt. Beim Datum ist das der Platz des Tages im Monat.\n\n**Die Form:**\n- 2 bis 19: Zahl + `-te`: `vierte`, `zwölfte`\n- Ab 20: Zahl + `-ste`: `zwanzigste`\n- Sonderformen: `erste`, `dritte`, `siebte`, `achte`\n- Nach `der`: `der vierte Juni`\n- Nach `am`: `am vierten Juni`\n- In Ziffern mit Punkt: `4. Juni`\n- Verneinung: `nicht am ersten`\n- Frage: `Der Wievielte ist heute?`\n\n**Wann man es benutzt:**\n- Datum: `heute ist`, `am`\n- Geburtstag und Termine\n- Reihenfolge: `zum ersten Mal`\n\n**Wann es NICHT passt:** Für die Menge braucht man die Grundzahl: `drei Tage`. Test: Fragt man `wie viele`, dann die Grundzahl. Fragt man `welcher`, dann die Ordnungszahl.\n\n**Typische Fehler:**\n- Die Grundzahl nehmen (`am drei Mai`): Man liest die Ziffer.\n- Nach `am` die Endung `-te` lassen (`am fünfte`): Nach `am` fehlt das `-n`.\n- Nach `der` die Endung `-ten` setzen (`der fünften`): Man übernimmt die Form von `am`.\n- Regelmäßige Sonderformen bilden (`dreite`, `einste`): Man folgt dem Muster.\n- Ab 20 `-te` statt `-ste` nehmen (`zwanzigte`): Die Grenze wird vergessen.\n\n**Gut zu wissen:** Auch `siebente` ist richtig, `siebte` ist häufiger.",
+      "llmDescription": "Datum mit falscher Ordnungszahl: Grundzahl nach am, -te und -ten vertauscht, dreite, einste, zwanzigte.",
+      "examples": [
+        {
+          "wrong": "Ich habe am drei Mai Geburtstag.",
+          "correct": "Ich habe am dritten Mai Geburtstag.",
+          "note": "Beim Datum braucht man dritten."
+        },
+        {
+          "wrong": "Das Konzert ist am zwölf Juni.",
+          "correct": "Das Konzert ist am zwölften Juni.",
+          "note": "Nach am steht die Ordnungszahl zwölften."
+        },
+        {
+          "wrong": "Wir fliegen am fünfte August.",
+          "correct": "Wir fliegen am fünften August.",
+          "note": "Nach am endet die Zahl auf n."
+        },
+        {
+          "wrong": "Heute ist der vierten April.",
+          "correct": "Heute ist der vierte April.",
+          "note": "Nach der steht vierte ohne n."
+        },
+        {
+          "wrong": "Morgen ist der zehnten März.",
+          "correct": "Morgen ist der zehnte März.",
+          "note": "der verlangt zehnte statt zehnten."
+        },
+        {
+          "wrong": "Er kommt am dreiten Juli.",
+          "correct": "Er kommt am dritten Juli.",
+          "note": "Die Form zu drei heißt dritten."
+        },
+        {
+          "wrong": "Die Schule beginnt am einsten September.",
+          "correct": "Die Schule beginnt am ersten September.",
+          "note": "Zu eins gehört die Sonderform ersten."
+        },
+        {
+          "wrong": "Das Fest beginnt am zehnte Juli.",
+          "correct": "Das Fest beginnt am zehnten Juli.",
+          "note": "zehnte braucht nach am ein n."
+        },
+        {
+          "wrong": "Ist der Termin am zwanzigten Mai?",
+          "correct": "Ist der Termin am zwanzigsten Mai?",
+          "note": "Ab zwanzig endet die Zahl auf sten."
+        },
+        {
+          "wrong": "Heute ist der einundzwanzigte Juni.",
+          "correct": "Heute ist der einundzwanzigste Juni.",
+          "note": "Bei dieser Zahl braucht man ste."
+        }
+      ],
+      "tagIds": [
+        "de.tag.a2",
+        "de.tag.minor",
+        "de.tag.numeral",
+        "de.tag.describing_things",
+        "de.tag.common"
+      ]
+    },
+    {
+      "id": "de.rule.vor_time_ago",
+      "title": "Vor mit Zeitspanne",
+      "description": "**Warum wichtig:** Wenn du erzählst, wann etwas passiert ist, sagst du oft, wie lange es her ist. Ohne diese Form versteht man den Zeitpunkt nicht.\n\n**Einfach erklärt:** `vor` und eine Zeitdauer zeigen zurück in die Vergangenheit. `vor` steht zuerst, die Dauer im Dativ danach. Schema: `vor + Dativ`. Beispiel: `Sie kam vor einer Stunde.` Selbsttest: Ist die Handlung vorbei? Dann `vor` mit Vergangenheit. Sonst, wenn sie noch läuft, `seit`.\n\n**Die Idee:** Man misst vom jetzigen Moment zurück. Die Dauer sagt, wie weit das Ereignis entfernt liegt.\n\n**Die Form:**\n- `vor` + Zeitdauer im Dativ: `vor einem Jahr`\n- männlich und sächlich: `einem`\n- weiblich: `einer`\n- Mehrzahl: Nomen mit `-n`: `vor drei Tagen`, `vor zwei Jahren`\n- Verb in der Vergangenheit: Perfekt oder `war`\n- Verneinung: `nicht vor einer Woche`\n- Frage: `Vor wie vielen Tagen ...?`\n\n**Wann man es benutzt:**\n- Erzählen, wann etwas war\n- Mit `gerade`, `schon`, `erst`\n- Fragen nach dem Zeitpunkt mit `wann`\n\n**Wann es NICHT passt:** `seit` nennt etwas, das bis jetzt dauert. Test: Ist es abgeschlossen, dann `vor`. Geht es noch weiter, dann `seit`.\n\n**Typische Fehler:**\n- Den Akkusativ nach `vor` nehmen (`vor eine Woche`): Man denkt an die Dauer als Objekt.\n- Das `-n` in der Mehrzahl vergessen (`vor zwei Jahre`): Die Dativ-Endung fehlt.\n- `vor` hinter die Dauer setzen (`zwei Jahre vor`): Die Stellung ist umgekehrt.\n- `vor` und `her` doppelt benutzen (`vor zwei Tagen her`): Beide sagen dasselbe.\n- Das Verb in der Gegenwart lassen (`Ich ziehe vor einem Jahr um`): Die Handlung ist vorbei.\n\n**Gut zu wissen:** Statt `vor zwei Tagen` sagt man auch `vorgestern`.",
+      "llmDescription": "vor plus Zeitspanne für Vergangenes: Akkusativ (vor eine Woche), fehlendes -n, nachgestelltes vor, vor ... her, Verb im Präsens.",
+      "examples": [
+        {
+          "wrong": "Ich habe ihn vor eine Woche getroffen.",
+          "correct": "Ich habe ihn vor einer Woche getroffen.",
+          "note": "Nach vor steht der Dativ einer."
+        },
+        {
+          "wrong": "Er ist vor einen Monat umgezogen.",
+          "correct": "Er ist vor einem Monat umgezogen.",
+          "note": "Monat braucht einem statt einen."
+        },
+        {
+          "wrong": "Wir waren vor zwei Jahre in Rom.",
+          "correct": "Wir waren vor zwei Jahren in Rom.",
+          "note": "Jahre braucht im Dativ ein n."
+        },
+        {
+          "wrong": "Sie hat vor drei Tage angerufen.",
+          "correct": "Sie hat vor drei Tagen angerufen.",
+          "note": "Bei Tage fehlt das n."
+        },
+        {
+          "wrong": "Das Paket kam zwei Stunden vor an.",
+          "correct": "Das Paket kam vor zwei Stunden an.",
+          "note": "vor steht vor der Zeitdauer."
+        },
+        {
+          "wrong": "Ich habe fünf Minuten vor gegessen.",
+          "correct": "Ich habe vor fünf Minuten gegessen.",
+          "note": "Das vor muss an den Anfang der Gruppe."
+        },
+        {
+          "wrong": "Er war vor zwei Stunden her hier.",
+          "correct": "Er war vor zwei Stunden hier.",
+          "note": "her ist neben vor überflüssig."
+        },
+        {
+          "wrong": "Hast du sie vor einem Jahr her gesehen?",
+          "correct": "Hast du sie vor einem Jahr gesehen?",
+          "note": "Nach Jahr ist her zu viel."
+        },
+        {
+          "wrong": "Ich lerne ihn vor einem Jahr kennen.",
+          "correct": "Ich habe ihn vor einem Jahr kennengelernt.",
+          "note": "Vorbei: Perfekt statt Gegenwart."
+        },
+        {
+          "wrong": "Vor einer Stunde bin ich müde.",
+          "correct": "Vor einer Stunde war ich müde.",
+          "note": "Zum Vergangenen gehört war."
+        }
+      ],
+      "tagIds": [
+        "de.tag.a2",
+        "de.tag.minor",
+        "de.tag.preposition",
+        "de.tag.case",
+        "de.tag.talking_about_past",
+        "de.tag.everyday"
+      ]
+    },
+    {
+      "id": "de.rule.dative_accusative_verbs",
+      "title": "Fälle bei geben und schenken",
+      "description": "**Warum wichtig:** Geben, schenken, zeigen: oft bekommt eine Person eine Sache. Verwechselt man die Fälle, weiß niemand, wer was bekommt.\n\n**Einfach erklärt:** Die Person, die etwas bekommt, steht im Dativ. Die Sache steht im Akkusativ. Schema: `Verb + Person (Dativ) + Sache (Akkusativ)`. Beispiel: `Ich schenke dem Kind einen Ball.` Selbsttest: Fragt man `wem`? Dann Dativ. Fragt man `was`? Dann Akkusativ.\n\n**Die Idee:** Ein Verb wie `geben` braucht zwei Ergänzungen: einen Empfänger und eine Sache. Der Fall zeigt, wer was ist.\n\n**Die Form:**\n- Typische Verben: `geben`, `schenken`, `zeigen`, `schicken`, `bringen`, `erklären`, `leihen`\n- Person im Dativ: `dem`, `der`, `dem`, Mehrzahl `den` + `-n`\n- Fürwörter: `mir`, `dir`, `ihm`, `ihr`, `uns`, `euch`, `ihnen`\n- Sache im Akkusativ: `den`, `die`, `das`\n- Kein `an` oder `zu` vor der Person nötig\n- Verneinung: `nicht` oder `kein`\n- Frage: `Wem gibst du ...?`, `Was gibst du ...?`\n\n**Wann man es benutzt:**\n- Geben und Schenken\n- Zeigen und Erklären\n- Schicken, Bringen, Leihen\n\n**Wann es NICHT passt:** Verben wie `helfen` haben nur eine Person im Dativ, das ist eine andere Regel. Auch die Reihenfolge der beiden Teile wird hier nicht geübt. Test: Hat das Verb Empfänger und Sache zugleich? Dann gilt diese Regel.\n\n**Typische Fehler:**\n- Die Person in den Akkusativ setzen (`Ich gebe dich`): Man denkt an ein direktes Objekt.\n- Die Sache in den Dativ setzen (`einem Buch`): Die Fälle werden vertauscht.\n- `zu` vor die Person setzen (`zu meinem Bruder`): Man ersetzt den Dativ durch eine Präposition.\n- Die Person im Nominativ lassen (`der Mann`): Der Dativ wird nicht gebildet.\n- Bei der Mehrzahl das `-n` weglassen (`den Kinder`): Der Dativ Plural braucht es.\n\n**Gut zu wissen:** Bei `schicken` und `bringen` nennt `zu` oft nur das Ziel.",
+      "llmDescription": "Falscher Fall bei zwei Objekten mit geben, schenken, zeigen, erklären, leihen: Empfänger im Akkusativ oder Nominativ, Sache im Dativ, zu plus Empfänger.",
+      "examples": [
+        {
+          "wrong": "Ich gebe dich meine Nummer.",
+          "correct": "Ich gebe dir meine Nummer.",
+          "note": "Der Empfänger steht im Dativ dir."
+        },
+        {
+          "wrong": "Kannst du mich das Salz geben?",
+          "correct": "Kannst du mir das Salz geben?",
+          "note": "Die Person braucht mir, nicht mich."
+        },
+        {
+          "wrong": "Er schenkt seiner Frau einem Ring.",
+          "correct": "Er schenkt seiner Frau einen Ring.",
+          "note": "Der Ring steht im Akkusativ."
+        },
+        {
+          "wrong": "Sie zeigt uns dem Weg.",
+          "correct": "Sie zeigt uns den Weg.",
+          "note": "Weg ist die Sache: den."
+        },
+        {
+          "wrong": "Ich schenke zu meinem Bruder ein Buch.",
+          "correct": "Ich schenke meinem Bruder ein Buch.",
+          "note": "Die Person steht ohne zu im Dativ."
+        },
+        {
+          "wrong": "Die Lehrerin erklärt zu uns die Regel.",
+          "correct": "Die Lehrerin erklärt uns die Regel.",
+          "note": "erklären braucht uns statt zu uns."
+        },
+        {
+          "wrong": "Wir schicken der Chef die Rechnung.",
+          "correct": "Wir schicken dem Chef die Rechnung.",
+          "note": "Der Empfänger Chef braucht dem."
+        },
+        {
+          "wrong": "Ich leihe der Mann mein Fahrrad.",
+          "correct": "Ich leihe dem Mann mein Fahrrad.",
+          "note": "Der Empfänger heißt dem Mann."
+        },
+        {
+          "wrong": "Oma erzählt den Kinder eine Geschichte.",
+          "correct": "Oma erzählt den Kindern eine Geschichte.",
+          "note": "Kindern braucht im Dativ ein n."
+        },
+        {
+          "wrong": "Er schreibt seinen Freunde eine Karte.",
+          "correct": "Er schreibt seinen Freunden eine Karte.",
+          "note": "Freunden fehlt das n."
+        }
+      ],
+      "tagIds": [
+        "de.tag.a2",
+        "de.tag.major",
+        "de.tag.case",
+        "de.tag.sentence_building",
+        "de.tag.everyday"
+      ]
+    },
+    {
+      "id": "de.rule.something_nobody_pronouns",
+      "title": "Etwas, nichts, jemand, niemand",
+      "description": "**Warum wichtig:** Oft weiß man nicht genau, wer oder was gemeint ist. Oder man will sagen, dass gar nichts da ist. Dafür braucht man vier kleine Wörter.\n\n**Einfach erklärt:** `etwas` und `nichts` stehen für Sachen, `jemand` und `niemand` für Personen. `nichts` und `niemand` verneinen schon allein. Schema: `Wort + Verb in der Einzahl`. Beispiel: `Niemand ist zu Hause.` Selbsttest: Geht es um eine Person? Dann `jemand` oder `niemand`. Sonst `etwas` oder `nichts`.\n\n**Die Idee:** Die Wörter vertreten ein unbekanntes Ding oder eine unbekannte Person. Die verneinten Wörter sagen: gar keines.\n\n**Die Form:**\n- Sache: `etwas`, verneint `nichts`\n- Person: `jemand`, verneint `niemand`\n- Verb in der Einzahl: `jemand ist`, `niemand weiß`\n- Kein Artikel davor\n- Verneinung steckt in `nichts` und `niemand`: kein `nicht` oder `kein` dazu\n- Frage: `Ist da jemand?`, `Hast du etwas?`\n- Akkusativ und Dativ: oft ohne Endung, auch `jemanden`, `jemandem`\n\n**Wann man es benutzt:**\n- Unbekannte Person: `jemand klingelt`\n- Unbekannte Sache: `etwas essen`\n- Völlig verneint: `niemand`, `nichts`\n\n**Wann es NICHT passt:** Meint man eine bekannte Person oder Sache, benutzt man `er`, `sie`, `es`. Test: Ist klar, wer gemeint ist, dann `er` oder `sie`. Sonst `jemand`.\n\n**Typische Fehler:**\n- `nichts` oder `niemand` mit `nicht` verbinden (`nicht niemand`): Die Verneinung wird doppelt.\n- `nicht jemand` statt `niemand` sagen: Das Deutsche hat dafür ein eigenes Wort.\n- `nicht etwas` statt `nichts` am Anfang sagen: Ebenso fehlt das eigene Wort.\n- Das Verb in die Mehrzahl setzen (`niemand sind`): Man denkt an viele Menschen.\n- `etwas` für eine Person nehmen (`etwas, der hilft`): Sache und Person werden verwechselt.\n\n**Gut zu wissen:** `irgendjemand` betont, dass die Person völlig unbekannt ist.",
+      "llmDescription": "etwas, nichts, jemand, niemand: doppelte Verneinung mit nicht, nicht jemand oder nicht etwas, Verb im Plural, etwas für Personen.",
+      "examples": [
+        {
+          "wrong": "Ich habe nicht nichts gehört.",
+          "correct": "Ich habe nichts gehört.",
+          "note": "nichts verneint allein, nicht ist zu viel."
+        },
+        {
+          "wrong": "Hier kennt mich nicht niemand.",
+          "correct": "Hier kennt mich niemand.",
+          "note": "Neben niemand steht kein nicht."
+        },
+        {
+          "wrong": "Nicht jemand ist heute gekommen.",
+          "correct": "Niemand ist heute gekommen.",
+          "note": "Zusammen heißt es niemand."
+        },
+        {
+          "wrong": "Ich kenne hier nicht jemanden.",
+          "correct": "Ich kenne hier niemanden.",
+          "note": "Statt nicht jemanden passt niemanden."
+        },
+        {
+          "wrong": "Nicht etwas ist gestern passiert.",
+          "correct": "Nichts ist gestern passiert.",
+          "note": "Am Anfang braucht man Nichts."
+        },
+        {
+          "wrong": "Nicht etwas funktioniert heute richtig.",
+          "correct": "Nichts funktioniert heute richtig.",
+          "note": "Die zwei Wörter werden zu Nichts."
+        },
+        {
+          "wrong": "Niemand sind heute im Büro.",
+          "correct": "Niemand ist heute im Büro.",
+          "note": "Niemand hat das Verb in der Einzahl."
+        },
+        {
+          "wrong": "Haben jemand meine Brille gesehen?",
+          "correct": "Hat jemand meine Brille gesehen?",
+          "note": "jemand braucht Hat statt Haben."
+        },
+        {
+          "wrong": "Wir suchen etwas, der Französisch spricht.",
+          "correct": "Wir suchen jemanden, der Französisch spricht.",
+          "note": "Für eine Person passt jemanden."
+        },
+        {
+          "wrong": "Gibt es hier etwas, der uns hilft?",
+          "correct": "Gibt es hier jemanden, der uns hilft?",
+          "note": "Wer hilft, ist eine Person."
+        }
+      ],
+      "tagIds": [
+        "de.tag.a2",
+        "de.tag.major",
+        "de.tag.pronoun",
+        "de.tag.negation",
+        "de.tag.negating",
+        "de.tag.everyday"
+      ]
+    },
+    {
+      "id": "de.rule.wissen_vs_kennen",
+      "title": "Wissen oder kennen",
+      "description": "**Warum wichtig:** Im Deutschen gibt es zwei Verben für Kenntnis. Wählt man das falsche, klingt der Satz sofort merkwürdig.\n\n**Einfach erklärt:** `kennen` steht bei Personen, Orten und Dingen, die man erlebt hat. `wissen` steht bei Fakten und vor einem ganzen Satz. Schema: `kennen + Nomen` oder `wissen + Satz`. Beispiel: `Ich kenne diese Stadt.` Selbsttest: Folgt ein `dass` oder ein Fragewort? Dann `wissen`. Folgt eine Person oder ein Ort, dann `kennen`.\n\n**Die Idee:** `kennen` heißt: mit jemandem oder etwas vertraut sein. `wissen` heißt: eine Information haben.\n\n**Die Form:**\n- `ich weiß`, `du weißt`, `er weiß`\n- `wir wissen`, `ihr wisst`, `sie wissen`\n- `kennen`: normale Endungen: `ich kenne`, `er kennt`\n- `wissen` mit `es`, `das`, `alles`, `nichts`\n- Verneinung: `ich weiß nicht`, `ich kenne ihn nicht`\n- Frage: `Weißt du, wo ...?`, `Kennst du ...?`\n\n**Wann man es benutzt:**\n- `kennen`: Menschen, Städte, Lieder, Bücher\n- `wissen`: Antworten auf `ob`, `wann`, `warum`\n- `wissen`: Sätze mit `dass`\n\n**Wann es NICHT passt:** Geht es um eine Fähigkeit, sagt man `können`. Test: Kann man etwas tun, dann `können`. Hat man Information, dann `wissen`.\n\n**Typische Fehler:**\n- `wissen` bei Personen und Orten (`Ich weiß diesen Mann`): Man nimmt das häufigere Verb.\n- `kennen` vor einem `dass`-Satz (`ich kenne, dass`): Man hält beide für gleich.\n- `kennen` vor einem Fragewort (`Kennst du, wo`): Nach dem Verb kommt ein ganzer Satz.\n- Regelmäßige Formen bilden (`ich wisse`, `du wisst`): Die Einzahl ist unregelmäßig.\n- In der dritten Person ein `-t` anhängen (`er weißt`): Er hat keine Endung.\n\n**Gut zu wissen:** `Bescheid wissen` ist ein fester Ausdruck für informiert sein.",
+      "llmDescription": "wissen und kennen verwechselt: wissen bei Person oder Ort, kennen vor dass oder Fragewort, falsche Formen wisse, du wisst, er weißt.",
+      "examples": [
+        {
+          "wrong": "Ich weiß deinen Bruder nicht.",
+          "correct": "Ich kenne deinen Bruder nicht.",
+          "note": "Eine Person kennt man."
+        },
+        {
+          "wrong": "Weißt du diese kleine Stadt?",
+          "correct": "Kennst du diese kleine Stadt?",
+          "note": "Zu einem Ort passt kennen."
+        },
+        {
+          "wrong": "Ich kenne, dass er krank ist.",
+          "correct": "Ich weiß, dass er krank ist.",
+          "note": "Vor dass steht weiß."
+        },
+        {
+          "wrong": "Wir kennen, dass der Laden schließt.",
+          "correct": "Wir wissen, dass der Laden schließt.",
+          "note": "Eine Tatsache weiß man."
+        },
+        {
+          "wrong": "Kennst du, wo der Bahnhof ist?",
+          "correct": "Weißt du, wo der Bahnhof ist?",
+          "note": "Vor wo gehört Weißt."
+        },
+        {
+          "wrong": "Sie kennt nicht, wann der Kurs beginnt.",
+          "correct": "Sie weiß nicht, wann der Kurs beginnt.",
+          "note": "Vor wann passt weiß statt kennt."
+        },
+        {
+          "wrong": "Ich wisse die Antwort leider nicht.",
+          "correct": "Ich weiß die Antwort leider nicht.",
+          "note": "Die ich-Form heißt weiß."
+        },
+        {
+          "wrong": "Du wisst das doch genau.",
+          "correct": "Du weißt das doch genau.",
+          "note": "Die du-Form lautet weißt."
+        },
+        {
+          "wrong": "Er weißt alles über Autos.",
+          "correct": "Er weiß alles über Autos.",
+          "note": "Bei er steht kein t."
+        },
+        {
+          "wrong": "Niemand weißt die Lösung.",
+          "correct": "Niemand weiß die Lösung.",
+          "note": "Nach Niemand fällt das t weg."
+        }
+      ],
+      "tagIds": [
+        "de.tag.a2",
+        "de.tag.major",
+        "de.tag.verb_conjugation",
+        "de.tag.talking_about_present",
+        "de.tag.everyday"
+      ]
+    },
+    {
+      "id": "de.rule.welcher_was_fuer_ein",
+      "title": "Welcher und was für ein",
+      "description": "**Warum wichtig:** Beim Einkaufen oder Planen fragt man nach einer Auswahl oder nach einer Art. Mit falschen Endungen klingt die Frage sofort unsicher.\n\n**Einfach erklärt:** `welcher` fragt nach einem Ding aus einer bekannten Gruppe. `was für ein` fragt nach der Art oder Eigenschaft. Schema: `welch + Endung + Nomen` oder `was für + ein + Nomen`. Beispiel: `Welche Farbe magst du?` Selbsttest: Wählt man aus bestimmten Dingen? Dann `welcher`. Sonst `was für ein`.\n\n**Die Idee:** Beide Fragen stehen vor einem Nomen und zeigen dessen Geschlecht, Zahl und Fall.\n\n**Die Form:**\n- Nominativ: `welcher`, `welche`, `welches`, Mehrzahl `welche`\n- Akkusativ männlich: `welchen`\n- Dativ: `welchem`, `welcher`, `welchem`, `welchen`\n- `was für ein`: `ein` bekommt die Endungen wie sonst: `ein`, `eine`, `einen`, `einem`, `einer`\n- Mehrzahl ohne `ein`: `was für Bücher`\n- Das Wort `für` bestimmt hier nicht den Fall\n- Verneinung: selten in der Frage\n- Antwort: `den roten` oder `einen kleinen`\n\n**Wann man es benutzt:**\n- Auswahl: Bus, Tag, Zimmer: `welcher`\n- Art und Eigenschaft: Auto, Mensch, Film: `was für ein`\n- Auch nach Präpositionen: `mit welchem`, `in was für einer`\n\n**Wann es NICHT passt:** Fragt man nach einer Sache ohne Nomen, sagt man `was`. Test: Folgt ein Nomen, dann `welcher` oder `was für ein`. Sonst `was`.\n\n**Typische Fehler:**\n- Die Endung von `welch` passt nicht zum Geschlecht (`welche Buch`): Der Artikel des Nomens ist unsicher.\n- Akkusativ oder Dativ werden nicht markiert (`Welcher Film siehst du`, `mit welche Bus`): Man bleibt beim Nominativ.\n- Die Form von `ein` passt nicht zum Nomen (`was für ein Jacke`): Das Geschlecht wird vergessen.\n- `ein` vor die Mehrzahl setzen (`was für eine Schuhe`): Die Mehrzahl hat kein `ein`.\n- Den Fall von `für` ableiten (`Was für einen Mann ist er`): Der Satz bestimmt den Fall.\n\n**Register und Gebrauch:** Gesprochen wird oft getrennt: `Was hast du für ein Auto?`",
+      "llmDescription": "Fragen mit welcher oder was für ein vor Nomen: falsche Endung nach Geschlecht oder Fall, ein im Plural, Fall nach für gewählt.",
+      "examples": [
+        {
+          "wrong": "Welche Buch liest du gerade?",
+          "correct": "Welches Buch liest du gerade?",
+          "note": "Buch ist sächlich: welches."
+        },
+        {
+          "wrong": "Welcher Sprache lernt ihr jetzt?",
+          "correct": "Welche Sprache lernt ihr jetzt?",
+          "note": "Sprache ist weiblich: welche."
+        },
+        {
+          "wrong": "Welcher Film siehst du am liebsten?",
+          "correct": "Welchen Film siehst du am liebsten?",
+          "note": "Film ist Objekt: welchen."
+        },
+        {
+          "wrong": "Mit welche Bus fahre ich zum Bahnhof?",
+          "correct": "Mit welchem Bus fahre ich zum Bahnhof?",
+          "note": "Nach mit steht welchem."
+        },
+        {
+          "wrong": "Was für ein Jacke suchen Sie?",
+          "correct": "Was für eine Jacke suchen Sie?",
+          "note": "Jacke ist weiblich: eine."
+        },
+        {
+          "wrong": "Was für ein Hund habt ihr?",
+          "correct": "Was für einen Hund habt ihr?",
+          "note": "Hund ist hier Objekt: einen."
+        },
+        {
+          "wrong": "Was für eine Schuhe trägst du gern?",
+          "correct": "Was für Schuhe trägst du gern?",
+          "note": "Vor Schuhe steht kein eine."
+        },
+        {
+          "wrong": "Was für eine Bücher kauft sie?",
+          "correct": "Was für Bücher kauft sie?",
+          "note": "Die Mehrzahl Bücher braucht kein eine."
+        },
+        {
+          "wrong": "Was für einen Mensch ist dein Chef?",
+          "correct": "Was für ein Mensch ist dein Chef?",
+          "note": "Bei ist steht der Nominativ ein."
+        },
+        {
+          "wrong": "In was für ein Wohnung lebst du?",
+          "correct": "In was für einer Wohnung lebst du?",
+          "note": "in verlangt hier den Dativ einer."
+        }
+      ],
+      "tagIds": [
+        "de.tag.a2",
+        "de.tag.minor",
+        "de.tag.article",
+        "de.tag.case",
+        "de.tag.asking_questions",
+        "de.tag.everyday"
       ]
     },
     {
@@ -4159,6 +5412,202 @@
         "de.tag.pronoun",
         "de.tag.describing_things",
         "de.tag.everyday"
+      ]
+    },
+    {
+      "id": "de.rule.entweder_oder",
+      "title": "Entweder ... oder",
+      "description": "**Warum wichtig:** Bei Plänen und Entscheidungen stehen oft zwei Möglichkeiten zur Wahl. Man will klar sagen, dass nur eine davon eintritt, zum Beispiel beim Urlaub oder beim Essen.\n\n**Einfach erklärt:** `entweder ... oder` verbindet zwei Möglichkeiten, von denen eine gewählt wird. Schema: `entweder A oder B`. Beispiel: `Wir kochen entweder Reis oder Nudeln.` Selbsttest: Soll nur eines von beiden gelten? Dann `entweder ... oder`. Sollen beide gelten, dann nicht.\n\n**Die Idee:** Die beiden Teile gehören fest zusammen. Das erste Wort kündigt an, dass noch eine zweite Möglichkeit folgt.\n\n**Die Form:**\n- `entweder` vor der ersten Möglichkeit, `oder` vor der zweiten\n- Verb bleibt an zweiter Stelle: `er kommt entweder ... oder ...`\n- `entweder` am Anfang: Verb danach oder erst nach der Person, beides ist möglich\n- `oder` zählt nicht mit: `oder wir bleiben`\n- Verbindet Sätze, Nomen und Zeitangaben\n- Verneinung: `weder ... noch` statt `entweder`\n- Frage: selten, meist mit `oder` allein\n\n**Wann man es benutzt:**\n- Auswahl zwischen zwei Dingen oder Zeiten\n- Bedingung mit Folge: entweder jetzt, oder gar nicht\n- Deutliche Ansage an jemanden\n\n**Wann es NICHT passt:** `sowohl ... als auch` zählt beide Dinge dazu. Test: Gilt nur eins, dann `entweder ... oder`. Gelten beide, dann `sowohl ... als auch`.\n\n**Typische Fehler:**\n- `und` als zweites Wort nehmen (`entweder ... und`): Man will einfach verbinden.\n- `aber` als zweites Wort nehmen (`entweder ... aber`): Man denkt an einen Gegensatz.\n- `noch` als zweites Wort nehmen (`entweder ... noch`): Man mischt mit `weder ... noch`.\n- Nach `oder` das Verb vor die Person setzen (`oder gehen wir`): `oder` zählt nicht mit.\n- `entweder` hinter die erste Möglichkeit setzen (`Tee entweder`): Es steht davor.\n\n**Register und Gebrauch:** In Sprache und Schrift üblich.",
+      "llmDescription": "entweder ... oder: zweites Wort und, aber oder noch, Inversion nach oder, entweder hinter der ersten Möglichkeit.",
+      "examples": [
+        {
+          "wrong": "Ich fahre entweder mit dem Bus und zu Fuß.",
+          "correct": "Ich fahre entweder mit dem Bus oder zu Fuß.",
+          "note": "Zu entweder gehört oder, nicht und."
+        },
+        {
+          "wrong": "Du kannst entweder heute und morgen kommen.",
+          "correct": "Du kannst entweder heute oder morgen kommen.",
+          "note": "Statt und braucht man oder."
+        },
+        {
+          "wrong": "Wir essen entweder Pizza aber Salat.",
+          "correct": "Wir essen entweder Pizza oder Salat.",
+          "note": "aber passt nicht zu entweder."
+        },
+        {
+          "wrong": "Er ist entweder im Büro aber zu Hause.",
+          "correct": "Er ist entweder im Büro oder zu Hause.",
+          "note": "Nach entweder folgt oder statt aber."
+        },
+        {
+          "wrong": "Sie nimmt entweder den Zug noch das Auto.",
+          "correct": "Sie nimmt entweder den Zug oder das Auto.",
+          "note": "noch gehört zu weder, nicht zu entweder."
+        },
+        {
+          "wrong": "Ruf mich entweder an noch schreib mir.",
+          "correct": "Ruf mich entweder an oder schreib mir.",
+          "note": "Hier muss oder statt noch stehen."
+        },
+        {
+          "wrong": "Entweder wir bleiben hier, oder gehen wir.",
+          "correct": "Entweder wir bleiben hier, oder wir gehen.",
+          "note": "Nach oder steht zuerst wir."
+        },
+        {
+          "wrong": "Entweder du lernst jetzt, oder verlierst du Zeit.",
+          "correct": "Entweder du lernst jetzt, oder du verlierst Zeit.",
+          "note": "Nach oder kommt du vor verlierst."
+        },
+        {
+          "wrong": "Ich trinke Tee entweder oder Kaffee.",
+          "correct": "Ich trinke entweder Tee oder Kaffee.",
+          "note": "entweder steht vor Tee."
+        },
+        {
+          "wrong": "Wir treffen uns am Samstag entweder oder am Sonntag.",
+          "correct": "Wir treffen uns entweder am Samstag oder am Sonntag.",
+          "note": "entweder gehört vor die erste Zeitangabe."
+        }
+      ],
+      "tagIds": [
+        "de.tag.b1",
+        "de.tag.major",
+        "de.tag.word_order",
+        "de.tag.linking_ideas",
+        "de.tag.common"
+      ]
+    },
+    {
+      "id": "de.rule.sowohl_als_auch",
+      "title": "Sowohl ... als auch",
+      "description": "**Warum wichtig:** Oft gilt nicht nur eines: man mag zwei Dinge oder kennt zwei Sprachen. Diese Verbindung zeigt deutlich, dass beides zählt.\n\n**Einfach erklärt:** `sowohl ... als auch` sagt: das eine und auch das andere. Schema: `sowohl A als auch B`. Beispiel: `Er spielt sowohl Klavier als auch Geige.` Selbsttest: Sollen beide Teile gelten und betont werden? Dann diese Form. Sonst reicht `und`.\n\n**Die Idee:** Die Form stellt zwei gleichartige Teile nebeneinander und gibt beiden Gewicht.\n\n**Die Form:**\n- `sowohl` vor dem ersten Teil, `als auch` vor dem zweiten\n- Beide Teile haben denselben Fall: `sowohl dem Vater als auch der Mutter`\n- Kein Komma vor `als auch`, wenn nur Wörter verbunden werden\n- Reihenfolge: `als auch`, nicht `auch als`\n- Verb oft in der Mehrzahl\n- Verneinung: `weder ... noch`\n- Frage: selten\n\n**Wann man es benutzt:**\n- Zwei Fähigkeiten, Vorlieben, Orte oder Zeiten\n- In Berichten und Vorstellungen\n- Betonung, dass nichts ausgeschlossen ist\n\n**Wann es NICHT passt:** `nicht nur ... sondern auch` hebt den zweiten Teil stärker hervor. Test: Sind beide gleich wichtig, dann `sowohl ... als auch`. Ist der zweite überraschend, dann `nicht nur ... sondern auch`.\n\n**Typische Fehler:**\n- `und` statt `als auch` nach `sowohl` (`sowohl ... und`): Man verbindet wie gewohnt.\n- `aber auch` nach `sowohl`: Man mischt mit der Form mit `nicht nur`.\n- `sondern auch` nach `sowohl`: Ebenfalls eine Mischung.\n- Die Wörter verdrehen (`auch als`): Die Reihenfolge ist fest.\n- Beim zweiten Teil den Fall wechseln (`meinem Vater als auch meine Mutter`): Beide brauchen denselben Fall.\n\n**Register und Gebrauch:** Etwas gehobener als `und`, häufig in Texten.",
+      "llmDescription": "sowohl ... als auch: und, aber auch oder sondern auch als zweiter Teil, auch als vertauscht, ungleicher Fall der Teile.",
+      "examples": [
+        {
+          "wrong": "Sie spricht sowohl Deutsch und Polnisch.",
+          "correct": "Sie spricht sowohl Deutsch als auch Polnisch.",
+          "note": "Zu sowohl gehört als auch, nicht und."
+        },
+        {
+          "wrong": "Ich mag sowohl das Meer und die Berge.",
+          "correct": "Ich mag sowohl das Meer als auch die Berge.",
+          "note": "und muss durch als auch ersetzt werden."
+        },
+        {
+          "wrong": "Er arbeitet sowohl am Samstag aber auch am Sonntag.",
+          "correct": "Er arbeitet sowohl am Samstag als auch am Sonntag.",
+          "note": "aber auch passt nicht zu sowohl."
+        },
+        {
+          "wrong": "Die App ist sowohl kostenlos aber auch einfach.",
+          "correct": "Die App ist sowohl kostenlos als auch einfach.",
+          "note": "Hier braucht man als auch."
+        },
+        {
+          "wrong": "Wir brauchen sowohl Zeit sondern auch Geld.",
+          "correct": "Wir brauchen sowohl Zeit als auch Geld.",
+          "note": "sondern auch gehört zu nicht nur."
+        },
+        {
+          "wrong": "Sowohl die Kinder sondern auch die Eltern kommen.",
+          "correct": "Sowohl die Kinder als auch die Eltern kommen.",
+          "note": "Nach Sowohl steht als auch."
+        },
+        {
+          "wrong": "Er kocht sowohl Fisch auch als Fleisch.",
+          "correct": "Er kocht sowohl Fisch als auch Fleisch.",
+          "note": "Die Reihenfolge heißt als auch."
+        },
+        {
+          "wrong": "Sowohl Anna auch als Ben waren da.",
+          "correct": "Sowohl Anna als auch Ben waren da.",
+          "note": "auch und als sind vertauscht."
+        },
+        {
+          "wrong": "Ich helfe sowohl meinem Vater als auch meine Mutter.",
+          "correct": "Ich helfe sowohl meinem Vater als auch meiner Mutter.",
+          "note": "Auch Mutter braucht den Dativ."
+        },
+        {
+          "wrong": "Wir besuchen sowohl den Turm als auch dem Dom.",
+          "correct": "Wir besuchen sowohl den Turm als auch den Dom.",
+          "note": "Dom braucht den Akkusativ den."
+        }
+      ],
+      "tagIds": [
+        "de.tag.b1",
+        "de.tag.minor",
+        "de.tag.case",
+        "de.tag.linking_ideas",
+        "de.tag.common"
+      ]
+    },
+    {
+      "id": "de.rule.bevor_clause",
+      "title": "Nebensatz mit bevor",
+      "description": "**Warum wichtig:** Beim Erzählen und bei Anweisungen sagt man oft, was zuerst passieren muss. Ohne `bevor` wird die Reihenfolge schnell unklar.\n\n**Einfach erklärt:** `bevor` leitet einen Nebensatz ein. Die Handlung im Hauptsatz passiert früher als die Handlung nach `bevor`. Schema: `Hauptsatz, bevor + Person ... Verb`. Beispiel: `Iss etwas, bevor du gehst.` Selbsttest: Folgt ein ganzer Satz mit Verb? Dann `bevor`. Folgt nur ein Nomen, dann `vor`.\n\n**Die Idee:** `bevor` ordnet zwei Ereignisse in der Zeit. Das Verb im Nebensatz wartet bis zum Ende.\n\n**Die Form:**\n- `bevor` + Subjekt + Rest + Verb am Ende\n- Komma zwischen den Sätzen\n- Steht der Nebensatz vorn, folgt im Hauptsatz sofort das Verb\n- Vergangenes: beide Sätze in der Vergangenheit\n- Verneinung: im Hauptsatz wie üblich\n- Frage: `Was machst du, bevor ...?`\n\n**Wann man es benutzt:**\n- Reihenfolge von Handlungen\n- Ratschläge und Anweisungen\n- Erzählen, was vorher war\n\n**Wann es NICHT passt:** `vor` steht vor einem Nomen, `vorher` steht allein als Zeitwort. Test: Kommt ein Verb mit Person, dann `bevor`. Sonst `vor` oder `vorher`.\n\n**Typische Fehler:**\n- `vor` vor einem Satz benutzen (`Vor ich gehe`): Man nimmt die Präposition.\n- `vorher` als Bindewort benutzen (`vorher ich gehe`): Es leitet keinen Nebensatz ein.\n- `bevor` vor ein Nomen setzen (`bevor dem Essen`): Hier braucht man `vor`.\n- Das Verb nicht ans Ende stellen (`bevor gehst du`): Man behält die Reihenfolge des Hauptsatzes.\n- Nach dem vorangestellten Nebensatz die Person zuerst nennen (`, wir packen`): Das Verb muss folgen.",
+      "llmDescription": "Nebensatz mit bevor: vor oder vorher statt bevor, bevor vor Nomen, Verb nicht am Ende, fehlende Inversion danach.",
+      "examples": [
+        {
+          "wrong": "Vor ich schlafe, lese ich noch.",
+          "correct": "Bevor ich schlafe, lese ich noch.",
+          "note": "Vor einem Satz steht Bevor."
+        },
+        {
+          "wrong": "Wasch die Hände, vor du isst.",
+          "correct": "Wasch die Hände, bevor du isst.",
+          "note": "vor braucht hier das Wort bevor."
+        },
+        {
+          "wrong": "Ruf mich an, vorher du losfährst.",
+          "correct": "Ruf mich an, bevor du losfährst.",
+          "note": "vorher kann keinen Nebensatz einleiten."
+        },
+        {
+          "wrong": "Vorher er kam, war es ruhig.",
+          "correct": "Bevor er kam, war es ruhig.",
+          "note": "Statt Vorher braucht man Bevor."
+        },
+        {
+          "wrong": "Bevor dem Essen trinke ich Wasser.",
+          "correct": "Vor dem Essen trinke ich Wasser.",
+          "note": "Vor einem Nomen steht Vor."
+        },
+        {
+          "wrong": "Bevor der Arbeit mache ich Sport.",
+          "correct": "Vor der Arbeit mache ich Sport.",
+          "note": "Arbeit ist ein Nomen, also Vor."
+        },
+        {
+          "wrong": "Sag es mir, bevor gehst du.",
+          "correct": "Sag es mir, bevor du gehst.",
+          "note": "Das Verb gehst steht am Ende."
+        },
+        {
+          "wrong": "Prüf alles, bevor du schickst die Mail.",
+          "correct": "Prüf alles, bevor du die Mail schickst.",
+          "note": "schickst gehört ans Satzende."
+        },
+        {
+          "wrong": "Bevor wir fahren, wir packen die Koffer.",
+          "correct": "Bevor wir fahren, packen wir die Koffer.",
+          "note": "Nach dem Komma folgt zuerst packen."
+        },
+        {
+          "wrong": "Bevor sie begann, sie hatte Angst.",
+          "correct": "Bevor sie begann, hatte sie Angst.",
+          "note": "hatte muss vor sie stehen."
+        }
+      ],
+      "tagIds": [
+        "de.tag.b1",
+        "de.tag.major",
+        "de.tag.subordinate_clause",
+        "de.tag.linking_ideas",
+        "de.tag.talking_about_past",
+        "de.tag.common"
       ]
     },
     {
